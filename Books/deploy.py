@@ -1,3 +1,4 @@
+# 部署电子书站点。输入为本地 MkDocs 配置和书稿，先构建 site，再通过 SSH 和 SCP 发布到服务器。
 import os
 import subprocess
 import sys
@@ -13,18 +14,19 @@ REMOTE_DIR = "/opt/1panel/www/sites/standards.youtian95.cn/index/"
 # ----------------
 
 def run_command(command):
-    """运行 Shell 命令并检查结果"""
+    """执行命令并在失败时退出。command 为参数列表，或需要 Shell 解析的命令字符串。"""
     print(f"执行: {command}")
-    # Windows 下运行 scp/ssh 可能需要 shell=True
-    result = subprocess.run(command, shell=True)
+    # 仅让 Shell 解析 SSH 和 SCP 的字符串命令。
+    result = subprocess.run(command, shell=isinstance(command, str))
     if result.returncode != 0:
         print(f"错误: 命令执行失败 (代码 {result.returncode})")
         sys.exit(1)
 
 def main():
+    """构建站点并上传静态文件。"""
     # 1. 构建 MkDocs
     print(">>> [1/3] 正在构建 MkDocs 静态文件...")
-    run_command("mkdocs build")
+    run_command([sys.executable, "-m", "mkdocs", "build"])
 
     # 2. 清空远程目录
     print(">>> [2/3] 正在清空远程服务器目录...")

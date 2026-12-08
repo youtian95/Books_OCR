@@ -89,18 +89,15 @@
 ---
 
 ### 生成静态文件
-   1. 安装MkDocs和Material主题
-      ```bash
-      pip install mkdocs-material
-      ```
-   2. 在项目根目录下创建`mkdocs.yml`配置文件，参考本项目中的`Books/mkdocs.yml`
-   3. 在项目根目录下创建`docs`文件夹，将Markdown文件放入`docs`文件夹中，参考本项目中的`Books/docs/`
-   4. 在`mkdocs.yml`文件中添加目录`nav`，参考本项目中的`Books/mkdocs.yml`
-   5. 数学公式支持，需要修改`mkdocs.yml`文件和添加`javascript`文件，参考本项目中的`Books/mkdocs.yml`和`Books/docs/javascripts/config.js`
-   6. 运行本地预览
+   1. 安装 uv，在 `Books` 目录按锁定版本同步站点依赖。
       ```bash
       cd Books
-      mkdocs serve
+      uv sync --locked
+      ```
+   2. 将 Markdown 书稿放在 `Books/docs`，在 `Books/mkdocs.yml` 的 `nav` 中维护目录。数学公式的配置位于 `Books/mkdocs.yml` 和 `Books/docs/javascripts/config.js`。
+   3. 在 `Books` 目录运行本地预览。
+      ```bash
+      uv run --locked mkdocs serve
       ```
 
 ### 部署到服务器
@@ -113,12 +110,12 @@
    6. 直接执行`deploy.py`脚本部署
       ```bash
       cd Books
-      python deploy.py
+      uv run --locked python deploy.py
       ```
       或者手动部署：
       1. 生成静态文件
          ```bash
-         mkdocs build
+         uv run --locked mkdocs build
          ```
       2. 上传`site`文件夹到服务器网站根目录，可以使用SCP命令上传
          ```bash

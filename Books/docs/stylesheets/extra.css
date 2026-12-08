@@ -1,15 +1,53 @@
-/* 全局段落首行缩进 2 字符 */
-/* .md-typeset p {
-    text-indent: 2em;
-} */
+/* 设置条款内容框的留白，同时让图表以整栏宽度居中。 */
+.md-typeset .clause-content {
+    --clause-gap: clamp(.4rem, 1.2vw, .7rem);
+    --clause-padding: .6rem;
+    --clause-outdent: calc(-1 * (var(--clause-gap) + var(--clause-padding)));
+    margin-inline-start: var(--clause-gap);
+    padding: .1rem 0 .1rem var(--clause-padding);
+}
 
-/* 带有 no-indent 类的段落不缩进 */
-/* .md-typeset p.no-indent {
-    text-indent: 0;
-} */
+/* 抵消内容框的左侧留白，让整栏宽度可用于图片、居中图题及滚动表格。 */
+.md-typeset .clause-content > :is(figure, .md-typeset__scrollwrap, div[style*="text-align: center"], :is(p, div):has(> img, > picture, > a > img)) {
+    margin-inline: var(--clause-outdent) 0;
+    text-align: center;
+}
 
-/* 图片所在的段落通常不需要缩进，防止图片偏离中心 */
-/* .md-typeset p:has(img) {
-    text-indent: 0;
-} */
+/* 较窄的表格居中，超宽的表格从左端开始滚动。 */
+.md-typeset .clause-content > .md-typeset__scrollwrap > .md-typeset__table {
+    display: block;
+    width: max-content;
+    margin-inline: auto;
+    padding-inline: 0;
+}
+
+/* 将截面图、适用条件和轴向分类居中对齐，并把表名放在表头上方。 */
+.md-typeset :is(#table-7-2-1-1, #table-7-2-1-2) {
+    display: table;
+    border-collapse: collapse;
+}
+
+/* 限制续表合并后的总宽度，给组图和两列轴向分类分配固定空间。 */
+.md-typeset #table-7-2-1-1 {
+    width: 32rem;
+    table-layout: fixed;
+}
+
+.md-typeset :is(#table-7-2-1-1, #table-7-2-1-2) caption {
+    padding: .55em;
+    font-size: .8rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.md-typeset :is(#table-7-2-1-1, #table-7-2-1-2) :is(th, td) {
+    padding: .65em .85em;
+    border: .05rem solid var(--md-typeset-table-color);
+    text-align: center;
+    vertical-align: middle;
+}
+
+.md-typeset :is(#table-7-2-1-1, #table-7-2-1-2) th[scope="col"] {
+    white-space: nowrap;
+}
 
