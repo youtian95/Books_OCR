@@ -81,9 +81,7 @@ J.2.4 高低跨交接处的钢筋混凝土柱的支承低跨屋盖牛腿以上�
 
 <table border=1 style='margin: auto; width: max-content;'><tr><td rowspan="2">屋 盖</td><td rowspan="2">山 墙</td><td colspan="11">屋 盖 长 度（m）</td></tr><tr><td style='text-align: center;'>≤36</td><td style='text-align: center;'>42</td><td style='text-align: center;'>48</td><td style='text-align: center;'>54</td><td style='text-align: center;'>60</td><td style='text-align: center;'>66</td><td style='text-align: center;'>72</td><td style='text-align: center;'>78</td><td style='text-align: center;'>84</td><td style='text-align: center;'>90</td><td style='text-align: center;'>96</td></tr><tr><td rowspan="2">钢筋混凝土 无檩屋盖</td><td style='text-align: center;'>两端山墙</td><td style='text-align: center;'>—</td><td style='text-align: center;'>0.70</td><td style='text-align: center;'>0.76</td><td style='text-align: center;'>0.82</td><td style='text-align: center;'>0.88</td><td style='text-align: center;'>0.94</td><td style='text-align: center;'>1.00</td><td style='text-align: center;'>1.06</td><td style='text-align: center;'>1.06</td><td style='text-align: center;'>1.06</td><td style='text-align: center;'>1.06</td></tr><tr><td style='text-align: center;'>一端山墙</td><td colspan="11">1.25</td></tr><tr><td rowspan="2">钢筋混凝土 有檩屋盖</td><td style='text-align: center;'>两端山墙</td><td style='text-align: center;'>—</td><td style='text-align: center;'>0.90</td><td style='text-align: center;'>1.00</td><td style='text-align: center;'>1.05</td><td style='text-align: center;'>1.10</td><td style='text-align: center;'>1.10</td><td style='text-align: center;'>1.15</td><td style='text-align: center;'>1.15</td><td style='text-align: center;'>1.15</td><td style='text-align: center;'>1.20</td><td style='text-align: center;'>1.20</td></tr><tr><td style='text-align: center;'>一端山墙</td><td colspan="11">1.05</td></tr></table>
 
-J.2.5 钢筋混凝土柱单层厂房的吊车梁顶标高处的上柱截面，
-
-由起重机桥架引起的地震剪力和弯矩应乘以增大系数，当按底部剪力法等简化计算方法计算时，其值可按表J.2.5采用。
+J.2.5 钢筋混凝土柱单层厂房的吊车梁顶标高处的上柱截面，由起重机桥架引起的地震剪力和弯矩应乘以增大系数，当按底部剪力法等简化计算方法计算时，其值可按表J.2.5采用。
 
 <div style="text-align: center;">表 J.2.5 桥架引起的地震剪力和弯矩增大系数</div>
 
