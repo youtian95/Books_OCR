@@ -1,152 +1,154 @@
+# MkDocs 构建钩子。输入规范 Markdown，统一条款标题和公式边界，输出带页内跳转链接的 Markdown。
+from pathlib import PurePosixPath
 import re
 
-def process_headers(markdown):
-    """
-    1. 标题处理 (Header Processing)
-    将 1.1.1 或 A.1.1 转换为 #### 标题
-    同时为标题添加 ID，以便链接跳转
-    返回: (处理后的markdown, 生成的章节ID集合)
-    """
-    pattern = re.compile(r'^(?!#)((?:[A-Z]\.)?\d+(?:\.\d+)+)', re.MULTILINE)
-    section_ids = set()
-    
-    def replace_func(match):
-        text = match.group(1)
-        should_convert = False
-        
-        if text[0].isalpha():
-            should_convert = True
-        else:
-            if text.count('.') >= 2:
-                should_convert = True
-        
-        if should_convert:
-            # 记录章节号，用于后续链接检查
-            section_ids.add(text)
-            # 添加自定义 ID，例如 #### 1.1.1 {: #sec-1.1.1 }
-            return f'#### {text} {{: #sec-{text} }}\n'
-        else:
-            return text
 
-    new_markdown = pattern.sub(replace_func, markdown)
-    return new_markdown, section_ids
+NUMBER = r'(?:[A-Z]\.)?\d+(?:\.\d+)*(?:-\d+)?'
+EQUATION_TAG = re.compile(r'\\tag\{(' + NUMBER + r')\}\s*$')
+HEADING = re.compile(r'^ {0,3}(?P<level>#{1,6}[ \t]*)?(?P<number>(?:[A-Z]|\d+)(?:[ \t]*[.．][ \t]*\d+){1,2})(?![\d.A-Za-z_．]|[ \t]*[-–]\d)')
+CLAUSE_HEADING = re.compile(r'^#### .+?\{:\s*#sec-(' + NUMBER + r')\s*\}$')
+CHAPTER_FOLDER = re.compile(r'^(\d+)\s|^附录\s*([A-Z])(?:\s|$)')
+FENCE = re.compile(r'(?ms)^ {0,3}(?P<marker>`{3,}|~{3,})[^\n]*\n.*?(?:^ {0,3}(?P=marker)[ \t]*(?=\n|$)|\Z)')
+DISPLAY = re.compile(r'^ {0,3}\$\$[ \t]*(.+?)[ \t]*\$\$[ \t]*$')
+MULTILINE_DISPLAY = re.compile(r'(?m)^ {0,3}\$\$[ \t]*\n((?:[^$\n][^\n]*\n)*?) {0,3}\$\$[ \t]*$')
+INLINE = re.compile(
+    r'(?P<code>(?P<tick>`+)[^`\n]*?(?P=tick))'
+    r'|\$\$(?P<display>[^$\n]+)\$\$'
+    r'|(?<!\\)\\\((?P<round>[^\n]+?)\\\)'
+    r'|(?<![\\$])\$(?!\$)(?P<dollar>[^$\n]+?)(?<!\\)\$(?!\$)'
+)
+
+
+def process_headers(markdown, chapter=None):
+    """规范化节和条的标题。markdown 为页面文本，chapter 为数字章号或字母附录号。"""
+    lines = []
+    section_ids = set()
+    for line in markdown.split('\n'):
+        match = HEADING.match(line)
+        if not match:
+            lines.append(line)
+            continue
+
+        number = re.sub(r'\s+', '', match['number']).replace('．', '.')
+        prefix, *parts = number.split('.')
+        if (chapter and prefix != chapter) or (len(parts) == 1 and prefix != chapter):
+            lines.append(line)
+            continue
+
+        title = line[match.end():].strip()
+        clause = len(parts) == 2
+        if not clause and not title:
+            lines.append(line)
+            continue
+
+        # 已标为标题的术语名称放在同一标题内，条文正文另起段落。
+        level = '####' if clause else '###'
+        if number in section_ids:
+            lines.append(line)
+            continue
+        section_ids.add(number)
+        anchor = f'{{: #sec-{number} }}'
+        if clause and not match['level']:
+            lines.append(f'\n{level} {number} {anchor}\n')
+            if title:
+                lines.append(title)
+        else:
+            lines.append(f'\n{level} {number} {title} {anchor}\n')
+    return '\n'.join(lines), section_ids
+
+
+def protect_tex(formula):
+    """将 formula 中的明文比较符转换为等价 TeX 命令，防止 Markdown 识别成 HTML 标签。"""
+    return formula.replace('&lt;', '<').replace('&gt;', '>').replace('<', r'\lt ').replace('>', r'\gt ')
+
+
+def normalize_inline_math(line):
+    """处理 line 中的行内公式及 HTML 内的数学片段，保留内联代码。"""
+    def replace(match):
+        if match['code']:
+            return match[0]
+        if match['display']:
+            return r'\[' + protect_tex(match['display'].strip()) + r'\]'
+        formula = match['round'] or match['dollar']
+        if not formula.strip():
+            return match[0]
+        return r'\(' + protect_tex(formula.strip()) + r'\)'
+    return INLINE.sub(replace, line)
+
 
 def process_equations(markdown):
-    """
-    2. 公式自动编号 (Automatic Equation Numbering)
-    返回: (处理后的markdown, 生成的公式ID集合)
-    """
+    """处理 markdown 中的独立公式并生成编号锚点。markdown 为已规范化标题的页面文本。"""
+    markdown = MULTILINE_DISPLAY.sub(lambda m: '$$ ' + ' '.join(m[1].splitlines()).strip() + ' $$', markdown)
     lines = markdown.split('\n')
-    new_lines = []
+    verified_sections = set()
+    section = ''
+    for line in lines:
+        if heading := CLAUSE_HEADING.fullmatch(line):
+            section = heading[1]
+        if (display := DISPLAY.fullmatch(line)) and EQUATION_TAG.search(display[1]):
+            verified_sections.add(section)
+
+    result = []
     generated_ids = set()
-    
-    current_section = ""
+    section = ''
     formula_index = 0
-    in_code_block = False
-    
-    # 匹配我们刚刚生成的标题格式 "#### 1.1.1"
-    # 注意：现在标题后面可能跟有属性列表 {: ... }，所以正则只需要匹配前面的数字部分
-    header_check = re.compile(r'^####\s+([A-Z0-9\.]+)')
-    
-    i = 0
-    while i < len(lines):
-        line = lines[i]
-        stripped = line.strip()
-        
-        # 处理代码块 (Code Blocks) - 避免在代码块中修改公式
-        if stripped.startswith('```'):
-            in_code_block = not in_code_block
-            new_lines.append(line)
-            i += 1
-            continue
-            
-        if in_code_block:
-            new_lines.append(line)
-            i += 1
-            continue
-            
-        # 处理标题 (Headers) - 更新当前章节号，重置公式计数
-        match = header_check.match(line)
-        if match:
-            current_section = match.group(1)
+    for line in lines:
+        if heading := CLAUSE_HEADING.fullmatch(line):
+            section = heading[1]
             formula_index = 0
-            new_lines.append(line)
-            i += 1
-            continue
-            
-        # 处理数学公式 (Math Blocks)
-        # 情况 A: 单行公式 $$ ... $$
-        if stripped.startswith('$$') and stripped.endswith('$$') and len(stripped) > 2:
-            if current_section:
-                formula_index += 1
-                content = stripped[2:-2]
-                tag_content = f"{current_section}-{formula_index}"
-                
-                # 获取缩进
-                indent = line[:len(line) - len(line.lstrip())]
-                
-                # 如果没有手动编号，则添加自动编号
-                # 例子： $$ E=mc^2 $$ -> $$ E=mc^2 \tag{章节号-序号} $$
-                if '\\tag' not in content:
-                    # 将锚点放在公式前面
-                    # 使用 span.eq-anchor 配合 CSS 进行位置修正
-                    anchor = f'{indent}<span id="eq-{tag_content}" class="eq-anchor"></span>'
-                    new_line = f'{anchor}\n\n{indent}$$ {content} \\tag{{{tag_content}}} $$'
-                    new_lines.append(new_line)
-                    generated_ids.add(tag_content)
-                else:
-                    new_lines.append(line)
-            else:
-                new_lines.append(line)
-            i += 1
+
+        display = DISPLAY.fullmatch(line)
+        if not display:
+            result.append(normalize_inline_math(line))
             continue
 
-        new_lines.append(line)
-        i += 1
-        
-    return '\n'.join(new_lines), generated_ids
+        # 公式边界从列首开始并独占 Markdown 块，防止下标被识别成斜体。
+        content = protect_tex(display[1].strip())
+        explicit = EQUATION_TAG.search(content)
+        number = explicit[1] if explicit else None
+        if not explicit and r'\tag' not in content and section and section not in verified_sections:
+            formula_index += 1
+            number = f'{section}-{formula_index}'
+            content += r' \tag{' + number + '}'
 
-def process_references(markdown, generated_ids, section_ids):
-    """
-    3. 引用链接 (Reference Linking)
-    替换 式（5.2.2-2） 为 [式（5.2.2-2）](#eq-5.2.2-2)
-    替换 第 5.2.1 条 为 [第 5.2.1 条](#sec-5.2.1)
-    仅当引用ID在当前页面生成过时才替换，避免死链。
-    """
-    # --- 公式引用 ---
-    def ref_replace(match):
-        full_text = match.group(0)
-        ref_id = match.group(1)
-        
-        # 检查引用ID是否存在于当前页面
-        if ref_id in generated_ids:
-            return f'[{full_text}](#eq-{ref_id})'
-        else:
-            return full_text
+        if number and number not in generated_ids:
+            result.append(f'\n<span id="eq-{number}" class="eq-anchor"></span>\n')
+            generated_ids.add(number)
+        result.append(f'\n$$ {content} $$\n')
+    return '\n'.join(result), generated_ids
 
-    # 全角括号
-    markdown = re.sub(r'式（([A-Z0-9\.]+-[\d]+)）', ref_replace, markdown)
-    # 半角括号
-    markdown = re.sub(r'式\(([A-Z0-9\.]+-[\d]+)\)', ref_replace, markdown)
-    
-    # --- 章节引用 ---
-    def section_replace(match):
-        full_text = match.group(0)
-        sec_num = match.group(1)
-        
-        # 检查章节ID是否存在于当前页面
-        if sec_num in section_ids:
-            return f'[{full_text}](#sec-{sec_num})'
-        else:
-            return full_text
-            
-    # 匹配 "第 5.2.1 条" 或 "第5.2.1条"
-    markdown = re.sub(r'第\s*([A-Z0-9\.]+)\s*条', section_replace, markdown)
-    
-    return markdown
 
-def on_page_markdown(markdown, **kwargs):
-    markdown, section_ids = process_headers(markdown)
-    markdown, generated_ids = process_equations(markdown)
-    markdown = process_references(markdown, generated_ids, section_ids)
-    return markdown
+def process_references(markdown, equation_ids, section_ids):
+    """转换页内引用。markdown 为页面文本，equation_ids 和 section_ids 为已生成的编号集合。"""
+    def equation(match):
+        number = match[1] or match[2]
+        return f'[{match[0]}](#eq-{number})' if number in equation_ids else match[0]
+
+    def clause(match):
+        number = match[1]
+        return f'[{match[0]}](#sec-{number})' if number in section_ids else match[0]
+
+    markdown = re.sub(r'(?<!\[)式(?:（(' + NUMBER + r')）|\((' + NUMBER + r')\))', equation, markdown)
+    return re.sub(r'(?<!\[)第\s*([A-Z0-9.]+)\s*条', clause, markdown)
+
+
+def on_page_markdown(markdown, page=None, **kwargs):
+    """MkDocs 页面入口。markdown 为源稿，page 提供文件路径，kwargs 接收构建器的其他参数。"""
+    chapter = None
+    if page:
+        path = PurePosixPath(page.file.src_uri)
+        if match := CHAPTER_FOLDER.match(path.parent.name):
+            chapter = match[1] or match[2]
+
+    # 暂存围栏代码块，避免改动其中的标题、示例公式及引用。
+    fenced = []
+
+    def hide(match):
+        fenced.append(match[0])
+        return f'\x02fence-{len(fenced)-1}\x03'
+
+    markdown = FENCE.sub(hide, markdown)
+    markdown, section_ids = process_headers(markdown, chapter)
+    markdown, equation_ids = process_equations(markdown)
+    markdown = process_references(markdown, equation_ids, section_ids)
+    return re.sub(r'\x02fence-(\d+)\x03', lambda m: fenced[int(m[1])], markdown)

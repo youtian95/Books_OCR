@@ -8,15 +8,15 @@ F.0.1 在竖向荷载、水平荷载作用下的板柱节点，其受冲切承�
 
 1）由节点受剪传递的单向不平衡弯矩  $ \alpha_{0}M_{unb} $ ，当其作用的方向指向图 F.0.1 的 AB 边时，等效集中反力设计值可按下列公式计算：
 
- $$ F_{l,\mathrm{e q}}=F_{l}+\frac{\alpha_{0}M_{\mathrm{u n b}}a_{\mathrm{a b}}}{I_{\mathrm{c}}}u_{\mathrm{m}}h_{0} $$ 
+$$ F_{l,\mathrm{e q}}=F_{l}+\frac{\alpha_{0}M_{\mathrm{u n b}}a_{\mathrm{AB}}}{I_{\mathrm{c}}}u_{\mathrm{m}}h_{0} \tag{F.0.1-1} $$
 
- $$ M_{\mathrm{u n b}}=M_{\mathrm{u n b,c}}-F_{l}e_{\mathrm{g}} $$ 
+$$ M_{\mathrm{u n b}}=M_{\mathrm{u n b,c}}-F_{l}e_{\mathrm{g}} \tag{F.0.1-2} $$
 
 2）由节点受剪传递的单向不平衡弯矩  $ \alpha_{0}M_{unb} $ ，当其作用的方向指向图 F.0.1 的 CD 边时，等效集中反力设计值可按下列公式计算：
 
- $$ F_{l,\mathrm{e q}}=F_{l}+\frac{\alpha_{0}M_{\mathrm{u n b}}a_{\mathrm{e w}}}{I_{\mathrm{c}}}u_{\mathrm{m}}h_{0} $$ 
+$$ F_{l,\mathrm{e q}}=F_{l}+\frac{\alpha_{0}M_{\mathrm{u n b}}a_{\mathrm{CD}}}{I_{\mathrm{c}}}u_{\mathrm{m}}h_{0} \tag{F.0.1-3} $$
 
- $$ M_{\mathrm{u n b}}=M_{\mathrm{u n b,c}}+F_{l}e_{g} $$ 
+$$ M_{\mathrm{u n b}}=M_{\mathrm{u n b,c}}+F_{l}e_{g} \tag{F.0.1-4} $$
 
 式中： $ F_{l} $ ——在竖向荷载、水平荷载作用下，柱所承受的轴向压力设计值的层间差值减去柱顶冲切破坏锥体范围内板所承受的荷载设计值；
 
@@ -73,9 +73,9 @@ F.0.1 在竖向荷载、水平荷载作用下的板柱节点，其受冲切承�
 
 当节点受剪传递到临界截面周长两个方向的不平衡弯矩为  $ \alpha_{0x}M_{unb,x} $ 、 $ \alpha_{0y}M_{unb,y} $  时，等效集中反力设计值可按下列公式计算：
 
- $$ F_{l,\mathrm{e q}}=F_{l}+\tau_{\mathrm{u n b},\mathrm{m a x}}u_{\mathrm{m}}h_{0} $$ 
+$$ F_{l,\mathrm{e q}}=F_{l}+\tau_{\mathrm{u n b},\mathrm{m a x}}u_{\mathrm{m}}h_{0} \tag{F.0.1-5} $$
 
- $$ \tau_{\mathrm{unb,max}}=\frac{\alpha_{0\mathrm{x}}M_{\mathrm{unb,x}}a_{\mathrm{x}}}{I_{\mathrm{cx}}}+\frac{\alpha_{0\mathrm{y}}M_{\mathrm{unb,y}}a_{\mathrm{y}}}{I_{\mathrm{cy}}} $$ 
+$$ \tau_{\mathrm{unb,max}}=\frac{\alpha_{0\mathrm{x}}M_{\mathrm{unb,x}}a_{\mathrm{x}}}{I_{\mathrm{cx}}}+\frac{\alpha_{0\mathrm{y}}M_{\mathrm{unb,y}}a_{\mathrm{y}}}{I_{\mathrm{cy}}} \tag{F.0.1-6} $$
 
 式中： $ \tau_{unb,max} $  ——由受剪传递的双向不平衡弯矩在临界截面上产生的最大剪应力设计值；
 

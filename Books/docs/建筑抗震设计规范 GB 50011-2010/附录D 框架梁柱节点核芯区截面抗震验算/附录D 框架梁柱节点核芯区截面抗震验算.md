@@ -6,13 +6,13 @@
 
 D.1.1 一、二、三级框架梁柱节点核芯区组合的剪力设计值，应按下列公式确定：
 
- $$ V_{\mathrm{j}}=\frac{\eta_{\mathrm{jb}}\sum M_{\mathrm{b}}}{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}\Big(1-\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{H_{\mathrm{c}}-h_{\mathrm{b}}}\Big) $$ 
+ $$ V_{\mathrm{j}}=\frac{\eta_{\mathrm{jb}}\sum M_{\mathrm{b}}}{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}\Big(1-\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{H_{\mathrm{c}}-h_{\mathrm{b}}}\Big) \tag{D.1.1-1} $$
 
 一级框架结构和9度的一级框架可不按上式确定，但应符合下式：
 
- $$ V_{\mathrm{j}}=\frac{1.15\sum M_{\mathrm{bua}}}{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}\Big(1-\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{H_{\mathrm{c}}-h_{\mathrm{b}}}\Big) $$ 
+ $$ V_{\mathrm{j}}=\frac{1.15\sum M_{\mathrm{bua}}}{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}\Big(1-\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{H_{\mathrm{c}}-h_{\mathrm{b}}}\Big) \tag{D.1.1-2} $$
 
-式中： $ V_{i} $  ——梁柱节点核芯区组合的剪力设计值；
+式中： $ V_{j} $  ——梁柱节点核芯区组合的剪力设计值；
 
  $ h_{b0} $  ——梁截面的有效高度，节点两侧梁截面高度不等时可采用平均值；
 
@@ -22,11 +22,11 @@ D.1.1 一、二、三级框架梁柱节点核芯区组合的剪力设计值，�
 
  $ h_{b} $  ——梁的截面高度，节点两侧梁截面高度不等时可采用平均值；
 
- $ \eta_{b} $ ——强节点系数，对于框架结构，一级宜取1.5，二级宜取1.35，三级宜取1.2；对于其他结构中的框架，一级宜取1.35，二级宜取1.2，三级宜取1.1；
+ $ \eta_{jb} $ ——强节点系数，对于框架结构，一级宜取1.5，二级宜取1.35，三级宜取1.2；对于其他结构中的框架，一级宜取1.35，二级宜取1.2，三级宜取1.1；
 
  $ \sum M_{b} $  ——节点左右梁端反时针或顺时针方向组合弯矩设计值之和，一级框架节点左右梁端均为负弯矩时，绝对值较小的弯矩应取零；
 
- $ \sum M_{bun} $ ——节点左右梁端反时针或顺时针方向实配的正截面抗震受弯承载力所对应的弯矩值之和，可根据实配钢筋面积（计入受压筋）和材料强度标准值确定。
+ $ \sum M_{bua} $ ——节点左右梁端反时针或顺时针方向实配的正截面抗震受弯承载力所对应的弯矩值之和，可根据实配钢筋面积（计入受压筋）和材料强度标准值确定。
 
 D.1.2 核芯区截面有效验算宽度，应按下列规定采用：
 
@@ -34,11 +34,11 @@ D.1.2 核芯区截面有效验算宽度，应按下列规定采用：
 
 
 
- $$ b_{j}=b_{b}+0.5h_{c} $$ 
+ $$ b_{j}=b_{b}+0.5h_{c} \tag{D.1.2-1} $$
 
- $$ b_{\mathrm{j}}=b_{\mathrm{e}} $$ 
+ $$ b_{\mathrm{j}}=b_{\mathrm{e}} \tag{D.1.2-2} $$
 
-式中： $ b_{i} $  ——节点核芯区的截面有效验算宽度；
+式中： $ b_{j} $  ——节点核芯区的截面有效验算宽度；
 
  $ b_{b} $  ——梁截面宽度；
 
@@ -48,17 +48,17 @@ D.1.2 核芯区截面有效验算宽度，应按下列规定采用：
 
 2 当梁、柱的中线不重合且偏心距不大于柱宽的 1/4 时，核芯区的截面有效验算宽度可采用上款和下式计算结果的较小值。
 
- $$ b_{\mathrm{j}}=0.5(b_{\mathrm{b}}+b_{\mathrm{c}})+0.25h_{\mathrm{c}}-e $$ 
+ $$ b_{\mathrm{j}}=0.5(b_{\mathrm{b}}+b_{\mathrm{c}})+0.25h_{\mathrm{c}}-e \tag{D.1.2-3} $$
 
 式中：e ——梁与柱中线偏心距。
 
 D.1.3 节点核芯区组合的剪力设计值，应符合下列要求：
 
- $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}(0.30\eta_{\mathrm{j}}f_{\mathrm{c}}b_{\mathrm{j}}h_{\mathrm{j}}) $$ 
+ $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}(0.30\eta_{\mathrm{j}}f_{\mathrm{c}}b_{\mathrm{j}}h_{\mathrm{j}}) \tag{D.1.3} $$
 
-式中： $ \eta_{i} $  ——正交梁的约束影响系数；楼板为现浇、梁柱中线重合、四侧各梁截面宽度不小于该侧柱截面宽度的1/2，且正交方向梁高度不小于框架梁高度的3/4时，可采用1.5，9度的一级宜采用1.25；其他情况均采用1.0；
+式中： $ \eta_{j} $  ——正交梁的约束影响系数；楼板为现浇、梁柱中线重合、四侧各梁截面宽度不小于该侧柱截面宽度的1/2，且正交方向梁高度不小于框架梁高度的3/4时，可采用1.5，9度的一级宜采用1.25；其他情况均采用1.0；
 
- $ h_{i} $  ——节点核芯区的截面高度，可采用验算方向的柱截面高度；
+ $ h_{j} $  ——节点核芯区的截面高度，可采用验算方向的柱截面高度；
 
  $ \gamma_{RE} $  ——承载力抗震调整系数，可采用0.85。
 
@@ -66,11 +66,11 @@ D.1.4 节点核芯区截面抗震受剪承载力，应采用下列公式
 
 验算：
 
- $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}\Big(1.1\eta_{\mathrm{i}}f_{\mathrm{t}}b_{\mathrm{j}}h_{\mathrm{j}}+0.05\eta_{\mathrm{i}}N\frac{b_{\mathrm{j}}}{b_{\mathrm{c}}}+f_{\mathrm{yv}}A_{\mathrm{svj}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\Big) $$ 
+ $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}\Big(1.1\eta_{\mathrm{j}}f_{\mathrm{t}}b_{\mathrm{j}}h_{\mathrm{j}}+0.05\eta_{\mathrm{j}}N\frac{b_{\mathrm{j}}}{b_{\mathrm{c}}}+f_{\mathrm{yv}}A_{\mathrm{svj}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\Big) \tag{D.1.4-1} $$
 
 9 度的一级
 
- $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}\Big(0.9\eta_{\mathrm{j}}f_{\mathrm{t}}b_{\mathrm{j}}h_{\mathrm{j}}+f_{\mathrm{yv}}A_{\mathrm{svj}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\Big) $$ 
+ $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}\Big(0.9\eta_{\mathrm{j}}f_{\mathrm{t}}b_{\mathrm{j}}h_{\mathrm{j}}+f_{\mathrm{yv}}A_{\mathrm{svj}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\Big) \tag{D.1.4-2} $$
 
 式中：N——对应于组合剪力设计值的上柱组合轴向压力较小值，其取值不应大于柱的截面面积和混凝土轴心抗压强度设计值的乘积的50%，当N为拉力时，取N=0；
 
@@ -102,19 +102,19 @@ D.2.3 核芯区验算方法除应符合一般框架梁柱节点的要求外，�
 
 D.3.1 梁中线与柱中线重合时，圆柱框架梁柱节点核芯区组合的剪力设计值应符合下列要求：
 
- $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}(0.30\eta_{\mathrm{j}}f_{\mathrm{c}}A_{\mathrm{j}}) $$ 
+ $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}(0.30\eta_{\mathrm{j}}f_{\mathrm{c}}A_{\mathrm{j}}) \tag{D.3.1} $$
 
-式中： $ \eta_{i} $  ——正交梁的约束影响系数，按本规范第 D.1.3 条确定，其中柱截面宽度按柱直径采用；
+式中： $ \eta_{j} $  ——正交梁的约束影响系数，按本规范第 D.1.3 条确定，其中柱截面宽度按柱直径采用；
 
- $ A_{i} $  ——节点核芯区有效截面面积，梁宽 $ (b_{b}) $  不小于柱直径（D）之半时，取 $ A_{i}=0.8D^{2} $ ；梁宽 $ (b_{b}) $  小于柱直径（D）之半且不小于0.4D时，取 $ A_{i}=0.8D(b_{b}+D/2) $ 。
+ $ A_{j} $  ——节点核芯区有效截面面积，梁宽 $ (b_{b}) $  不小于柱直径（D）之半时，取 $ A_{j}=0.8D^{2} $ ；梁宽 $ (b_{b}) $  小于柱直径（D）之半且不小于0.4D时，取 $ A_{j}=0.8D(b_{b}+D/2) $ 。
 
 D.3.2 梁中线与柱中线重合时，圆柱框架梁柱节点核芯区截面抗震受剪承载力应采用下列公式验算：
 
- $$ \begin{aligned}V_{\mathrm{j}}\leqslant&\frac{1}{\gamma_{\mathrm{RE}}}\Big(1.5\eta_{\mathrm{j}}f_{\mathrm{t}}A_{\mathrm{j}}+0.05\eta_{\mathrm{j}}\frac{N}{D^{2}}A_{\mathrm{j}}+1.57f_{\mathrm{yv}}A_{\mathrm{sh}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\\&+f_{\mathrm{yv}}A_{\mathrm{svj}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\Big)\end{aligned} $$ 
+ $$ \begin{aligned}V_{\mathrm{j}}\leqslant&\frac{1}{\gamma_{\mathrm{RE}}}\Big(1.5\eta_{\mathrm{j}}f_{\mathrm{t}}A_{\mathrm{j}}+0.05\eta_{\mathrm{j}}\frac{N}{D^{2}}A_{\mathrm{j}}+1.57f_{\mathrm{yv}}A_{\mathrm{sh}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\\&+f_{\mathrm{yv}}A_{\mathrm{svj}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\Big)\end{aligned} \tag{D.3.2-1} $$
 
 9度的一级
 
- $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}\Big(1.2\eta_{\mathrm{j}}f_{\mathrm{t}}A_{\mathrm{j}}+1.57f_{\mathrm{yv}}A_{\mathrm{sh}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}+f_{\mathrm{yv}}A_{\mathrm{hvj}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\Big) $$ 
+ $$ V_{\mathrm{j}}\leqslant\frac{1}{\gamma_{\mathrm{RE}}}\Big(1.2\eta_{\mathrm{j}}f_{\mathrm{t}}A_{\mathrm{j}}+1.57f_{\mathrm{yv}}A_{\mathrm{sh}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}+f_{\mathrm{yv}}A_{\mathrm{hvj}}\frac{h_{\mathrm{b}0}-a_{\mathrm{s}}^{\prime}}{s}\Big) \tag{D.3.2-2} $$
 
 式中： $ A_{sh} $  ——单根圆形箍筋的截面面积；
 

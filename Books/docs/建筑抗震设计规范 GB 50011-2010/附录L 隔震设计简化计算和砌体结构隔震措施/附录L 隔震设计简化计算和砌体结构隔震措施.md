@@ -16,13 +16,13 @@ L.1.1 多层砌体结构及与砌体结构周期相当的结构采用隔震设�
 
 γ——地震影响系数的曲线下降段衰减指数，根据隔震层等效阻尼按本规范第5.1.5条确定；
 
- $ T_{8m} $  ——砌体结构采用隔震方案时的特征周期，根据本地区所属的设计地震分组按本规范第5.1.4条确定，但小于0.4s时应按0.4s采用；
+ $ T_{gm} $  ——砌体结构采用隔震方案时的特征周期，根据本地区所属的设计地震分组按本规范第5.1.4条确定，但小于0.4s时应按0.4s采用；
 
  $ T_{1} $  ——隔震后体系的基本周期，不应大于2.0s和5倍特征周期的较大值。
 
 2 与砌体结构周期相当的结构，其水平向减震系数宜根据隔震后整个体系的基本周期，按下式确定：
 
- $$ \beta=1.2\eta_{2}(T_{\mathrm{g}}/T_{\mathrm{1}})^{r}(T_{\mathrm{0}}/T_{\mathrm{g}})^{0.9} $$ 
+ $$ \beta=1.2\eta_{2}(T_{\mathrm{g}}/T_{\mathrm{1}})^{\gamma}(T_{\mathrm{0}}/T_{\mathrm{g}})^{0.9} $$
 
 式中： $ T_{0} $  ——非隔震结构的计算周期，当小于特征周期时应采用特征周期的数值；
 
@@ -44,13 +44,13 @@ g ——重力加速度。
 
 L.1.2 砌体结构及与其基本周期相当的结构，隔震层在罕遇地震下的水平剪力可按下式计算：
 
- $$ V_{\mathrm{c}}=\lambda_{\mathrm{s}}\alpha_{\mathrm{1}}(\zeta_{\mathrm{e q}})G $$ 
+ $$ V_{\mathrm{c}}=\lambda_{\mathrm{s}}\alpha_{\mathrm{1}}(\zeta_{\mathrm{e q}})G \tag{L.1.2} $$
 
 式中： $ V_{c} $  ——隔震层在罕遇地震下的水平剪力。
 
 L.1.3 砌体结构及与其基本周期相当的结构，隔震层质心处在罕遇地震下的水平位移可按下式计算：
 
- $$ u_{\mathrm{e}}=\lambda_{\mathrm{s}}\alpha_{\mathrm{l}}(\zeta_{\mathrm{e q}})G/K_{\mathrm{h}} $$ 
+ $$ u_{\mathrm{e}}=\lambda_{\mathrm{s}}\alpha_{1}(\zeta_{\mathrm{e q}})G/K_{\mathrm{h}} \tag{L.1.3} $$
 
 式中： $ \lambda_{s} $  ——近场系数；距发震断层5km以内取1.5；（5～10）
 
@@ -68,7 +68,7 @@ L.1.4 当隔震支座的平面布置为矩形或接近于矩形，但上部结�
 
 数可按下列公式估计：
 
- $$ \eta=1+12e s_{i}/(a^{2}+b^{2}) $$ 
+ $$ \eta=1+12e s_{i}/(a^{2}+b^{2}) \tag{L.1.4-1} $$
 
 式中：e——上部结构质心与隔震层刚度中心在垂直于地震作用方向的偏心距；
 
@@ -86,9 +86,9 @@ a, b ——隔震层平面的两个边长。
 <div style="text-align: center;">图 L.1.4 扭转计算示意图</div>
 
 
- $$ e=\sqrt{e_{x}^{2}+(0.85e_{y})^{2}} $$ 
+ $$ e=\sqrt{e_{x}^{2}+(0.85e_{y})^{2}} \tag{L.1.4-2} $$
 
- $$ e=\sqrt{e_{y}^{2}+(0.85e_{x})^{2}} $$ 
+ $$ e=\sqrt{e_{y}^{2}+(0.85e_{x})^{2}} \tag{L.1.4-3} $$
 
 式中： $ e_{x} $  —— y 方向地震作用时的偏心距；
 
@@ -126,16 +126,17 @@ L.2.3 丙类建筑隔震后上部砌体结构的抗震构造措施应符合下�
 
 
 
-<table border=1 style='margin: auto; width: max-content;'><tr><td colspan="3">房屋层数</td><td rowspan="2" colspan="2">设 置 部 位</td></tr><tr><td style='text-align: center;'>7度</td><td style='text-align: center;'>8度</td><td colspan="3">9度</td></tr><tr><td style='text-align: center;'>三、四</td><td style='text-align: center;'>二、三</td><td style='text-align: center;'></td><td rowspan="4">楼、电梯间四角， 楼梯斜段上下端对 应的墙体处；外墙 四角和对应转角； 错层部位横墙与外 纵墙交接处，较大 洞口两侧，大房间 内外墙交接处</td><td style='text-align: center;'>每隔12m或单元横墙与外墙 交接处</td></tr><tr><td style='text-align: center;'>五</td><td style='text-align: center;'>四</td><td style='text-align: center;'>二</td><td style='text-align: center;'>每隔三开间的横墙与外墙交 接处</td></tr><tr><td style='text-align: center;'>六、</td><td style='text-align: center;'>五</td><td style='text-align: center;'>三、四</td><td style='text-align: center;'>隔开间横墙（轴线）与外墙 交接处，山墙与内纵墙交接处； 9度四层，外纵墙与内墙 （轴线）交接处</td></tr><tr><td style='text-align: center;'>七</td><td style='text-align: center;'>六、七</td><td style='text-align: center;'>五</td><td style='text-align: center;'>内墙（轴线）与外墙交接处， 内墙局部较小墙垛处；内纵墙 与横墙（轴线）交接处</td></tr></table>
+<table border=1 style='margin: auto; width: max-content;'><tr><td colspan="3">房屋层数</td><td rowspan="2" colspan="2">设 置 部 位</td></tr><tr><td style='text-align: center;'>7度</td><td style='text-align: center;'>8度</td><td>9度</td></tr><tr><td style='text-align: center;'>三、四</td><td style='text-align: center;'>二、三</td><td style='text-align: center;'></td><td rowspan="4">楼、电梯间四角， 楼梯斜段上下端对 应的墙体处；外墙 四角和对应转角； 错层部位横墙与外 纵墙交接处，较大 洞口两侧，大房间 内外墙交接处</td><td style='text-align: center;'>每隔12m或单元横墙与外墙 交接处</td></tr><tr><td style='text-align: center;'>五</td><td style='text-align: center;'>四</td><td style='text-align: center;'>二</td><td style='text-align: center;'>每隔三开间的横墙与外墙交 接处</td></tr><tr><td style='text-align: center;'>六、</td><td style='text-align: center;'>五</td><td style='text-align: center;'>三、四</td><td style='text-align: center;'>隔开间横墙（轴线）与外墙 交接处，山墙与内纵墙交接处； 9度四层，外纵墙与内墙 （轴线）交接处</td></tr><tr><td style='text-align: center;'>七</td><td style='text-align: center;'>六、七</td><td style='text-align: center;'>五</td><td style='text-align: center;'>内墙（轴线）与外墙交接处， 内墙局部较小墙垛处；内纵墙 与横墙（轴线）交接处</td></tr></table>
 
 <div style="text-align: center;">表 L.2.3-2 隔震后混凝土小砌块房屋构造柱设置要求</div>
 
 
 
-<table border=1 style='margin: auto; width: max-content;'><tr><td colspan="3">房屋层数</td><td rowspan="2">设置部位</td><td rowspan="2">设置数量</td></tr><tr><td style='text-align: center;'>7度</td><td style='text-align: center;'>8度</td><td style='text-align: center;'>9度</td></tr><tr><td style='text-align: center;'>三、四</td><td style='text-align: center;'>二、三</td><td style='text-align: center;'></td><td style='text-align: center;'>外墙转角，楼梯间四角，楼梯斜段上下端对应的墙体处；大房间内外墙交接处；每隔12m或单元横墙与外墙交接处</td><td rowspan="2">外墙转角，灌实3个孔内外墙交接处，灌实4个孔</td></tr><tr><td style='text-align: center;'>五</td><td style='text-align: center;'>四</td><td style='text-align: center;'>二</td><td style='text-align: center;'>外墙转角，楼梯间四角，楼梯斜段上下端对应的墙体处；大房间内外墙交接处，山墙与内纵墙交接处，隔三开间横墙（轴线）与外纵墙交接处</td></tr><tr><td style='text-align: center;'>六</td><td style='text-align: center;'>五</td><td style='text-align: center;'>三</td><td style='text-align: center;'>外墙转角，楼梯间四角，楼梯斜段上下端对应的墙体处；大房间内外墙交接处，隔开间横墙（轴线）与外纵墙交接处，山墙与内纵墙交接处；8、9度时，外纵墙与横墙（轴线）交接处，大洞口两侧</td><td style='text-align: center;'>外墙转角，灌实5个孔内外墙交接处，灌实5个孔洞口两侧各灌实1个孔</td></tr></table>
-
-<div style="text-align: center;">续表L.2.3-2</div>
-
-
-
-<table border=1 style='margin: auto; width: max-content;'><tr><td colspan="3">房屋层数</td><td rowspan="2">设置部位</td><td rowspan="2">设置数量</td></tr><tr><td style='text-align: center;'>7度</td><td style='text-align: center;'>8度</td><td style='text-align: center;'>9度</td></tr><tr><td style='text-align: center;'>七</td><td style='text-align: center;'>六</td><td style='text-align: center;'>四</td><td style='text-align: center;'>外墙转角，楼梯间四角，楼梯斜段上下端对应的墙体处；各内外墙（轴线）与外墙交接处；内纵墙与横墙（轴线）交接处；洞口两侧</td><td style='text-align: center;'>外墙转角，灌实7个孔 内外墙交接处，灌实4个孔 内墙交接处，灌实4~5个孔 洞口两侧各灌实1个孔</td></tr></table>
+<table border="1" style="margin: auto; width: max-content;">
+<tr><td colspan="3">房屋层数</td><td rowspan="2">设置部位</td><td rowspan="2">设置数量</td></tr>
+<tr><td style="text-align: center;">7度</td><td style="text-align: center;">8度</td><td style="text-align: center;">9度</td></tr>
+<tr><td style="text-align: center;">三、四</td><td style="text-align: center;">二、三</td><td style="text-align: center;"></td><td style="text-align: center;">外墙转角，楼梯间四角，楼梯斜段上下端对应的墙体处；大房间内外墙交接处；每隔12m或单元横墙与外墙交接处</td><td rowspan="2">外墙转角，灌实3个孔内外墙交接处，灌实4个孔</td></tr>
+<tr><td style="text-align: center;">五</td><td style="text-align: center;">四</td><td style="text-align: center;">二</td><td style="text-align: center;">外墙转角，楼梯间四角，楼梯斜段上下端对应的墙体处；大房间内外墙交接处，山墙与内纵墙交接处，隔三开间横墙（轴线）与外纵墙交接处</td></tr>
+<tr><td style="text-align: center;">六</td><td style="text-align: center;">五</td><td style="text-align: center;">三</td><td style="text-align: center;">外墙转角，楼梯间四角，楼梯斜段上下端对应的墙体处；大房间内外墙交接处，隔开间横墙（轴线）与外纵墙交接处，山墙与内纵墙交接处；8、9度时，外纵墙与横墙（轴线）交接处，大洞口两侧</td><td style="text-align: center;">外墙转角，灌实5个孔内外墙交接处，灌实5个孔洞口两侧各灌实1个孔</td></tr>
+<tr><td style="text-align: center;">七</td><td style="text-align: center;">六</td><td style="text-align: center;">四</td><td style="text-align: center;">外墙转角，楼梯间四角，楼梯斜段上下端对应的墙体处；各内外墙（轴线）与外墙交接处；内纵墙与横墙（轴线）交接处；洞口两侧</td><td style="text-align: center;">外墙转角，灌实7个孔 内外墙交接处，灌实4个孔 内墙交接处，灌实4~5个孔 洞口两侧各灌实1个孔</td></tr>
+</table>

@@ -25,35 +25,35 @@ C.0.1 等截面焊接工字形和轧制 H 型钢（图 C.0.1）简支梁的整�
 <div style="text-align: center;">图 C.0.1 焊接工字形和轧制 H 型钢</div>
 
 
- $$ \varphi_{\mathrm{b}}=\beta_{\mathrm{b}}\frac{4320}{\lambda_{\mathrm{y}}^{2}}\cdot\frac{A h}{W_{\mathrm{x}}}\left[\sqrt{1+\left(\frac{\lambda_{\mathrm{y}}t_{1}}{4.4h}\right)^{2}}+\eta_{\mathrm{b}}\right]\varepsilon_{\mathrm{k}} $$ 
+ $$ \varphi_{\mathrm{b}}=\beta_{\mathrm{b}}\frac{4320}{\lambda_{\mathrm{y}}^{2}}\cdot\frac{A h}{W_{\mathrm{x}}}\left[\sqrt{1+\left(\frac{\lambda_{\mathrm{y}}t_{1}}{4.4h}\right)^{2}}+\eta_{\mathrm{b}}\right]\varepsilon_{\mathrm{k}} \tag{C.0.1-1} $$
 
- $$ \lambda_{\mathrm{y}}=\frac{l_{\mathrm{1}}}{i_{\mathrm{y}}} $$ 
+ $$ \lambda_{\mathrm{y}}=\frac{l_{\mathrm{1}}}{i_{\mathrm{y}}} \tag{C.0.1-2} $$
 
-截面不对称影响系数  $ \eta_{h} $  应按下列公式计算：
+截面不对称影响系数  $ \eta_{b} $  应按下列公式计算：
 
-对双轴对称截面（(图 C.0.1 (a)、(d)):
+对双轴对称截面（图 C.0.1（a）、（d））：
 
- $$ \eta_{\mathrm{b}}=0 $$ 
+ $$ \eta_{\mathrm{b}}=0 \tag{C.0.1-3} $$
 
 对单轴对称工字形截面（图 C.0.1（b）、（c））：
 
 加强受压翼缘
 
- $$ \eta_{\mathrm{b}}=0.8\big(2\alpha_{\mathrm{b}}-1\big) $$ 
+ $$ \eta_{\mathrm{b}}=0.8\big(2\alpha_{\mathrm{b}}-1\big) \tag{C.0.1-4} $$
 
 加强受拉翼缘
 
- $$ \eta_{\mathrm{b}}=2\alpha_{\mathrm{b}}-1 $$ 
+ $$ \eta_{\mathrm{b}}=2\alpha_{\mathrm{b}}-1 \tag{C.0.1-5} $$
 
- $$ \alpha_{\mathrm{b}}=\frac{I_{1}}{I_{1}+I_{2}} $$ 
+ $$ \alpha_{\mathrm{b}}=\frac{I_{1}}{I_{1}+I_{2}} \tag{C.0.1-6} $$
 
 当按公式（C.0.1-1）算得的 $ \varphi_{b} $ 值大于0.6时，应用下式计算的 $ \varphi_{b}^{\prime} $ 代替 $ \varphi_{b} $ 值：
 
- $$ \varphi_{\mathrm{b}}^{\prime} = 1.07-\frac{0.282}{\varphi_{\mathrm{b}}} \leq 1.0 $$ 
+ $$ \varphi_{\mathrm{b}}^{\prime} = 1.07-\frac{0.282}{\varphi_{\mathrm{b}}} \leq 1.0 \tag{C.0.1-7} $$
 
 式中： $ \beta_{b} $  ——梁整体稳定的等效弯矩系数，应按表 C.0.1 采用；
 
- $ \lambda_{v} $  ——梁在侧向支承点间对截面弱轴 y-y 的长细比；
+ $ \lambda_{y} $  ——梁在侧向支承点间对截面弱轴 y-y 的长细比；
 
 A——梁的毛截面面积；
 
@@ -69,7 +69,7 @@ h、 $ t_{1} $ ——梁截面的全高和受压翼缘厚度，等截面铆接�
 
 
 
-<table border=1 style='margin: auto; width: max-content;'><tr><td style='text-align: center;'>项次</td><td style='text-align: center;'>侧向支承</td><td colspan="2">荷载</td><td style='text-align: center;'>ξ≤2.0</td><td style='text-align: center;'>ξ&gt;2.0</td><td style='text-align: center;'>适用范围</td></tr><tr><td style='text-align: center;'>1</td><td rowspan="4">跨中无侧向支承</td><td rowspan="2">均布荷载作用在</td><td style='text-align: center;'>上翼缘</td><td style='text-align: center;'>0.69+0.13ξ</td><td style='text-align: center;'>0.95</td><td rowspan="4">图C.0.1(a)、(b)和(d)的截面</td></tr><tr><td style='text-align: center;'>2</td><td style='text-align: center;'>下翼缘</td><td style='text-align: center;'>1.73-0.20ξ</td><td style='text-align: center;'>1.33</td></tr><tr><td style='text-align: center;'>3</td><td rowspan="2">集中荷载作用在</td><td style='text-align: center;'>上翼缘</td><td style='text-align: center;'>0.73+0.18ξ</td><td style='text-align: center;'>1.09</td></tr><tr><td style='text-align: center;'>4</td><td style='text-align: center;'>下翼缘</td><td style='text-align: center;'>2.23-0.28ξ</td><td style='text-align: center;'>1.67</td></tr><tr><td style='text-align: center;'>5</td><td rowspan="3">跨度中点有一个侧向支承点</td><td rowspan="2">均布荷载作用在</td><td style='text-align: center;'>上翼缘</td><td colspan="2">1.15</td><td rowspan="6">图C.0.1中的所有截面</td></tr><tr><td style='text-align: center;'>6</td><td style='text-align: center;'>下翼缘</td><td colspan="2">1.40</td></tr><tr><td style='text-align: center;'>7</td><td colspan="2">集中荷载作用在截面高度的任意位置</td><td colspan="2">1.75</td></tr><tr><td style='text-align: center;'>8</td><td rowspan="2">跨中有不少于两个等距离侧向支承点</td><td rowspan="2">任意荷载作用在</td><td style='text-align: center;'>上翼缘</td><td colspan="2">1.20</td></tr><tr><td style='text-align: center;'>9</td><td style='text-align: center;'>下翼缘</td><td colspan="2">1.40</td></tr><tr><td style='text-align: center;'>10</td><td colspan="3">梁端有弯矩,但跨中无荷载作用</td><td colspan="2">1.75-1.05(M2/M1)+0.3(M2/M1)2但≤2.3</td></tr></table>
+<table border=1 style='margin: auto; width: max-content;'><tr><td style='text-align: center;'>项次</td><td style='text-align: center;'>侧向支承</td><td colspan="2">荷载</td><td style='text-align: center;'>ξ≤2.0</td><td style='text-align: center;'>ξ&gt;2.0</td><td style='text-align: center;'>适用范围</td></tr><tr><td style='text-align: center;'>1</td><td rowspan="4">跨中无侧向支承</td><td rowspan="2">均布荷载作用在</td><td style='text-align: center;'>上翼缘</td><td style='text-align: center;'>0.69+0.13ξ</td><td style='text-align: center;'>0.95</td><td rowspan="4">图C.0.1(a)、(b)和(d)的截面</td></tr><tr><td style='text-align: center;'>2</td><td style='text-align: center;'>下翼缘</td><td style='text-align: center;'>1.73-0.20ξ</td><td style='text-align: center;'>1.33</td></tr><tr><td style='text-align: center;'>3</td><td rowspan="2">集中荷载作用在</td><td style='text-align: center;'>上翼缘</td><td style='text-align: center;'>0.73+0.18ξ</td><td style='text-align: center;'>1.09</td></tr><tr><td style='text-align: center;'>4</td><td style='text-align: center;'>下翼缘</td><td style='text-align: center;'>2.23-0.28ξ</td><td style='text-align: center;'>1.67</td></tr><tr><td style='text-align: center;'>5</td><td rowspan="3">跨度中点有一个侧向支承点</td><td rowspan="2">均布荷载作用在</td><td style='text-align: center;'>上翼缘</td><td colspan="2">1.15</td><td rowspan="6">图C.0.1中的所有截面</td></tr><tr><td style='text-align: center;'>6</td><td style='text-align: center;'>下翼缘</td><td colspan="2">1.40</td></tr><tr><td style='text-align: center;'>7</td><td colspan="2">集中荷载作用在截面高度的任意位置</td><td colspan="2">1.75</td></tr><tr><td style='text-align: center;'>8</td><td rowspan="2">跨中有不少于两个等距离侧向支承点</td><td rowspan="2">任意荷载作用在</td><td style='text-align: center;'>上翼缘</td><td colspan="2">1.20</td></tr><tr><td style='text-align: center;'>9</td><td style='text-align: center;'>下翼缘</td><td colspan="2">1.40</td></tr><tr><td style='text-align: center;'>10</td><td colspan="3">梁端有弯矩,但跨中无荷载作用</td><td colspan="2">1.75-1.05(M2/M1)+0.3(M<sub>2</sub>/M<sub>1</sub>)<sup>2</sup>但≤2.3</td></tr></table>
 
 注：1  $ \xi $  为参数， $ \xi=\frac{l_{1}t_{1}}{b_{1}h} $ ，其中 $ b_{1} $ 为受压翼缘的宽度。
 
@@ -101,7 +101,7 @@ C.0.2 轧制普通工字形简支梁的整体稳定系数  $ \varphi_{b} $  应�
 
 C.0.3 轧制槽钢简支梁的整体稳定系数，不论荷载的形式和荷载作用点在截面高度上的位置，均可按下式计算：
 
- $$ \varphi_{\mathrm{b}}=\frac{570b t}{l_{\mathrm{l}}h}\cdot\varepsilon_{\mathrm{k}}^{2} $$ 
+ $$ \varphi_{\mathrm{b}}=\frac{570b t}{l_{1}h}\cdot\varepsilon_{\mathrm{k}}^{2} \tag{C.0.3} $$
 
 式中：h、b、t——分别为槽钢截面的高度、翼缘宽度和平均厚度。
 
@@ -125,11 +125,11 @@ C.0.5 均匀弯曲的受弯构件，当  $ \lambda_{y} \leq 120\varepsilon_{k} $
 
 双轴对称
 
- $$ \varphi_{\mathrm{b}}=1.07-\frac{\lambda_{\mathrm{y}}^{2}}{44000\varepsilon_{\mathrm{k}}^{2}} $$ 
+ $$ \varphi_{\mathrm{b}}=1.07-\frac{\lambda_{\mathrm{y}}^{2}}{44000\varepsilon_{\mathrm{k}}^{2}} \tag{C.0.5-1} $$
 
 单轴对称
 
- $$ \varphi_{\mathrm{b}}=1.07-\frac{W_{\mathrm{x}}}{\left(2\alpha_{\mathrm{b}}+0.1\right)A h}\cdot\frac{\lambda_{\mathrm{y}}^{2}}{14000\varepsilon_{\mathrm{k}}^{2}} $$ 
+ $$ \varphi_{\mathrm{b}}=1.07-\frac{W_{\mathrm{x}}}{\left(2\alpha_{\mathrm{b}}+0.1\right)A h}\cdot\frac{\lambda_{\mathrm{y}}^{2}}{14000\varepsilon_{\mathrm{k}}^{2}} \tag{C.0.5-2} $$
 
 2 弯矩作用在对称轴平面，绕 x 轴的 T 形截面：
 
@@ -137,14 +137,14 @@ C.0.5 均匀弯曲的受弯构件，当  $ \lambda_{y} \leq 120\varepsilon_{k} $
 
 双角钢 T 形截面
 
- $$ \varphi_{\mathrm{b}}=1-0.0017\lambda_{\mathrm{y}}/\varepsilon_{\mathrm{k}} $$ 
+ $$ \varphi_{\mathrm{b}}=1-0.0017\lambda_{\mathrm{y}}/\varepsilon_{\mathrm{k}} \tag{C.0.5-3} $$
 
 剖分 T 型钢和两板组合 T 形截面
 
- $$ \varphi_{\mathrm{b}}=1-0.0022\lambda_{\mathrm{y}}/\varepsilon_{\mathrm{k}} $$ 
+ $$ \varphi_{\mathrm{b}}=1-0.0022\lambda_{\mathrm{y}}/\varepsilon_{\mathrm{k}} \tag{C.0.5-4} $$
 
 2) 弯矩使翼缘受拉且腹板宽厚比不大于  $ 18 \varepsilon_{k} $  时：
 
- $$ \varphi_{\mathrm{b}}=1-0.0005\lambda_{\mathrm{y}}/\varepsilon_{\mathrm{k}} $$ 
+ $$ \varphi_{\mathrm{b}}=1-0.0005\lambda_{\mathrm{y}}/\varepsilon_{\mathrm{k}} \tag{C.0.5-5} $$
 
 当按公式（C.0.5-1）和公式（C.0.5-2）算得的 $ \varphi_{b} $ 值大于1.0时，取 $ \varphi_{b}=1.0 $ 。

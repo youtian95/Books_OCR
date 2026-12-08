@@ -1,29 +1,31 @@
 /**
- * 格式化脚本 (formatting.js)
- * 包含客户端的交互增强和样式调整
+ * 读取已渲染的规范页面，按条款标题归拢正文，再为页面添加返回上一处的按钮。
  */
 
 (function() {
     'use strict';
 
     /**
-     * 初始化段落格式化
-     * 目前主要逻辑已迁移至服务端 hooks.py，此处保留用于后续可能的客户端调整
+     * 将三级编号标题与下一处同级或更高标题之间的正文放入一个内容框。
      */
-    function initParagraphFormatting() {
-        // 选择内容区域的所有段落
-        var paragraphs = document.querySelectorAll('.md-typeset p');
-        
-        // 正则表达式匹配：
-        // 1. 可选的大写字母加点 (如 L.)
-        // 2. 数字
-        // 3. 接着是 .数字 (至少出现一次，如 .1)
-        // 示例匹配: 1.1.1, L.1.1, 5.2.3, A.1.2
-        var regex = /^([A-Z]\.\d+(\.\d+)+|\d+(\.\d+){2,})/;
-        
-        // paragraphs.forEach(function(p) {
-        //     // 客户端格式化逻辑（如果需要）
-        // });
+    function groupClauseContent() {
+        const headings = document.querySelectorAll('.md-content__inner > :is(h1, h2, h3, h4)');
+        const clauseId = /^sec-(?:[A-Z]|\d+)\.\d+\.\d+$/;
+
+        for (const [index, heading] of headings.entries()) {
+            const nextHeading = headings[index + 1];
+            const first = heading.nextElementSibling;
+            if (!clauseId.test(heading.id) || !first || first === nextHeading) continue;
+
+            const content = document.createElement('div');
+            content.className = 'clause-content';
+            heading.after(content);
+
+            // 移动已有节点，保留公式、引用锚点及图表的内部结构。
+            while (content.nextSibling && content.nextSibling !== nextHeading) {
+                content.append(content.nextSibling);
+            }
+        }
     }
 
     /**
@@ -82,7 +84,7 @@
      * 主入口
      */
     document.addEventListener("DOMContentLoaded", function() {
-        initParagraphFormatting();
+        groupClauseContent();
         initBackButton();
     });
 

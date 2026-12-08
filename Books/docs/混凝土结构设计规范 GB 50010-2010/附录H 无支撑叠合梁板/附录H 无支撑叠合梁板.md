@@ -1,4 +1,4 @@
-附录 H 无支撑叠合梁板
+# 附录 H 无支撑叠合梁板
 
 H.0.1 施工阶段不加支撑的叠合受弯构件（梁、板），内力应分别按下列两个阶段计算。
 
@@ -88,15 +88,15 @@ H.0.5 预应力混凝土叠合受弯构件，其预制构件和叠合构件应�
 
 H.0.6 预应力混凝土叠合构件，应按本规范第7.1.5条的规定进行斜截面抗裂验算；混凝土的主拉应力及主压应力应考虑叠合构件受力特点，并按本规范第7.1.6条的规定计算。
 
-H. 0.7 钢筋混凝土叠合受弯构件在荷载准永久组合下，其纵向受拉钢筋的应力  $ \sigma_{sq} $  应符合下列规定：
+H.0.7 钢筋混凝土叠合受弯构件在荷载准永久组合下，其纵向受拉钢筋的应力  $ \sigma_{sq} $  应符合下列规定：
 
  $$ \sigma_{sq}\leqslant0.9f_{y} $$ 
 
  $$ \sigma_{\mathrm{sq}}=\sigma_{\mathrm{s1k}}+\sigma_{\mathrm{s2q}} $$ 
 
-在弯矩  $ M_{1Gk} $  作用下，预制构件纵向受拉钢筋的应力  $ \sigma_{slk} $  可按下列公式计算：
+在弯矩  $ M_{1Gk} $  作用下，预制构件纵向受拉钢筋的应力  $ \sigma_{s1k} $  可按下列公式计算：
 
- $$ \sigma_{\mathrm{s l k}}=\frac{M_{\mathrm{1G k}}}{0.87A_{\mathrm{s}}h_{01}} $$ 
+ $$ \sigma_{\mathrm{s1k}}=\frac{M_{\mathrm{1G k}}}{0.87A_{\mathrm{s}}h_{01}} $$
 
 式中： $ h_{01} $  ——预制构件截面有效高度。
 
@@ -104,23 +104,23 @@ H. 0.7 钢筋混凝土叠合受弯构件在荷载准永久组合下，其纵向�
 
  $$ \sigma_{s2q}=\frac{0.5\Big(1+\frac{h_{1}}{h}\Big)M_{2q}}{0.87A_{s}h_{0}} $$ 
 
-当  $ M_{1Gk}<0.35M_{1u} $  时，公式（H.0.7-4）中的  $ 0.5\left(1+\frac{h_{1}}{h}\right) $  值应取等于 1.0；此处， $ M_{1u} $  为预制构件正截面受弯承载力设计值，应按本规范第 6.2 节计算，但式中应取等号，并以  $ M_{1u} $  代替  $ M_{\circ} $ 
+当  $ M_{1Gk}<0.35M_{1u} $  时，公式（H.0.7-4）中的  $ 0.5\left(1+\frac{h_{1}}{h}\right) $  值应取等于 1.0；此处， $ M_{1u} $  为预制构件正截面受弯承载力设计值，应按本规范第 6.2 节计算，但式中应取等号，并以  $ M_{1u} $  代替  $ M $
 
 H.0.8 混凝土叠合构件应验算裂缝宽度，按荷载准永久组合或标准组合并考虑长期作用影响所计算的最大裂缝宽度  $ w_{max} $ ，不应超过本规范第 3.4 节规定的最大裂缝宽度限值。
 
-按荷载准永久组合或标准组合并考虑长期作用影响的最大裂缝宽度  $ \omega_{max} $  可按下列公式计算：
+按荷载准永久组合或标准组合并考虑长期作用影响的最大裂缝宽度  $ w_{max} $  可按下列公式计算：
 
 钢筋混凝土构件
 
- $$ w_{\mathrm{m a x}}=2\frac{\psi(\sigma_{\mathrm{s l k}}+\sigma_{\mathrm{s2q}})}{E_{\mathrm{s}}}\Big(1.9c+0.08\frac{d_{\mathrm{e q}}}{\rho_{\mathrm{t e l}}}\Big) $$ 
+ $$ w_{\mathrm{m a x}}=2\frac{\psi(\sigma_{\mathrm{s1k}}+\sigma_{\mathrm{s2q}})}{E_{\mathrm{s}}}\Big(1.9c+0.08\frac{d_{\mathrm{e q}}}{\rho_{\mathrm{t e l}}}\Big) $$
 
- $$ \psi=1.1-\frac{0.65f_{\mathrm{tkl}}}{\rho_{\mathrm{tel}}\sigma_{\mathrm{slk}}+\rho_{\mathrm{te}}\sigma_{\mathrm{s2q}}} $$ 
+ $$ \psi=1.1-\frac{0.65f_{\mathrm{tk1}}}{\rho_{\mathrm{tel}}\sigma_{\mathrm{slk}}+\rho_{\mathrm{te}}\sigma_{\mathrm{s2q}}} $$
 
 预应力混凝土构件
 
- $$ \omega_{\mathrm{m a x}}=1.6\frac{\psi(\sigma_{\mathrm{s l k}}+\sigma_{\mathrm{s2k}})}{E_{\mathrm{s}}}\Big(1.9c+0.08\frac{d_{\mathrm{e q}}}{\rho_{\mathrm{t e l}}}\Big) $$ 
+ $$ w_{max}=1.6\frac{\psi(\sigma_{\mathrm{s1k}}+\sigma_{\mathrm{s2k}})}{E_{\mathrm{s}}}\Big(1.9c+0.08\frac{d_{\mathrm{e q}}}{\rho_{\mathrm{t e l}}}\Big) $$
 
- $$ \psi=1.1-\frac{0.65f_{\mathrm{tkl}}}{\rho_{\mathrm{tel}}\sigma_{\mathrm{slk}}+\rho_{\mathrm{te}}\sigma_{\mathrm{s2k}}} $$ 
+ $$ \psi=1.1-\frac{0.65f_{\mathrm{tk1}}}{\rho_{\mathrm{tel}}\sigma_{\mathrm{s1k}}+\rho_{\mathrm{te}}\sigma_{\mathrm{s2k}}} $$
 
 式中： $ d_{eq} $  ——受拉区纵向钢筋的等效直径，按本规范第7.1.2条的规定计算；
 
@@ -132,15 +132,15 @@ H.0.9 叠合构件应按本规范第7.2.1条的规定进行正常使用极限状
 
 钢筋混凝土构件
 
- $$ B=\frac{M_{\mathrm{q}}}{\left(\frac{B_{\mathrm{s}2}}{B_{\mathrm{s l}}}-1\right)M_{\mathrm{1G k}}+\theta M_{\mathrm{q}}}B_{\mathrm{s}2} $$ 
+$$ B=\frac{M_{\mathrm{q}}}{\left(\frac{B_{\mathrm{s}2}}{B_{\mathrm{s1}}}-1\right)M_{\mathrm{1G k}}+\theta M_{\mathrm{q}}}B_{\mathrm{s}2} \tag{H.0.9-1} $$
 
 预应力混凝土构件
 
- $$ B=\frac{M_{\mathrm{k}}}{\left(\frac{B_{\mathrm{s}2}}{B_{\mathrm{s}1}}-1\right)M_{\mathrm{lgk}}+(\theta-1)M_{\mathrm{q}}+M_{\mathrm{k}}}B_{\mathrm{s}2}\left(\mathrm{H}.0.9-2\right) $$ 
+$$ B=\frac{M_{\mathrm{k}}}{\left(\frac{B_{\mathrm{s}2}}{B_{\mathrm{s}1}}-1\right)M_{\mathrm{1Gk}}+(\theta-1)M_{\mathrm{q}}+M_{\mathrm{k}}}B_{\mathrm{s}2} \tag{H.0.9-2} $$
 
- $$ M_{\mathrm{k}}=M_{\mathrm{1Gk}}+M_{\mathrm{2k}} $$ 
+$$ M_{\mathrm{k}}=M_{\mathrm{1Gk}}+M_{\mathrm{2k}} \tag{H.0.9-3} $$
 
- $$ M_{\mathrm{q}}=M_{\mathrm{1Gk}}+M_{\mathrm{2Gk}}+\psi_{\mathrm{q}}M_{\mathrm{2Qk}} $$ 
+$$ M_{\mathrm{q}}=M_{\mathrm{1Gk}}+M_{\mathrm{2Gk}}+\psi_{\mathrm{q}}M_{\mathrm{2Qk}} \tag{H.0.9-4} $$
 
 式中： $ \theta $ ——考虑荷载长期作用对挠度增大的影响系数，按本规范第7.2.5条采用；
 
@@ -148,7 +148,7 @@ H.0.9 叠合构件应按本规范第7.2.1条的规定进行正常使用极限状
 
  $ M_{q} $  ——叠合构件按荷载准永久组合计算的弯矩值；
 
- $ B_{sl} $ ——预制构件的短期刚度，按本规范第 H.0.10 条取用；
+ $ B_{s1} $ ——预制构件的短期刚度，按本规范第 H.0.10 条取用；
 
  $ B_{s2} $ ——叠合构件第二阶段的短期刚度，按本规范第H.0.10条取用；
 
@@ -158,11 +158,11 @@ H.0.10 荷载准永久组合或标准组合下叠合式受弯构件正弯矩区�
 
 1 钢筋混凝土叠合构件
 
-1）预制构件的短期刚度  $ B_{sl} $  可按本规范公式（7.2.3-1）计算。
+1）预制构件的短期刚度  $ B_{s1} $  可按本规范公式（7.2.3-1）计算。
 
 2）叠合构件第二阶段的短期刚度可按下列公式计算：
 
- $$ B_{\mathrm{s}2}=\frac{E_{\mathrm{s}}A_{\mathrm{s}}h_{0}^{2}}{0.7+0.6\frac{h_{1}}{h}+\frac{45\alpha_{\mathrm{E}}\rho}{1+3.5\gamma_{\mathrm{f}}^{\prime}}} $$ 
+ $$ B_{\mathrm{s}2}=\frac{E_{\mathrm{s}}A_{\mathrm{s}}h_{0}^{2}}{0.7+0.6\frac{h_{1}}{h}+\frac{45\alpha_{\mathrm{E}}\rho}{1+3.5\gamma_{\mathrm{f}}^{\prime}}} \tag{H.0.10-1} $$
 
 式中： $ \alpha_{E} $  ——钢筋弹性模量与叠合层混凝土弹性模量的比值： $ \alpha_{E} $ 
 
@@ -170,16 +170,16 @@ H.0.10 荷载准永久组合或标准组合下叠合式受弯构件正弯矩区�
 
 2 预应力混凝土叠合构件
 
-1）预制构件的短期刚度  $ B_{sl} $  可按本规范公式（7.2.3-2）计算。
+1）预制构件的短期刚度  $ B_{s1} $  可按本规范公式（7.2.3-2）计算。
 
 2）叠合构件第二阶段的短期刚度可按下列公式计算：
 
- $$ B_{\mathrm{s}2}=0.7E_{\mathrm{c}1}I_{0} $$ 
+ $$ B_{\mathrm{s}2}=0.7E_{\mathrm{c}1}I_{0} \tag{H.0.10-2} $$
 
-式中： $ E_{cl} $  ——预制构件的混凝土弹性模量；
+式中： $ E_{c1} $  ——预制构件的混凝土弹性模量；
 
  $ I_{0} $ ——叠合构件换算截面的惯性矩，此时，叠合层的混凝土截面面积应按弹性模量比换算成预制构件混凝土的截面面积。
 
-H.0.11 荷载准永久组合或标准组合下叠合式受弯构件负弯矩区段内第二阶段的短期刚度  $ B_{s2} $  可按本规范公式（7.2.3-1）计算，其中，弹性模量的比值取  $ \alpha_{E}=E_{s}/E_{cl} $  。
+H.0.11 荷载准永久组合或标准组合下叠合式受弯构件负弯矩区段内第二阶段的短期刚度  $ B_{s2} $  可按本规范公式（7.2.3-1）计算，其中，弹性模量的比值取  $ \alpha_{E}=E_{s}/E_{c1} $  。
 
 H.0.12 预应力混凝土叠合构件在使用阶段的预应力反拱值可用结构力学方法按预制构件的刚度进行计算。在计算中，预应力钢筋的应力应扣除全部预应力损失；考虑预应力长期影响，可将计算所得的预应力反拱值乘以增大系数1.75。

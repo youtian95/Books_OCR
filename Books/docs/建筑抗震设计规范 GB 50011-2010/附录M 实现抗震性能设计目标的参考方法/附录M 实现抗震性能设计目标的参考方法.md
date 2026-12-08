@@ -32,7 +32,7 @@ M.1.1 结构构件可按下列规定选择实现抗震性能要求的抗震承�
 
 <table border=1 style='margin: auto; width: max-content;'><tr><td style='text-align: center;'>性能要求</td><td style='text-align: center;'>构造的抗震等级</td></tr><tr><td style='text-align: center;'>性能1</td><td style='text-align: center;'>基本抗震构造。可按常规设计的有关规定降低二度采用，但不得低于6度，且不发生脆性破坏</td></tr><tr><td style='text-align: center;'>性能2</td><td style='text-align: center;'>低延性构造。可按常规设计的有关规定降低一度采用，当构件的承载力高于多遇地震提高二度的要求时，可按降低二度采用；均不得低于6度，且不发生脆性破坏</td></tr><tr><td style='text-align: center;'>性能3</td><td style='text-align: center;'>中等延性构造。当构件的承载力高于多遇地震提高一度的要求时，可按常规设计的有关规定降低一度且不低于6度采用，否则仍按常规设计的规定采用</td></tr><tr><td style='text-align: center;'>性能4</td><td style='text-align: center;'>高延性构造。仍按常规设计的有关规定采用</td></tr></table>
 
-M.1.2 结构构件承载力按不同要求进行复核时，地震内力计算266
+M.1.2 结构构件承载力按不同要求进行复核时，地震内力计算
 
 和调整、地震作用效应组合、材料强度取值和验算方法，应符合下列要求：
 
@@ -44,7 +44,7 @@ M.1.2 结构构件承载力按不同要求进行复核时，地震内力计算26
 
  $ \lambda $ ——按非抗震性能设计考虑抗震等级的地震效应调整系数；
 
-考虑部分次要构件进入塑性的刚度降低或消能减震结构附加的阻尼影响。
+$ \zeta $ ——考虑部分次要构件进入塑性的刚度降低或消能减震结构附加的阻尼影响。
 
 其他符号同非抗震性能设计。
 
@@ -54,7 +54,7 @@ M.1.2 结构构件承载力按不同要求进行复核时，地震内力计算26
 
 式中：I——表示设防烈度地震动或罕遇地震动，隔震结构包含水平向减震影响；
 
-考虑部分次要构件进入塑性的刚度降低或消能减震结构附加的阻尼影响。
+$ \zeta $ ——考虑部分次要构件进入塑性的刚度降低或消能减震结构附加的阻尼影响。
 
 3 结构构件承载力按标准值复核时，应采用不计入风荷载效应的地震作用效应标准组合，并按下式验算：
 
@@ -62,7 +62,7 @@ M.1.2 结构构件承载力按不同要求进行复核时，地震内力计算26
 
 式中：I——表示设防地震动或罕遇地震动，隔震结构包含水平向减震影响；
 
-考虑部分次要构件进入塑性的刚度降低或消能减震结构附加的阻尼影响；
+$ \zeta $ ——考虑部分次要构件进入塑性的刚度降低或消能减震结构附加的阻尼影响；
 
  $ R_{k} $ ——按材料强度标准值计算的承载力。
 
@@ -94,7 +94,7 @@ M.1.3 结构竖向构件在设防地震、罕遇地震作用下的层间弹塑�
 
 式中： $ \triangle u_{p}\left(\cdots\right) $  ——竖向构件在设防地震或罕遇地震下计入重力二阶效应和阻尼影响取决于其实际承载力的弹塑性层间位移角；对高宽比大于3的结构，可扣除整体转动的影响；
 
- $$ \left[\triangle u\right]——弹塑性位移角限值，应根据性能控制目标 $$ 
+ $ [\triangle u] $ ——弹塑性位移角限值，应根据性能控制目标
 
 确定；整个结构中变形最大部位的竖向构件，轻微损坏可取中等破坏的一半，中等破坏可取本规范表5.5.1和表5.5.5规定值的平均值，不严重破坏按小于本规范表5.5.5规定值的0.9倍控制。
 
@@ -114,13 +114,23 @@ M.2.2 建筑围护墙、附属构件及固定储物柜等进行抗震性能设�
 
 
 
-<table border=1 style='margin: auto; width: max-content;'><tr><td rowspan="2">构件、部件名称</td><td rowspan="2">构件类别系数</td><td colspan="2">功能系数</td></tr><tr><td style='text-align: center;'>乙类</td><td style='text-align: center;'>丙类</td></tr><tr><td style='text-align: center;'>非承重外墙:</td><td style='text-align: center;'></td><td style='text-align: center;'></td><td style='text-align: center;'></td></tr><tr><td style='text-align: center;'>围护墙</td><td style='text-align: center;'>0.9</td><td style='text-align: center;'>1.4</td><td style='text-align: center;'>1.0</td></tr><tr><td style='text-align: center;'>玻璃幕墙等</td><td style='text-align: center;'>0.9</td><td style='text-align: center;'>1.4</td><td style='text-align: center;'>1.4</td></tr></table>
-
-<div style="text-align: center;">续表 M.2.2</div>
-
-
-
-<table border=1 style='margin: auto; width: max-content;'><tr><td rowspan="2">构件、部件名称</td><td rowspan="2">构件类别系数</td><td colspan="2">功能系数</td></tr><tr><td style='text-align: center;'>乙类</td><td style='text-align: center;'>丙类</td></tr><tr><td style='text-align: center;'>连接：</td><td style='text-align: center;'></td><td style='text-align: center;'></td><td style='text-align: center;'></td></tr><tr><td style='text-align: center;'>墙体连接件</td><td style='text-align: center;'>1.0</td><td style='text-align: center;'>1.4</td><td style='text-align: center;'>1.0</td></tr><tr><td style='text-align: center;'>饰面连接件</td><td style='text-align: center;'>1.0</td><td style='text-align: center;'>1.0</td><td style='text-align: center;'>0.6</td></tr><tr><td style='text-align: center;'>防火顶棚连接件</td><td style='text-align: center;'>0.9</td><td style='text-align: center;'>1.0</td><td style='text-align: center;'>1.0</td></tr><tr><td style='text-align: center;'>非防火顶棚连接件</td><td style='text-align: center;'>0.6</td><td style='text-align: center;'>1.0</td><td style='text-align: center;'>0.6</td></tr><tr><td style='text-align: center;'>附属构件：</td><td style='text-align: center;'></td><td style='text-align: center;'></td><td style='text-align: center;'></td></tr><tr><td style='text-align: center;'>标志或广告牌等</td><td style='text-align: center;'>1.2</td><td style='text-align: center;'>1.0</td><td style='text-align: center;'>1.0</td></tr><tr><td style='text-align: center;'>高于2.4m储物柜支架：</td><td style='text-align: center;'></td><td style='text-align: center;'></td><td style='text-align: center;'></td></tr><tr><td style='text-align: center;'>货架（柜）文件柜</td><td style='text-align: center;'>0.6</td><td style='text-align: center;'>1.0</td><td style='text-align: center;'>0.6</td></tr><tr><td style='text-align: center;'>文物柜</td><td style='text-align: center;'>1.0</td><td style='text-align: center;'>1.4</td><td style='text-align: center;'>1.0</td></tr></table>
+<table border="1" style="margin: auto; width: max-content;">
+<tr><td rowspan="2">构件、部件名称</td><td rowspan="2">构件类别系数</td><td colspan="2">功能系数</td></tr>
+<tr><td style="text-align: center;">乙类</td><td style="text-align: center;">丙类</td></tr>
+<tr><td style="text-align: center;">非承重外墙:</td><td style="text-align: center;"></td><td style="text-align: center;"></td><td style="text-align: center;"></td></tr>
+<tr><td style="text-align: center;">围护墙</td><td style="text-align: center;">0.9</td><td style="text-align: center;">1.4</td><td style="text-align: center;">1.0</td></tr>
+<tr><td style="text-align: center;">玻璃幕墙等</td><td style="text-align: center;">0.9</td><td style="text-align: center;">1.4</td><td style="text-align: center;">1.4</td></tr>
+<tr><td style="text-align: center;">连接：</td><td style="text-align: center;"></td><td style="text-align: center;"></td><td style="text-align: center;"></td></tr>
+<tr><td style="text-align: center;">墙体连接件</td><td style="text-align: center;">1.0</td><td style="text-align: center;">1.4</td><td style="text-align: center;">1.0</td></tr>
+<tr><td style="text-align: center;">饰面连接件</td><td style="text-align: center;">1.0</td><td style="text-align: center;">1.0</td><td style="text-align: center;">0.6</td></tr>
+<tr><td style="text-align: center;">防火顶棚连接件</td><td style="text-align: center;">0.9</td><td style="text-align: center;">1.0</td><td style="text-align: center;">1.0</td></tr>
+<tr><td style="text-align: center;">非防火顶棚连接件</td><td style="text-align: center;">0.6</td><td style="text-align: center;">1.0</td><td style="text-align: center;">0.6</td></tr>
+<tr><td style="text-align: center;">附属构件：</td><td style="text-align: center;"></td><td style="text-align: center;"></td><td style="text-align: center;"></td></tr>
+<tr><td style="text-align: center;">标志或广告牌等</td><td style="text-align: center;">1.2</td><td style="text-align: center;">1.0</td><td style="text-align: center;">1.0</td></tr>
+<tr><td style="text-align: center;">高于2.4m储物柜支架：</td><td style="text-align: center;"></td><td style="text-align: center;"></td><td style="text-align: center;"></td></tr>
+<tr><td style="text-align: center;">货架（柜）文件柜</td><td style="text-align: center;">0.6</td><td style="text-align: center;">1.0</td><td style="text-align: center;">0.6</td></tr>
+<tr><td style="text-align: center;">文物柜</td><td style="text-align: center;">1.0</td><td style="text-align: center;">1.4</td><td style="text-align: center;">1.0</td></tr>
+</table>
 
 M.2.3 建筑附属设备的支座及连接件进行抗震性能设计时，其地震作用的构件类别系数和功能系数可参考表 M.2.3 确定。
 

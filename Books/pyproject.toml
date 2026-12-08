@@ -1,0 +1,14 @@
+# Books 电子书站点的 uv 项目配置。用 uv sync --locked 同步依赖，用 MkDocs 将 docs 构建到 site。
+[project]
+name = "paddleocr-vl-books"
+version = "0.1.0"
+description = "MkDocs 电子书网站"
+requires-python = ">=3.12"
+dependencies = [
+    "mkdocs==1.6.1",
+    "mkdocs-material==9.7.0",
+    "pymdown-extensions==10.19.1",
+]
+
+[tool.uv]
+package = false

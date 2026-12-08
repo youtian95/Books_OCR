@@ -1,10 +1,10 @@
-附录 K 与时间相关的预应力损失
+# 附录 K 与时间相关的预应力损失
 
 K.0.1 混凝土收缩和徐变引起预应力筋的预应力损失终极值可按下列规定计算：
 
 1 受拉区纵向预应力筋的预应力损失终极值  $ \sigma_{l5} $ 
 
- $$ \sigma_{l5}=\frac{0.9\alpha_{\mathrm{p}}\sigma_{\mathrm{pc}}\varphi_{\infty}+E_{\mathrm{s}}\varepsilon_{\infty}}{1+15\rho} $$ 
+ $$ \sigma_{l5}=\frac{0.9\alpha_{\mathrm{p}}\sigma_{\mathrm{pc}}\varphi_{\infty}+E_{\mathrm{s}}\varepsilon_{\infty}}{1+15\rho} \tag{K.0.1-1} $$
 
 式中： $ \sigma_{pc} $  ——受拉区预应力筋合力点处由预加力（扣除相应阶段预应力损失）和梁自重产生的混凝土法向压应力，其值不得大于 $ 0.5f_{cu}^{\prime} $ ；简支梁可取跨中截面与1/4跨度处截面的平均值；连续梁和框架可取若干有代表性截面的平均值；
 
@@ -42,9 +42,9 @@ $\rho$——受拉区预应力筋和普通钢筋的配筋率：先张法构件�
 
 5 当实际构件的理论厚度和预加力时的混凝土龄期为表列数值的中间值时，可按线性内插法确定。
 
-2 受压区纵向预应力筋的预应力损失终极值  $ \sigma_{15}^{\prime} $ 
+2 受压区纵向预应力筋的预应力损失终极值  $ \sigma_{l5}^{\prime} $
 
- $$ \sigma_{t5}^{^{\prime}}=\frac{0.9\alpha_{\mathrm{p}}\sigma_{\mathrm{pc}}^{^{\prime}}\varphi_{\infty}+E_{\mathrm{s}}\varepsilon_{\infty}}{1+15\rho^{^{\prime}}} $$ 
+ $$ \sigma_{l5}^{\prime}=\frac{0.9\alpha_{\mathrm{p}}\sigma_{\mathrm{pc}}^{^{\prime}}\varphi_{\infty}+E_{\mathrm{s}}\varepsilon_{\infty}}{1+15\rho^{^{\prime}}} \tag{K.0.1-2} $$
 
 式中： $ \sigma_{pc}^{\prime} $  ——受压区预应力筋合力点处由预加力（扣除相应阶段预应力损失）和梁自重产生的混凝土法向压应力，其值不得大于 $ 0.5f_{cu}^{\prime} $ ，当 $ \sigma_{pc}^{\prime} $ 为拉应力时，取 $ \sigma_{pc}^{\prime}=0 $ ；
 

@@ -46,13 +46,13 @@ D.0.5 当构件的  $ \lambda/\varepsilon_{k} $  超出表 D.0.1 至表 D.0.4 �
 
 当 $ \lambda_{n}\leq0.215 $ 时：
 
- $$ \varphi=1-\alpha_{1}\lambda_{n}^{2} $$ 
+$$ \varphi=1-\alpha_{1}\lambda_{n}^{2} \tag{D.0.5-1} $$
 
- $$ \lambda_{\mathrm{n}}=\frac{\lambda}{\pi}\sqrt{f_{\mathrm{y}}/E} $$ 
+$$ \lambda_{\mathrm{n}}=\frac{\lambda}{\pi}\sqrt{f_{\mathrm{y}}/E} \tag{D.0.5-2} $$
 
 当 $ \lambda_{n}>0.215 $ 时：
 
- $$ \varphi=\frac{1}{2\lambda_{n}^{2}}\left[\left(\alpha_{2}+\alpha_{3}\lambda_{n}+\lambda_{n}^{2}\right)-\sqrt{\left(\alpha_{2}+\alpha_{3}\lambda_{n}\right)^{2}+\left(\alpha_{3}\lambda_{n}\right)^{2}}\right] $$ 
+$$ \varphi=\frac{1}{2\lambda_{n}^{2}}\left[\left(\alpha_{2}+\alpha_{3}\lambda_{n}+\lambda_{n}^{2}\right)-\sqrt{\left(\alpha_{2}+\alpha_{3}\lambda_{n}+\lambda_{n}^{2}\right)^{2}-4\lambda_{n}^{2}}\right] \tag{D.0.5-3} $$
 
 式中： $ \alpha_{1} $ 、 $ \alpha_{2} $ 、 $ \alpha_{3} $ ——系数，应根据本标准表7.2.1的截面分类，按表D.0.5采用。
 

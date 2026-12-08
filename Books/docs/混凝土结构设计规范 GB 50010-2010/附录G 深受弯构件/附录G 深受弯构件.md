@@ -1,4 +1,4 @@
-附录 G 深受弯构件
+# 附录 G 深受弯构件
 
 G.0.1 简支钢筋混凝土单跨深梁可采用由一般方法计算的内力进行截面设计；钢筋混凝土多跨连续深梁应采用由二维弹性分析求得的内力进行截面设计。
 
@@ -12,7 +12,7 @@ G.0.2 钢筋混凝土深受弯构件的正截面受弯承载力应符合下列�
 
 当  $ l_{0}<h $  时，取内力臂  $ z=0.6l_{0} $ 
 
-式中：x——截面受压区高度，按本规范第6.2节计算；当 $ x \leq 0.2h_{0} $ 时，取 $ x = 0.2h_{0} $ ;
+式中：x——截面受压区高度，按本规范第6.2节计算；当 $ x < 0.2h_{0} $ 时，取 $ x = 0.2h_{0} $ ;
 
  $ h_{0} $ ——截面有效高度： $ h_{0}=h-a_{s} $ ，其中h为截面高度；当 $ l_{0}/h\leq2 $ 时，跨中截面 $ a_{s} $ 取0.1h，支座截面 $ a_{s} $ 取0.2h；当 $ l_{0}/h>2 $ 时， $ a_{s} $ 按受拉区纵向钢筋截面重心至受拉边缘的实际距离取用。
 
@@ -40,7 +40,7 @@ h、 $ h_{0} $ ——截面高度、截面有效高度；
 
  $ \beta_{c} $ ——混凝土强度影响系数，按本规范第6.3.1条的规定取用。
 
-G. 0.4 矩形、T形和I形截面的深受弯构件，在均布荷载作用下，当配有竖向分布钢筋和水平分布钢筋时，其斜截面的受剪承载力应符合下列规定：
+G.0.4 矩形、T形和I形截面的深受弯构件，在均布荷载作用下，当配有竖向分布钢筋和水平分布钢筋时，其斜截面的受剪承载力应符合下列规定：
 
  $$ \begin{aligned}V\leqslant0.7\frac{(8-l_{0}/h)}{3}f_{\mathrm{t}}bh_{0}+\frac{(l_{0}/h-2)}{3}f_{\mathrm{yv}}\frac{A_{\mathrm{sv}}}{s_{\mathrm{h}}}h_{0}\\+\frac{(5-l_{0}/h)}{6}f_{\mathrm{yh}}\frac{A_{\mathrm{sh}}}{s_{\mathrm{v}}}h_{0}\end{aligned} $$ 
 
@@ -95,13 +95,13 @@ G.0.8 钢筋混凝土深梁的纵向受拉钢筋宜采用较小的直径，且�
 <div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//6505bc93-8679-48a1-8b0a-c3e0c67d1bed/markdown_38/imgs/img_in_image_box_130_691_275_917.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-01-11T12%3A59%3A14Z%2F-1%2F%2F87563ede7b5f2830f61e2fc547198e9f3ef5cd8a3b3413632cd77f9f4bfcf9eb" alt="Image" width="18%" /></div>
 
 
-<div style="text-align: center;">(a)  $ 1.5 < I_{0}/h \leq 2.5 $ </div>
+<div style="text-align: center;">(a)  $ 1.5 < l_{0}/h \leq 2.5 $ </div>
 
 
 <div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//6505bc93-8679-48a1-8b0a-c3e0c67d1bed/markdown_38/imgs/img_in_image_box_341_690_490_918.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-01-11T12%3A59%3A14Z%2F-1%2F%2F78b091a85239035390280dcb96ec8d5388d8845c30711266790a52791390fa44" alt="Image" width="19%" /></div>
 
 
-<div style="text-align: center;">(b) $ 1<l_{0}/h\leq1.5 $ </div>
+<div style="text-align: center;">(b) $ 1&lt;l_{0}/h\leq1.5 $ </div>
 
 
 <div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//6505bc93-8679-48a1-8b0a-c3e0c67d1bed/markdown_38/imgs/img_in_image_box_544_690_690_917.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-01-11T12%3A59%3A14Z%2F-1%2F%2F46cd36b9cbe56800909417bb91d1264d610f5fd4599d8ab678718095ce7e4420" alt="Image" width="18%" /></div>
@@ -161,7 +161,7 @@ G.0.11 当深梁全跨沿下边缘作用有均布荷载时，应沿梁全跨均�
 <div style="text-align: center;">图 G.0.11 深梁承受集中荷载作用时的附加吊筋注：图中尺寸单位 mm。</div>
 
 
-G. 0.12 深梁的纵向受拉钢筋配筋率  $ \rho\left(\rho=\frac{A_{\mathrm{s}}}{bh}\right) $  、水平分布钢筋配筋率  $ \rho_{\mathrm{sh}}\left(\rho_{\mathrm{sh}}=\frac{A_{\mathrm{sh}}}{bs_{\mathrm{v}}}, s_{\mathrm{v}}\right) $  为水平分布钢筋的间距）和竖向分布钢筋配筋率  $ \rho_{\mathrm{sv}}\left(\rho_{\mathrm{sv}}=\frac{A_{\mathrm{sv}}}{bs_{\mathrm{h}}}, s_{\mathrm{h}}\right) $  为竖向分布钢筋的间距）不宜小于表 G.0.12 规定的数值。
+G.0.12 深梁的纵向受拉钢筋配筋率  $ \rho\left(\rho=\frac{A_{\mathrm{s}}}{bh}\right) $  、水平分布钢筋配筋率  $  \rho_{\mathrm{sh}} $（$ \rho_{\mathrm{sh}}=\frac{A_{\mathrm{sh}}}{bs_{\mathrm{v}}}, s_{\mathrm{v}} $  为水平分布钢筋的间距）和竖向分布钢筋配筋率  $  \rho_{\mathrm{sv}} $（$ \rho_{\mathrm{sv}}=\frac{A_{\mathrm{sv}}}{bs_{\mathrm{h}}}, s_{\mathrm{h}} $  为竖向分布钢筋的间距）不宜小于表 G.0.12 规定的数值。
 
 <div style="text-align: center;">表 G.0.12 深梁中钢筋的最小配筋百分率（%）</div>
 
