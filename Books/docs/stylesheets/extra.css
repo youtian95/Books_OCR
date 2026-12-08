@@ -1,7 +1,7 @@
 /* 设置条款内容框的留白，同时让图表以整栏宽度居中。 */
 .md-typeset .clause-content {
-    --clause-gap: clamp(.4rem, 1.2vw, .7rem);
-    --clause-padding: .6rem;
+    --clause-gap: clamp(.2rem, .6vw, .35rem);
+    --clause-padding: .3rem;
     --clause-outdent: calc(-1 * (var(--clause-gap) + var(--clause-padding)));
     margin-inline-start: var(--clause-gap);
     padding: .1rem 0 .1rem var(--clause-padding);
