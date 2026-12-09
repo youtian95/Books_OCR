@@ -21,6 +21,12 @@
     padding-inline: 0;
 }
 
+/* 跳转到式号或图表题注时，为顶部的固定导航留出位置。 */
+.md-typeset :is(.eq-anchor, .reference-anchor) {
+    display: inline-block;
+    scroll-margin-top: 3rem;
+}
+
 /* 将截面图、适用条件和轴向分类居中对齐，并把表名放在表头上方。 */
 .md-typeset :is(#table-7-2-1-1, #table-7-2-1-2) {
     display: table;
