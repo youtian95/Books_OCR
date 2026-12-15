@@ -38,7 +38,7 @@
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.15g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">永年县</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第三组</td><td style="text-align: center;">邱县、馆陶县</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">涉县、肥乡县、鸡泽县、广平县、曲周县</td></tr>
-<tr><td rowspan="3">邢台市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.15g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">桥东区、桥西区、邢台县 $ ^{1} $ 、内丘县、柏乡县、隆尧县、任县、南和县、宁晋县、巨鹿县、新河县、沙河市</td></tr>
+<tr><td rowspan="3">邢台市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.15g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">桥东区、桥西区、邢台县 \(^{1}\) 、内丘县、柏乡县、隆尧县、任县、南和县、宁晋县、巨鹿县、新河县、沙河市</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">临城县、广宗县、平乡县、南宫市</td></tr>
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第三组</td><td style="text-align: center;">威县、清河县、临西县</td></tr>
 <tr><td rowspan="4">保定市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.15g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">涞水县、定兴县、涿州市、高碑店市</td></tr>
@@ -177,7 +177,7 @@
 <tr><td rowspan="3">鞍山市</td><td style="text-align: center;">8度</td><td style="text-align: center;">0.20g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">海城市</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">铁东区、铁西区、立山区、千山区、岫岩满族自治县</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">台安县</td></tr>
-<tr><td rowspan="2">抚顺市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">新抚区、东洲区、望花区、顺城区、抚顺县 $ ^{1} $</td></tr>
+<tr><td rowspan="2">抚顺市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">新抚区、东洲区、望花区、顺城区、抚顺县 \(^{1}\)</td></tr>
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">新宾满族自治县、清原满族自治县</td></tr>
 <tr><td rowspan="3">本溪市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">南芬区</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">平山区、溪湖区、明山区</td></tr>
@@ -194,10 +194,10 @@
 <tr><td rowspan="2">辽阳市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">弓长岭区、宏伟区、辽阳县</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">白塔区、文圣区、太子河区、灯塔市</td></tr>
 <tr><td style="text-align: center;">盘锦市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">双台子区、兴隆台区、大洼县、盘山县</td></tr>
-<tr><td rowspan="2">铁岭市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">银州区、清河区、铁岭县 $ ^{2} $ 、昌图县、开原市</td></tr>
+<tr><td rowspan="2">铁岭市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">银州区、清河区、铁岭县 \(^{2}\) 、昌图县、开原市</td></tr>
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">西丰县、调兵山市</td></tr>
 <tr><td rowspan="3">朝阳市</td><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">凌源市</td></tr>
-<tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">双塔区、龙城区、朝阳县 $ ^{3} $ 、建平县、北票市</td></tr>
+<tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">双塔区、龙城区、朝阳县 \(^{3}\) 、建平县、北票市</td></tr>
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">喀喇沁左翼蒙古族自治县</td></tr>
 <tr><td rowspan="2">葫芦岛市</td><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">连山区、龙港区、南票区</td></tr>
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第三组</td><td style="text-align: center;">绥中县、建昌县、兴城市</td></tr>
@@ -488,9 +488,9 @@
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第三组</td><td style="text-align: center;">洛宁县</td></tr>
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">嵩县、伊川县</td></tr>
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">栾川县、汝阳县</td></tr>
-<tr><td rowspan="2">平顶山市</td><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">新华区、卫东区、石龙区、湛河区 $ ^{1} $、 宝丰县、叶县、鲁山县、舞钢市</td></tr>
+<tr><td rowspan="2">平顶山市</td><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第一组</td><td style="text-align: center;">新华区、卫东区、石龙区、湛河区 \(^{1}\)、 宝丰县、叶县、鲁山县、舞钢市</td></tr>
 <tr><td style="text-align: center;">6度</td><td style="text-align: center;">0.05g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">郏县、汝州市</td></tr>
-<tr><td rowspan="3">安阳市</td><td style="text-align: center;">8度</td><td style="text-align: center;">0.20g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">文峰区、殷都区、龙安区、北关区、安阳县 $ ^{2} $、汤阴县</td></tr>
+<tr><td rowspan="3">安阳市</td><td style="text-align: center;">8度</td><td style="text-align: center;">0.20g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">文峰区、殷都区、龙安区、北关区、安阳县 \(^{2}\)、汤阴县</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.15g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">滑县、内黄县</td></tr>
 <tr><td style="text-align: center;">7度</td><td style="text-align: center;">0.10g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">林州市</td></tr>
 <tr><td rowspan="2">鹤壁市</td><td style="text-align: center;">8度</td><td style="text-align: center;">0.20g</td><td style="text-align: center;">第二组</td><td style="text-align: center;">山城区、淇滨区、淇县</td></tr>

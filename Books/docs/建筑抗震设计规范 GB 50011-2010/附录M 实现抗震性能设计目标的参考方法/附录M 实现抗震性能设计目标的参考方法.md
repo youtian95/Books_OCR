@@ -102,7 +102,7 @@ M.2.1 当非结构的建筑构件和附属机电设备按使用功能的专门�
 
 
 
-<table border=1 style='margin: auto; width: max-content;'><tr><td style='text-align: center;'>性能水准</td><td style='text-align: center;'>功能描述</td><td style='text-align: center;'>变形指标</td></tr><tr><td style='text-align: center;'>性能1</td><td style='text-align: center;'>外观可能损坏，不影响使用和防火能力，安全玻璃开裂；使用、应急系统可照常运行</td><td style='text-align: center;'>可经受相连结构构件出现1.4倍的建筑构件、设备支架设计挠度</td></tr><tr><td style='text-align: center;'>性能2</td><td style='text-align: center;'>可基本正常使用或很快恢复，耐火时间减少1/4，强化玻璃破碎；使用系统检修后运行，应急系统可照常运行</td><td style='text-align: center;'>可经受相连结构构件出现1.0倍的建筑构件、设备支架设计挠度</td></tr><tr><td style='text-align: center;'>性能3</td><td style='text-align: center;'>耐火时间明显减少，玻璃掉落，出口受碎片阻碍；使用系统明显损坏，需修理才能恢复功能，应急系统受损仍可基本运行</td><td style='text-align: center;'>只能经受相连结构构件出现0.6倍的建筑构件、设备支架设计挠度</td></tr></table>
+<table border=1 style='margin: auto; width: max-content;'><tr><td style='text-align: center;'>性能水准</td><td style='text-align: center;'>功能描述</td><td style='text-align: center;'>变形指标</td></tr><tr><td style='text-align: center;'>性能1</td><td style='text-align: center;'>外观可能损坏，不影响使用和防火能力，安全玻璃开裂；使用、应急系统可照常运行</td><td style='text-align: center;'>可经受相连结构构件出现1.4倍的建筑构件、设备支架设计挠度</td></tr><tr><td style='text-align: center;'>性能2</td><td style='text-align: center;'>可基本正常使用或很快恢复，耐火时间减少\(1/4\)，强化玻璃破碎；使用系统检修后运行，应急系统可照常运行</td><td style='text-align: center;'>可经受相连结构构件出现1.0倍的建筑构件、设备支架设计挠度</td></tr><tr><td style='text-align: center;'>性能3</td><td style='text-align: center;'>耐火时间明显减少，玻璃掉落，出口受碎片阻碍；使用系统明显损坏，需修理才能恢复功能，应急系统受损仍可基本运行</td><td style='text-align: center;'>只能经受相连结构构件出现0.6倍的建筑构件、设备支架设计挠度</td></tr></table>
 
 M.2.2 建筑围护墙、附属构件及固定储物柜等进行抗震性能设计时，其地震作用的构件类别系数和功能系数可参考表 M.2.2 确定。
 

@@ -14,10 +14,10 @@
 
 <table border="1" style="margin: auto; width: max-content;">
 <tr><td style="text-align: center;">种类</td><td style="text-align: center;">公称直径（mm）</td><td style="text-align: center;">公称截面面积（mm²）</td><td style="text-align: center;">理论重量（kg/m）</td></tr>
-<tr><td rowspan="3">1×3</td><td style="text-align: center;">8.6</td><td style="text-align: center;">37.7</td><td style="text-align: center;">0.296</td></tr>
+<tr><td rowspan="3">\(1\times 3\)</td><td style="text-align: center;">8.6</td><td style="text-align: center;">37.7</td><td style="text-align: center;">0.296</td></tr>
 <tr><td style="text-align: center;">10.8</td><td style="text-align: center;">58.9</td><td style="text-align: center;">0.462</td></tr>
 <tr><td style="text-align: center;">12.9</td><td style="text-align: center;">84.8</td><td style="text-align: center;">0.666</td></tr>
-<tr><td rowspan="5">1×7 标准型</td><td style="text-align: center;">9.5</td><td style="text-align: center;">54.8</td><td style="text-align: center;">0.430</td></tr>
+<tr><td rowspan="5">\(1\times 7\) 标准型</td><td style="text-align: center;">9.5</td><td style="text-align: center;">54.8</td><td style="text-align: center;">0.430</td></tr>
 <tr><td style="text-align: center;">12.7</td><td style="text-align: center;">98.7</td><td style="text-align: center;">0.775</td></tr>
 <tr><td style="text-align: center;">15.2</td><td style="text-align: center;">140</td><td style="text-align: center;">1.101</td></tr>
 <tr><td style="text-align: center;">17.8</td><td style="text-align: center;">191</td><td style="text-align: center;">1.500</td></tr>
