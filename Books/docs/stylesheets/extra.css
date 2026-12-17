@@ -69,6 +69,15 @@
     white-space: nowrap;
 }
 
+/* 在涉及钢材修订的章节开头标明编辑版本。 */
+.md-typeset .grade-note {
+    margin-block: .75em;
+    padding: .5em .8em;
+    border-inline-start: .15rem solid #c62828;
+    background: var(--md-code-bg-color);
+    font-size: .92em;
+}
+
 /* 规范书稿和 MathJax 共用勘误标记，悬停时显示来源提示。 */
 .md-typeset .erratum,
 .md-typeset .erratum a {
