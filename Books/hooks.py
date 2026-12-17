@@ -253,3 +253,12 @@ def on_page_markdown(markdown, page, **kwargs):
     markdown, section_ids, _, _, _ = prepare_page(markdown, PurePosixPath(page.file.src_uri))
     markdown = process_references(markdown, page.file, section_ids)
     return re.sub(r'\x02fence-(\d+)\x03', lambda m: fenced[int(m[1])], markdown)
+
+
+def on_page_content(html, **kwargs):
+    """将式号锚点移到公式容器，返回去掉锚点空段落的页面内容。
+
+    html 为 Markdown 转换后的正文，kwargs 接收 MkDocs 的其他构建参数。
+    """
+    # 等 Arithmatex 生成块级公式后再合并，保留原式号链接和公式分隔符。
+    return re.sub(r'<p><span id="(eq-[^"]+)" class="eq-anchor"></span></p>\s*<div class="arithmatex">', r'<div class="arithmatex" id="\1">', html)
