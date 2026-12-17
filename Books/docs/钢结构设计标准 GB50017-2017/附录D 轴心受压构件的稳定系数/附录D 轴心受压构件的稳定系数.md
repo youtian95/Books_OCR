@@ -4,7 +4,7 @@
 
 D.0.1 a 类截面轴心受压构件的稳定系数应按表 D.0.1 取值。
 
-<div style="text-align: center;">表 D.0.1a 类截面轴心受压构件的稳定系数  $ \varphi $ </div>
+<div style="text-align: center;">表 D.0.1 a 类截面轴心受压构件的稳定系数  $ \varphi $ </div>
 
 
 
@@ -56,7 +56,7 @@ $$ \varphi=\frac{1}{2\lambda_{n}^{2}}\left[\left(\alpha_{2}+\alpha_{3}\lambda_{n
 
 式中： $ \alpha_{1} $ 、 $ \alpha_{2} $ 、 $ \alpha_{3} $ ——系数，应根据本标准表7.2.1的截面分类，按表D.0.5采用。
 
-<div style="text-align: center;">表 D.0..5 系数  $ \alpha_{1} $ 、 $ \alpha_{2} $ 、 $ \alpha_{3} $ </div>
+<div style="text-align: center;">表 D.0.5 系数  $ \alpha_{1} $ 、 $ \alpha_{2} $ 、 $ \alpha_{3} $ </div>
 
 
 

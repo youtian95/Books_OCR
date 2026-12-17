@@ -65,7 +65,7 @@ h、 $ t_{1} $ ——梁截面的全高和受压翼缘厚度，等截面铆接�
 
  $ I_{1} $ 、 $ I_{2} $ ——分别为受压翼缘和受拉翼缘对 y 轴的惯性矩。
 
-<div style="text-align: center;">表 C.0.1H 型钢和等截面工字形简支梁的系数  $ \beta_{b} $ </div>
+<div style="text-align: center;">表 C.0.1 H 型钢和等截面工字形简支梁的系数  $ \beta_{b} $ </div>
 
 
 
