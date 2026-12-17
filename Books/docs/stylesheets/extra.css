@@ -59,7 +59,6 @@
 }
 
 .md-typeset :is(#table-7-2-1-1, #table-7-2-1-2) :is(th, td) {
-    padding: .65em .85em;
     border: .05rem solid var(--md-typeset-table-color);
     text-align: center;
     vertical-align: middle;
@@ -92,3 +91,46 @@
     color: #ff8585;
 }
 
+
+/* 附录 E 的矢量简图和参数说明在窄屏上自动换行。 */
+.md-typeset .step-column {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: .6rem;
+}
+
+/* 各册正文表格统一使用紧凑间距，保留文字单元格的换行能力。 */
+.md-typeset table:not([class]) {
+    display: table;
+    font-variant-numeric: tabular-nums;
+    border-collapse: collapse;
+}
+
+/* 附录 E 的系数和参数保持在同一行。 */
+.md-typeset table[data-column-length] {
+    white-space: nowrap;
+}
+
+.md-typeset table[data-column-length] caption {
+    caption-side: top;
+    padding: .4rem;
+    font-style: normal;
+}
+
+.md-typeset table:not([class]) :is(th, td) {
+    min-width: 0;
+    padding: .22rem .35rem;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid var(--md-typeset-table-color);
+}
+
+.md-typeset table:not([class]) th {
+    background: var(--md-code-bg-color);
+}
+
+.md-typeset table[data-column-length] tbody + tbody tr:first-child > * {
+    border-top: 2px solid var(--md-default-fg-color--light);
+}

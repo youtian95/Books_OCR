@@ -1,0 +1,24 @@
+<!-- 表 E.0.5 阶形柱简图。按图示分段绘制，供附录 E 引用，标注各段惯性矩与高度。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="155" height="213" viewBox="0 0 155 213"><title>双阶柱，柱顶自由</title><rect width="155" height="213" fill="white"/>
+<path stroke="black" stroke-width="3" d="M35 195h48"/>
+<path stroke="black" d="M39 195l-6 8"/>
+<path stroke="black" d="M46 195l-6 8"/>
+<path stroke="black" d="M53 195l-6 8"/>
+<path stroke="black" d="M60 195l-6 8"/>
+<path stroke="black" d="M67 195l-6 8"/>
+<path stroke="black" d="M74 195l-6 8"/>
+<path stroke="black" d="M81 195l-6 8"/>
+<path stroke="black" d="M87 18h22"/>
+<path stroke="black" d="M87 61h22"/>
+<path stroke="black" d="M87 102h22"/>
+<path stroke="black" d="M87 195h22"/>
+<path stroke="black" fill="none" stroke-width="2" d="M50 18h7v43H50Z"/><path stroke="black" d="M99 18V61m-3 -8l3 8 3 -8zM96 26l3 -8 3 8z"/>
+<text x="21" y="44" font-family="serif" font-style="italic" font-size="18">I<tspan dy="4" font-size="12">1</tspan></text>
+<text x="114" y="44" font-family="serif" font-style="italic" font-size="18">H<tspan dy="4" font-size="12">1</tspan></text>
+<path stroke="black" fill="none" stroke-width="2" d="M50 61h14v41H50Z"/><path stroke="black" d="M99 61V102m-3 -8l3 8 3 -8zM96 69l3 -8 3 8z"/>
+<text x="21" y="86" font-family="serif" font-style="italic" font-size="18">I<tspan dy="4" font-size="12">2</tspan></text>
+<text x="114" y="86" font-family="serif" font-style="italic" font-size="18">H<tspan dy="4" font-size="12">2</tspan></text>
+<path stroke="black" fill="none" stroke-width="2" d="M50 102h21v93H50Z"/><path stroke="black" d="M99 102V195m-3 -8l3 8 3 -8zM96 110l3 -8 3 8z"/>
+<text x="21" y="153" font-family="serif" font-style="italic" font-size="18">I<tspan dy="4" font-size="12">3</tspan></text>
+<text x="114" y="153" font-family="serif" font-style="italic" font-size="18">H<tspan dy="4" font-size="12">3</tspan></text>
+</svg>
