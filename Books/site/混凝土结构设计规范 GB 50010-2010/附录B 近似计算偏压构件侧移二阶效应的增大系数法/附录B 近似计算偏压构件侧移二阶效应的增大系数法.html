@@ -3548,38 +3548,30 @@
 <h1 id="b">附录 B 近似计算偏压构件侧移二阶效应的增大系数法<a class="headerlink" href="#b" title="Permanent link">&para;</a></h1>
 <h4 id="sec-B.0.1">B.0.1<a class="headerlink" href="#sec-B.0.1" title="Permanent link">&para;</a></h4>
 <p>在框架结构、剪力墙结构、框架-剪力墙结构及筒体结构中，当采用增大系数法近似计算结构因侧移产生的二阶效应 <span class="arithmatex">\((P-\Delta\)</span> 效应）时，应对未考虑 <span class="arithmatex">\(P-\Delta\)</span> 效应的一阶弹性分析所得的柱、墙肢端弯矩和梁端弯矩以及层间位移分别按<a href="#eq-B.0.1-1">公式（B.0.1-1）</a>和<a href="#eq-B.0.1-2">公式（B.0.1-2）</a>乘以增大系数 <span class="arithmatex">\(\eta_{s}\)</span> ：</p>
-<p><span id="eq-B.0.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M=M_{\mathrm{ns}}+\eta_{\mathrm{s}}M_{\mathrm{s}} \tag{B.0.1-1} \]</div>
-<p><span id="eq-B.0.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \Delta=\eta_{\mathrm{s}}\Delta_{1} \tag{B.0.1-2} \]</div>
+<div class="arithmatex" id="eq-B.0.1-1">\[ M=M_{\mathrm{ns}}+\eta_{\mathrm{s}}M_{\mathrm{s}} \tag{B.0.1-1} \]</div>
+<div class="arithmatex" id="eq-B.0.1-2">\[ \Delta=\eta_{\mathrm{s}}\Delta_{1} \tag{B.0.1-2} \]</div>
 <p>式中： <span class="arithmatex">\(M_{s}\)</span>  ——引起结构侧移的荷载或作用所产生的一阶弹性分析构件端弯矩设计值；</p>
 <p><span class="arithmatex">\(M_{ns}\)</span>  ——不引起结构侧移荷载产生的一阶弹性分析构件端弯矩设计值；</p>
 <p><span class="arithmatex">\(\Delta_{1}\)</span>  ——一阶弹性分析的层间位移；</p>
 <p><span class="arithmatex">\(\eta_{s}\)</span>  ——  <span class="arithmatex">\(P-\Delta\)</span>  效应增大系数，按<a href="#sec-B.0.2">第 B.0.2 条</a>或<a href="#sec-B.0.3">第 B.0.3 条</a>确定，其中，梁端  <span class="arithmatex">\(\eta_{s}\)</span>  取为相应节点处上、下柱端或上、下墙肢端  <span class="arithmatex">\(\eta_{s}\)</span>  的平均值。</p>
 <h4 id="sec-B.0.2">B.0.2<a class="headerlink" href="#sec-B.0.2" title="Permanent link">&para;</a></h4>
 <p>在框架结构中，所计算楼层各柱的  <span class="arithmatex">\(\eta_{s}\)</span>  可按下列公式计算：</p>
-<p><span id="eq-B.0.2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \eta_{\mathrm{s}}=\frac{1}{1-\frac{\sum N_{j}}{DH_{0}}} \tag{B.0.2} \]</div>
+<div class="arithmatex" id="eq-B.0.2">\[ \eta_{\mathrm{s}}=\frac{1}{1-\frac{\sum N_{j}}{DH_{0}}} \tag{B.0.2} \]</div>
 <p>式中：D——所计算楼层的侧向刚度。在计算结构构件弯矩增大系数与计算结构位移增大系数时，应分别按本规范<a href="#sec-B.0.5">第B.0.5条</a>的规定取用结构构件刚度；</p>
 <p><span class="arithmatex">\(N_{j}\)</span>  ——所计算楼层第 j 列柱轴力设计值；</p>
 <p><span class="arithmatex">\(H_{0}\)</span>  ——所计算楼层的层高。</p>
 <h4 id="sec-B.0.3">B.0.3<a class="headerlink" href="#sec-B.0.3" title="Permanent link">&para;</a></h4>
 <p>剪力墙结构、框架-剪力墙结构、筒体结构中的  <span class="arithmatex">\(\eta_{s}\)</span>  可按下列公式计算：</p>
-<p><span id="eq-B.0.3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \eta_{\mathrm{s}}=\frac{1}{1-0.14\frac{H^{2}\sum G}{E_{\mathrm{c}}J_{\mathrm{d}}}} \tag{B.0.3} \]</div>
+<div class="arithmatex" id="eq-B.0.3">\[ \eta_{\mathrm{s}}=\frac{1}{1-0.14\frac{H^{2}\sum G}{E_{\mathrm{c}}J_{\mathrm{d}}}} \tag{B.0.3} \]</div>
 <p>式中： <span class="arithmatex">\(\Sigma G\)</span>  ——各楼层重力荷载设计值之和；</p>
 <p><span class="arithmatex">\(E_{c}J_{d}\)</span>  ——与所设计结构等效的竖向等截面悬臂受弯构件的弯曲刚度，可按该悬臂受弯构件与所设计结构在倒三角形分布水平荷载下顶点位移相等的原则计算。在计算结构构件弯矩增大系数与计算结构位移增大系数时，应分别按本规范<a href="#sec-B.0.5">第 B.0.5 条</a>规定取用结构构件刚度；</p>
 <p>H ——结构总高度。</p>
 <h4 id="sec-B.0.4">B.0.4<a class="headerlink" href="#sec-B.0.4" title="Permanent link">&para;</a></h4>
 <p>排架结构柱考虑二阶效应的弯矩设计值可按下列公式计算：</p>
-<p><span id="eq-B.0.4-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M=\eta_{s}M_{0} \tag{B.0.4-1} \]</div>
-<p><span id="eq-B.0.4-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \eta_{\mathrm{s}}=1+\frac{1}{1500e_{i}/h_{0}}\left(\frac{l_{0}}{h}\right)^{2}\zeta_{\mathrm{c}} \tag{B.0.4-2} \]</div>
-<p><span id="eq-B.0.4-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \zeta_{\mathrm{c}}=\frac{0.5f_{\mathrm{c}}A}{N} \tag{B.0.4-3} \]</div>
-<p><span id="eq-B.0.4-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ e_{i}=e_{0}+e_{a} \tag{B.0.4-4} \]</div>
+<div class="arithmatex" id="eq-B.0.4-1">\[ M=\eta_{s}M_{0} \tag{B.0.4-1} \]</div>
+<div class="arithmatex" id="eq-B.0.4-2">\[ \eta_{\mathrm{s}}=1+\frac{1}{1500e_{i}/h_{0}}\left(\frac{l_{0}}{h}\right)^{2}\zeta_{\mathrm{c}} \tag{B.0.4-2} \]</div>
+<div class="arithmatex" id="eq-B.0.4-3">\[ \zeta_{\mathrm{c}}=\frac{0.5f_{\mathrm{c}}A}{N} \tag{B.0.4-3} \]</div>
+<div class="arithmatex" id="eq-B.0.4-4">\[ e_{i}=e_{0}+e_{a} \tag{B.0.4-4} \]</div>
 <p>式中：  <span class="arithmatex">\(\zeta_{c}\)</span>  ——截面曲率修正系数；当  <span class="arithmatex">\(\zeta_{c}\gt 1.0\)</span>  时，取  <span class="arithmatex">\(\zeta_{c}=1.0\)</span>  ；</p>
 <p><span class="arithmatex">\(e_{i}\)</span>  ——初始偏心距；</p>
 <p><span class="arithmatex">\(M_{0}\)</span>  ——一阶弹性分析柱端弯矩设计值；</p>

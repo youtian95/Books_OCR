@@ -48,7 +48,7 @@ $$ k_{\mathrm{r p}}=\chi\left[5.34+\frac{4}{\left(H_{\mathrm{n}}/a_{1}\right)^{2
 
  $$ \tau_{\mathrm{cr}}=k_{\mathrm{ss}}\frac{\pi^{2}D}{a_{1}^{2}t_{\mathrm{w}}} $$ 
 
- $$ k_{\mathrm{s s}}=k_{\mathrm{s s0}}\left(\frac{a_{\mathrm{l}}}{L_{\mathrm{n}}}\right)^{2}+\left[k_{\mathrm{rp}}-k_{\mathrm{s s0}}\left(\frac{a_{\mathrm{l}}}{L_{\mathrm{n}}}\right)^{2}\right]\left(\frac{\eta_{\mathrm{y}}}{\eta_{\mathrm{rth}}}\right)^{0.6} $$
+ $$ k_{\mathrm{s s}}=k_{\mathrm{s s0}}\left(\frac{a_{\mathrm{l}}}{L_{\mathrm{n}}}\right)^{2}+\left[k_{\mathrm{rp}}-k_{\mathrm{s s0}}\left(\frac{a_{\mathrm{l}}}{L_{\mathrm{n}}}\right)^{2}\right]\left(\frac{\class{erratum}{\eta_{\mathrm{y}}}}{\eta_{\mathrm{rth}}}\right)^{0.6} $$
 
 当 $ \frac{H_{n}}{L_{n}}\geq1 $ 时：
 

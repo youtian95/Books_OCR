@@ -22,9 +22,21 @@
 }
 
 /* 跳转到式号或图表题注时，为顶部的固定导航留出位置。 */
-.md-typeset :is(.eq-anchor, .reference-anchor) {
-    display: inline-block;
+.md-typeset :is(div.arithmatex[id^="eq-"], .reference-anchor) {
     scroll-margin-top: 3rem;
+}
+
+.md-typeset .reference-anchor {
+    display: inline-block;
+}
+
+/* 正文紧接独立公式时只保留一处间距，避免段落与 MathJax 的边距相加。 */
+.md-typeset p:has(+ div.arithmatex) {
+    margin-bottom: .5em;
+}
+
+.md-typeset p + div.arithmatex > mjx-container[display="true"] {
+    margin-top: 0;
 }
 
 /* 将截面图、适用条件和轴向分类居中对齐，并把表名放在表头上方。 */
@@ -55,5 +67,19 @@
 
 .md-typeset :is(#table-7-2-1-1, #table-7-2-1-2) th[scope="col"] {
     white-space: nowrap;
+}
+
+/* 规范书稿和 MathJax 共用勘误标记，悬停时显示来源提示。 */
+.md-typeset .erratum,
+.md-typeset .erratum a {
+    color: #c62828;
+    cursor: help;
+    text-decoration: underline dotted;
+    text-underline-offset: .18em;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .erratum,
+[data-md-color-scheme="slate"] .md-typeset .erratum a {
+    color: #ff8585;
 }
 

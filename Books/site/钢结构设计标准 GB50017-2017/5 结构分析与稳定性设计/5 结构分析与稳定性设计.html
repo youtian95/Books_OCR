@@ -4204,15 +4204,13 @@
 <h4 id="sec-5.1.6">5.1.6<a class="headerlink" href="#sec-5.1.6" title="Permanent link">&para;</a></h4>
 <p>结构内力分析可采用一阶弹性分析、二阶弹性分析或直接分析，应根据下列公式计算的最大二阶效应系数  <span class="arithmatex">\(\theta_{i,\max}^{II}\)</span>  选用适当的结构分析方法。当  <span class="arithmatex">\(\theta_{i,\max}^{II} \leq 0.1\)</span>  时，可采用一阶弹性分析；当  <span class="arithmatex">\(0.1 \lt  \theta_{i,\max}^{II} \leq 0.25\)</span>  时，宜采用二阶弹性分析或采用直接分析；当  <span class="arithmatex">\(\theta_{i,\max}^{II} \gt  0.25\)</span>  时，宜增大结构的侧移刚度。</p>
 <p>1 规则框架结构的二阶效应系数可按下式计算：</p>
-<p><span id="eq-5.1.6-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \theta_{i}^{\mathrm{I I}}=\frac{\sum N_{\mathrm{k}i}\cdot\Delta u_{i}}{\sum H_{\mathrm{k}i}\cdot h_{i}} \tag{5.1.6-1} \]</div>
+<div class="arithmatex" id="eq-5.1.6-1">\[ \theta_{i}^{\mathrm{I I}}=\frac{\sum N_{\mathrm{k}i}\cdot\Delta u_{i}}{\sum H_{\mathrm{k}i}\cdot h_{i}} \tag{5.1.6-1} \]</div>
 <p>式中： <span class="arithmatex">\(\sum N_{ki}\)</span>  ——所计算 i 楼层各柱轴心压力标准值之和（N）；</p>
 <p><span class="arithmatex">\(\sum H_{ki}\)</span> ——产生层间侧移  <span class="arithmatex">\(\Delta u\)</span>  的计算楼层及以上各层的水平力标准值之和（N）；</p>
 <p><span class="arithmatex">\(h_{i}\)</span> ——所计算 i 楼层的层高（mm）；</p>
 <p><span class="arithmatex">\(\Delta u_{i}\)</span> —— <span class="arithmatex">\(\sum H_{ki}\)</span> 作用下按一阶弹性分析求得的计算楼层的层间侧移（mm）。</p>
 <p>2 一般结构的二阶效应系数可按下式计算：</p>
-<p><span id="eq-5.1.6-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \theta_{i}^{\mathrm{I I}}=\frac{1}{\eta_{\mathrm{cr}}} \tag{5.1.6-2} \]</div>
+<div class="arithmatex" id="eq-5.1.6-2">\[ \theta_{i}^{\mathrm{I I}}=\frac{1}{\eta_{\mathrm{cr}}} \tag{5.1.6-2} \]</div>
 <p>式中： <span class="arithmatex">\(\eta_{cr}\)</span>  ——整体结构最低阶弹性临界荷载与荷载设计值的比值。</p>
 <h4 id="sec-5.1.7">5.1.7<a class="headerlink" href="#sec-5.1.7" title="Permanent link">&para;</a></h4>
 <p>二阶  <span class="arithmatex">\(P-\Delta\)</span>  弹性分析应考虑初始几何缺陷的影响，直接分析应考虑初始几何缺陷和残余应力的影响。</p>
@@ -4223,10 +4221,8 @@
 <h3 id="sec-5.2">5.2 初始缺陷<a class="headerlink" href="#sec-5.2" title="Permanent link">&para;</a></h3>
 <h4 id="sec-5.2.1">5.2.1<a class="headerlink" href="#sec-5.2.1" title="Permanent link">&para;</a></h4>
 <p>结构整体初始几何缺陷模式可按最低阶整体屈曲模态采用。框架及支撑结构整体初始几何缺陷代表值的最大值  <span class="arithmatex">\(\Delta_{0}\)</span>  （图 5.2.1）可取为 H/250，H 为结构总高度。框架及支撑结构整体初始几何缺陷代表值也可按<a href="#eq-5.2.1-1">式（5.2.1-1）</a>确定（<a href="#fig-5.2.1-1">图 5.2.1-1</a>）；或可通过在每层柱顶施加假想水平力  <span class="arithmatex">\(H_{ni}\)</span>  等效考虑，假想水平力可按<a href="#eq-5.2.1-2">式（5.2.1-2）</a>计算，施加方向应考虑荷载的最不利组合（<a href="#fig-5.2.1-2">图 5.2.1-2</a>）。</p>
-<p><span id="eq-5.2.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \Delta_{i}=\frac{h_{i}}{250}\sqrt{0.2+\frac{1}{n_{s}}} \tag{5.2.1-1} \]</div>
-<p><span id="eq-5.2.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ H_{\mathrm{n}i}=\frac{G_{i}}{250}\sqrt{0.2+\frac{1}{n_{\mathrm{s}}}} \tag{5.2.1-2} \]</div>
+<div class="arithmatex" id="eq-5.2.1-1">\[ \Delta_{i}=\frac{h_{i}}{250}\sqrt{0.2+\frac{1}{n_{s}}} \tag{5.2.1-1} \]</div>
+<div class="arithmatex" id="eq-5.2.1-2">\[ H_{\mathrm{n}i}=\frac{G_{i}}{250}\sqrt{0.2+\frac{1}{n_{\mathrm{s}}}} \tag{5.2.1-2} \]</div>
 <p>式中： <span class="arithmatex">\(\Delta_{i}\)</span>  ——所计算 i 楼层的初始几何缺陷代表值（mm）；</p>
 <p><span class="arithmatex">\(n_{s}\)</span> ——结构总层数，当 <span class="arithmatex">\(\sqrt{0.2+\frac{1}{n_{s}}}\lt \frac{2}{3}\)</span> 时取此根号值为 <span class="arithmatex">\(\frac{2}{3}\)</span> ；当 <span class="arithmatex">\(\sqrt{0.2+\frac{1}{n_{s}}}\gt 1.0\)</span> 时，取此根号值为1.0；</p>
 <p><span class="arithmatex">\(h_{i}\)</span> ——所计算楼层的高度（mm）；</p>
@@ -4237,10 +4233,11 @@
 
 <div style="text-align: center;"><img src="imgs/5%20结构分析与稳定性设计_page_2_img_1.jpg" alt="Image" width="36%" /></div>
 
-<div style="text-align: center;">(b) 框架结构等效水平力</div>
+<div style="text-align: center;">(b) 框架结构<span class="erratum" title="勘误 · 按钢标勘误表校正">假想水平力</span></div>
 
-<div style="text-align: center;"><span id="fig-5.2.1-1" class="reference-anchor"></span>图 5.2.1-1 框架结构整体初始几何缺陷代表值及等效水平力</div>
+<div style="text-align: center;"><span id="fig-5.2.1-1" class="reference-anchor"></span>图 5.2.1-1 框架结构整体初始几何缺陷代表值及<span class="erratum" title="勘误 · 按钢标勘误表校正">假想水平力</span></div>
 
+<p><span class="erratum" title="勘误 · 原图保留，按此说明读图">图示勘误　图（b）自下而上的楼层重力荷载应依次标为 <span class="arithmatex">\(G_1、G_2、G_3、G_4\)</span>，与<a href="#eq-5.2.1-2">式（5.2.1-2）</a>一致。</span></p>
 <div style="text-align: center;"><img src="imgs/5%20结构分析与稳定性设计_page_2_img_2.jpg" alt="Image" width="88%" /></div>
 
 <div style="text-align: center;"><span id="fig-5.2.1-2" class="reference-anchor"></span>图 5.2.1-2 框架结构计算模型</div>
@@ -4249,16 +4246,14 @@
 
 <h4 id="sec-5.2.2">5.2.2<a class="headerlink" href="#sec-5.2.2" title="Permanent link">&para;</a></h4>
 <p>构件的初始缺陷代表值可按<a href="#eq-5.2.2-1">式（5.2.2-1）</a>计算确定，该缺陷值包括了残余应力的影响（<a href="#fig-5.2.2">图 5.2.2</a>（a））。构件的初始缺陷也可采用假想均布荷载进行等效简化计算，假想均布荷载可按<a href="#eq-5.2.2-2">式（5.2.2-2）</a>确定（<a href="#fig-5.2.2">图 5.2.2</a>（b））。</p>
-<p><span id="eq-5.2.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \delta_{\mathbf{0}}=e_{0}\sin\frac{\pi x}{l} \tag{5.2.2-1} \]</div>
-<p><span id="eq-5.2.2-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ q_{0}=\frac{8N_{\mathrm{k}}e_{0}}{l^{2}} \tag{5.2.2-2} \]</div>
+<div class="arithmatex" id="eq-5.2.2-1">\[ \delta_{\mathbf{0}}=e_{0}\sin\frac{\pi x}{l} \tag{5.2.2-1} \]</div>
+<div class="arithmatex" id="eq-5.2.2-2">\[ q_{0}=\frac{8\class{erratum}{N}e_{0}}{l^{2}} \tag{5.2.2-2} \]</div>
 <p>式中： <span class="arithmatex">\(\delta_{0}\)</span> ——离构件端部x处的初始变形值（mm）；</p>
 <p><span class="arithmatex">\(e_{0}\)</span> ——构件中点处的初始变形值（mm）；</p>
 <p>x ——离构件端部的距离（mm）;</p>
 <p>l——构件的总长度（mm）；</p>
 <p><span class="arithmatex">\(q_{0}\)</span> ——等效分布荷载（N/mm）；</p>
-<p><span class="arithmatex">\(N_{k}\)</span>  ——构件承受的轴力标准值（N）。</p>
+<p><span class="erratum" title="勘误 · 按钢标勘误表校正"><span class="arithmatex">\(N\)</span> ——构件承受的轴力设计值</span>（N）。</p>
 <p>构件初始弯曲缺陷值 <span class="arithmatex">\(\frac{e_{0}}{l}\)</span> ，当采用直接分析不按弹塑性分析时，可按<a href="#tbl-5.2.2">表5.2.2</a>取构件综合缺陷代表值，当按本标准第5.5节采用直接分析按弹塑性分析时，应按本标准<a href="#sec-5.5.8">第5.5.8条</a>或<a href="#sec-5.5.9">第5.5.9条</a>考虑构件初始缺陷。</p>
 <div style="text-align: center;"><span id="tbl-5.2.2" class="reference-anchor"></span>表 5.2.2 构件综合缺陷代表值</div>
 
@@ -4284,10 +4279,8 @@
 <p>采用仅考虑  <span class="arithmatex">\(P-\Delta\)</span>  效应的二阶弹性分析时，应按本标准<a href="#sec-5.2.1">第 5.2.1 条</a>考虑结构的整体初始缺陷，计算结构在各种荷载或作用设计值下的内力和标准值下位移，并应按本标准第 6 章~第 8 章的有关规定进行各结构构件的设计。计算构件轴心受压稳定承载力时，构件计算长度系数  <span class="arithmatex">\(\mu\)</span>  可取 1.0 或其他认可的值。</p>
 <h4 id="sec-5.4.2">5.4.2<a class="headerlink" href="#sec-5.4.2" title="Permanent link">&para;</a></h4>
 <p>二阶  <span class="arithmatex">\(P-\Delta\)</span>  效应可按近似的二阶理论对一阶弯矩进行放大来考虑。对无支撑框架结构，杆件杆端的弯矩  <span class="arithmatex">\(M_{\Delta}^{II}\)</span>  也可采用下列近似公式进行计算：</p>
-<p><span id="eq-5.4.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\Delta}^{\mathrm{I I}}=M_{\mathrm{q}}+\alpha_{i}^{\mathrm{I I}}M_{\mathrm{H}} \tag{5.4.2-1} \]</div>
-<p><span id="eq-5.4.2-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \alpha_{i}^{\mathrm{I I}}=\frac{1}{1-\theta_{i}^{\mathrm{I I}}} \tag{5.4.2-2} \]</div>
+<div class="arithmatex" id="eq-5.4.2-1">\[ M_{\Delta}^{\mathrm{I I}}=M_{\mathrm{q}}+\alpha_{i}^{\mathrm{I I}}M_{\mathrm{H}} \tag{5.4.2-1} \]</div>
+<div class="arithmatex" id="eq-5.4.2-2">\[ \alpha_{i}^{\mathrm{I I}}=\frac{1}{1-\theta_{i}^{\mathrm{I I}}} \tag{5.4.2-2} \]</div>
 <p>式中： <span class="arithmatex">\(M_{q}\)</span> ——结构在竖向荷载作用下的一阶弹性弯矩（N·mm）；</p>
 <p><span class="arithmatex">\(M_{\Delta}^{II}\)</span>  ——仅考虑  <span class="arithmatex">\(P-\Delta\)</span>  效应的二阶弯矩（N·mm）；</p>
 <p><span class="arithmatex">\(M_{H}\)</span>  ——结构在水平荷载作用下的一阶弹性弯矩（N·mm）；</p>
@@ -4309,21 +4302,15 @@
 <h4 id="sec-5.5.7">5.5.7<a class="headerlink" href="#sec-5.5.7" title="Permanent link">&para;</a></h4>
 <p>结构和构件采用直接分析设计法进行分析和设计时，计算结果可直接作为承载能力极限状态和正常使用极限状态下的设计依据，应按下列公式进行构件截面承载力验算：</p>
 <p>1 当构件有足够侧向支撑以防止侧向失稳时：</p>
-<p><span id="eq-5.5.7-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{Af}+\frac{M_{\mathrm{x}}^{\mathrm{II}}}{M_{\mathrm{cx}}}+\frac{M_{\mathrm{y}}^{\mathrm{II}}}{M_{\mathrm{cy}}}\leq1.0 \tag{5.5.7-1} \]</div>
+<div class="arithmatex" id="eq-5.5.7-1">\[ \frac{N}{Af}+\frac{M_{\mathrm{x}}^{\mathrm{II}}}{M_{\mathrm{cx}}}+\frac{M_{\mathrm{y}}^{\mathrm{II}}}{M_{\mathrm{cy}}}\leq1.0 \tag{5.5.7-1} \]</div>
 <p>2 直接分析法不按弹塑性分析或按弹塑性分析但截面板件宽厚比等级不符合 S2 级要求时：</p>
-<p><span id="eq-5.5.7-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{c x}}=\gamma_{\mathrm{x}}W_{\mathrm{x}}f \tag{5.5.7-2} \]</div>
-<p><span id="eq-5.5.7-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{c y}}=\gamma_{\mathrm{y}}W_{\mathrm{y}}f \tag{5.5.7-3} \]</div>
+<div class="arithmatex" id="eq-5.5.7-2">\[ M_{\mathrm{c x}}=\gamma_{\mathrm{x}}W_{\mathrm{x}}f \tag{5.5.7-2} \]</div>
+<div class="arithmatex" id="eq-5.5.7-3">\[ M_{\mathrm{c y}}=\gamma_{\mathrm{y}}W_{\mathrm{y}}f \tag{5.5.7-3} \]</div>
 <p>3 按弹塑性分析，截面板件宽厚比等级符合 S2 级要求时：</p>
-<p><span id="eq-5.5.7-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{c x}}=W_{\mathrm{p x}}f \tag{5.5.7-4} \]</div>
-<p><span id="eq-5.5.7-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{c y}}=W_{\mathrm{p y}}f \tag{5.5.7-5} \]</div>
+<div class="arithmatex" id="eq-5.5.7-4">\[ M_{\mathrm{c x}}=W_{\mathrm{p x}}f \tag{5.5.7-4} \]</div>
+<div class="arithmatex" id="eq-5.5.7-5">\[ M_{\mathrm{c y}}=W_{\mathrm{p y}}f \tag{5.5.7-5} \]</div>
 <p>4 当构件可能产生侧向失稳时：</p>
-<p><span id="eq-5.5.7-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{A f}+\frac{M_{\mathrm{x}}^{\mathrm{I I}}}{\varphi_{\mathrm{b}}W_{\mathrm{x}}f}+\frac{M_{\mathrm{y}}^{\mathrm{I I}}}{M_{\mathrm{c y}}}\leq1.0 \tag{5.5.7-6} \]</div>
+<div class="arithmatex" id="eq-5.5.7-6">\[ \frac{N}{A f}+\frac{M_{\mathrm{x}}^{\mathrm{I I}}}{\varphi_{\mathrm{b}}W_{\mathrm{x}}f}+\frac{M_{\mathrm{y}}^{\mathrm{I I}}}{M_{\mathrm{c y}}}\leq1.0 \tag{5.5.7-6} \]</div>
 <p>式中： <span class="arithmatex">\(M_{x}^{II}\)</span> 、 <span class="arithmatex">\(M_{y}^{II}\)</span> ——分别为绕 x 轴、y 轴的二阶弯矩设计值，可由结构分析直接得到</p>
 <p>(N·mm);</p>
 <p>A——构件的毛截面面积（mm <span class="arithmatex">\(^{2}\)</span> ）；</p>

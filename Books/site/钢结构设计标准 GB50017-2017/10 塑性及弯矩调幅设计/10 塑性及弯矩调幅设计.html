@@ -4065,27 +4065,33 @@
 <p>除采用塑性设计的塑性铰部位外，受弯构件的强度和稳定性计算应符合本标准第6章的规定。</p>
 <h4 id="sec-10.3.2">10.3.2<a class="headerlink" href="#sec-10.3.2" title="Permanent link">&para;</a></h4>
 <p>受弯构件的剪切强度应符合下式要求：</p>
-<p><span id="eq-10.3.2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ V\leq h_{\mathrm{w}}t_{\mathrm{w}}f_{\mathrm{v}} \tag{10.3.2} \]</div>
+<div class="arithmatex" id="eq-10.3.2">\[ V\leq h_{\mathrm{w}}t_{\mathrm{w}}f_{\mathrm{v}} \tag{10.3.2} \]</div>
 <p>式中： <span class="arithmatex">\(h_{w}\)</span> 、 <span class="arithmatex">\(t_{w}\)</span> ——腹板高度和厚度（mm）；</p>
 <p>V ——构件的剪力设计值（N）；</p>
 <p><span class="arithmatex">\(f_{v}\)</span>  ——钢材抗剪强度设计值（N/mm <span class="arithmatex">\(^{2}\)</span> ）。</p>
 <h4 id="sec-10.3.3">10.3.3<a class="headerlink" href="#sec-10.3.3" title="Permanent link">&para;</a></h4>
 <p>除采用塑性设计的塑性铰部位外，压弯构件的强度和稳定性计算应符合本标准第8章的规定。</p>
 <h4 id="sec-10.3.4">10.3.4<a class="headerlink" href="#sec-10.3.4" title="Permanent link">&para;</a></h4>
-<p>采用塑性设计时，塑性铰部位的强度计算应符合下列公式的规定：</p>
-<p><span id="eq-10.3.4-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N\leq0.6A_{n}f \tag{10.3.4-1} \]</div>
+<p>塑性铰部位的强度应符合下列规定：</p>
+<p>1 采用塑性设计和弯矩调幅设计时，塑性铰部位的强度计算应符合下列公式的规定：</p>
+<div class="arithmatex" id="eq-10.3.4-1">\[ N\leq0.6A_{n}f \tag{10.3.4-1} \]</div>
 <p>当 <span class="arithmatex">\(\frac{N}{A_{n}f}\leq0.15\)</span> 时：</p>
-<p><span id="eq-10.3.4-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{x}}\leq0.9W_{\mathrm{n p x}}f \tag{10.3.4-2} \]</div>
+<p>塑性设计：</p>
+<div class="arithmatex" id="eq-10.3.4-2">\[ M_{\mathrm{x}}\leq0.9W_{\mathrm{n p x}}f \tag{10.3.4-2} \]</div>
+<p>弯矩调幅设计：</p>
+<div class="arithmatex" id="eq-10.3.4-3">\[ M_x\leq\gamma_x\class{erratum}{W_{nx}}f \tag{10.3.4-3} \]</div>
 <p>当 <span class="arithmatex">\(\frac{N}{A_{n}f}\gt 0.15\)</span> 时：</p>
-<p><span id="eq-10.3.4-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{x}}\leq1.05\left(1-\frac{N}{A_{\mathrm{n}}f}\right)W_{\mathrm{npx}}f \tag{10.3.4-3} \]</div>
+<p>塑性设计：</p>
+<div class="arithmatex" id="eq-10.3.4-4">\[ M_{\mathrm{x}}\leq1.05\left(1-\frac{N}{A_{\mathrm{n}}f}\right)W_{\mathrm{npx}}f \tag{10.3.4-4} \]</div>
+<p>弯矩调幅设计：</p>
+<div class="arithmatex" id="eq-10.3.4-5">\[ M_x\leq1.15\left(1-\frac{N}{A_n f}\right)\gamma_x\class{erratum}{W_{nx}}f \tag{10.3.4-5} \]</div>
+<p>2 当 <span class="arithmatex">\(V\gt 0.5h_wt_wf_v\)</span> 时，验算受弯承载力所用的腹板强度设计值 <span class="arithmatex">\(f\)</span> 可折减为 <span class="arithmatex">\((1-\rho)f\)</span>，折减系数 <span class="arithmatex">\(\rho\)</span> 应按下式计算：</p>
+<div class="arithmatex" id="eq-10.3.4-6">\[ \rho=\left[2V/(h_wt_wf_v)-1\right]^2 \tag{10.3.4-6} \]</div>
 <p>式中：N ——构件的压力设计值（N）；</p>
 <p><span class="arithmatex">\(M_{x}\)</span>  ——构件的弯矩设计值（N·mm）；</p>
 <p><span class="arithmatex">\(A_{n}\)</span>  ——净截面面积 <span class="arithmatex">\(\left(\mathrm{mm}^{2}\right)\)</span> ;</p>
 <p><span class="arithmatex">\(W_{npx}\)</span>  ——对 x 轴的塑性净截面模量（mm <span class="arithmatex">\(^{3}\)</span> ）；</p>
+<p><span class="erratum" title="勘误 · 按钢标勘误表校正"><span class="arithmatex">\(W_{nx}\)</span> ——对 <span class="arithmatex">\(x\)</span> 轴的净截面模量（<span class="arithmatex">\(\mathrm{mm}^{3}\)</span>）；</span></p>
 <p>f ——钢材的抗弯强度设计值（N/mm²）。</p>
 <h3 id="sec-10.4">10.4 容许长细比和构造要求<a class="headerlink" href="#sec-10.4" title="Permanent link">&para;</a></h3>
 <h4 id="sec-10.4.1">10.4.1<a class="headerlink" href="#sec-10.4.1" title="Permanent link">&para;</a></h4>
@@ -4093,13 +4099,10 @@
 <h4 id="sec-10.4.2">10.4.2<a class="headerlink" href="#sec-10.4.2" title="Permanent link">&para;</a></h4>
 <p>当钢梁的上翼缘没有通长的刚性铺板或防止侧向弯扭屈曲的构件时，在构件出现塑性铰的截面处应设置侧向支承。该支承点与其相邻支承点间构件的长细比  <span class="arithmatex">\(\lambda_{y}\)</span>  应符合下列规定：</p>
 <p>当 <span class="arithmatex">\(-1\leq\frac{M_{1}}{W_{px}f}\leq0.5\)</span> 时：</p>
-<p><span id="eq-10.4.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \lambda_{\mathrm{y}}\leq\left(60-40\frac{M_{1}}{W_{\mathrm{px}}f}\right)\varepsilon_{\mathrm{k}} \tag{10.4.2-1} \]</div>
+<div class="arithmatex" id="eq-10.4.2-1">\[ \lambda_{\mathrm{y}}\leq\left(60-40\frac{M_{1}}{W_{\mathrm{px}}f}\right)\varepsilon_{\mathrm{k}} \tag{10.4.2-1} \]</div>
 <p>当 <span class="arithmatex">\(0.5\lt \frac{M_{1}}{W_{px}f}\leq1\)</span> 时：</p>
-<p><span id="eq-10.4.2-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \lambda_{\mathrm{y}}\leq\left(45-10\frac{M_{1}}{W_{\mathrm{px}}f}\right)\varepsilon_{\mathrm{k}} \tag{10.4.2-2} \]</div>
-<p><span id="eq-10.4.2-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \lambda_{y}=\frac{l_{1}}{i_{y}} \tag{10.4.2-3} \]</div>
+<div class="arithmatex" id="eq-10.4.2-2">\[ \lambda_{\mathrm{y}}\leq\left(45-10\frac{M_{1}}{W_{\mathrm{px}}f}\right)\varepsilon_{\mathrm{k}} \tag{10.4.2-2} \]</div>
+<div class="arithmatex" id="eq-10.4.2-3">\[ \lambda_{y}=\frac{l_{1}}{i_{y}} \tag{10.4.2-3} \]</div>
 <p>式中： <span class="arithmatex">\(\lambda_{y}\)</span>  ——弯矩作用平面外的长细比；</p>
 <p><span class="arithmatex">\(l_{1}\)</span> ——侧向支承点间距离（mm）；对不出现塑性铰的构件区段，其侧向支承点间距应由本标准第6章和第8章内有关弯矩作用平面外的整体稳定计算确定；</p>
 <p><span class="arithmatex">\(i_{y}\)</span>  ——截面绕弱轴的回转半径（mm）；</p>

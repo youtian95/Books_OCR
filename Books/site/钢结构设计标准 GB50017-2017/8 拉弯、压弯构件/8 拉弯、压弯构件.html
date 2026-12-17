@@ -4058,11 +4058,9 @@
 <h4 id="sec-8.1.1">8.1.1<a class="headerlink" href="#sec-8.1.1" title="Permanent link">&para;</a></h4>
 <p>弯矩作用在两个主平面内的拉弯构件和压弯构件，其截面强度应符合下列规定：</p>
 <p>1 除圆管截面外，弯矩作用在两个主平面内的拉弯构件和压弯构件，其截面强度应按下式计算：</p>
-<p><span id="eq-8.1.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{A_{\mathrm{n}}}\pm\frac{M_{\mathrm{x}}}{\gamma_{\mathrm{x}}W_{\mathrm{nx}}}\pm\frac{M_{\mathrm{y}}}{\gamma_{\mathrm{y}}W_{\mathrm{ny}}}\leq f \tag{8.1.1-1} \]</div>
+<div class="arithmatex" id="eq-8.1.1-1">\[ \frac{N}{A_{\mathrm{n}}}\pm\frac{M_{\mathrm{x}}}{\gamma_{\mathrm{x}}W_{\mathrm{nx}}}\pm\frac{M_{\mathrm{y}}}{\gamma_{\mathrm{y}}W_{\mathrm{ny}}}\leq f \tag{8.1.1-1} \]</div>
 <p>2 弯矩作用在两个主平面内的圆形截面拉弯构件和压弯构件，其截面强度应按下式计算：</p>
-<p><span id="eq-8.1.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{A_{\mathrm{n}}}+\frac{\sqrt{M_{\mathrm{x}}^{2}+M_{\mathrm{y}}^{2}}}{\gamma_{\mathrm{m}}W_{\mathrm{n}}}\leq f \tag{8.1.1-2} \]</div>
+<div class="arithmatex" id="eq-8.1.1-2">\[ \frac{N}{A_{\mathrm{n}}}+\frac{\sqrt{M_{\mathrm{x}}^{2}+M_{\mathrm{y}}^{2}}}{\gamma_{\mathrm{m}}W_{\mathrm{n}}}\leq f \tag{8.1.1-2} \]</div>
 <p>式中：N——同一截面处轴心压力设计值（N）；</p>
 <p><span class="arithmatex">\(M_{x}\)</span> 、 <span class="arithmatex">\(M_{y}\)</span> ——分别为同一截面处对 x 轴和 y 轴的弯矩设计值（N·mm）；</p>
 <p><span class="arithmatex">\(\gamma_{x}\)</span> 、 <span class="arithmatex">\(\gamma_{y}\)</span> ——截面塑性发展系数，根据其受压板件的内力分布情况确定其截面板件宽厚比等级，当截面板件宽厚比等级不满足S3级要求时取1.0，满足S3级要求时，可按本标准<a href="#tbl-8.1.1">表8.1.1</a>采用；需要验算疲劳强度的拉弯、压弯构件，宜取1.0；</p>
@@ -4090,14 +4088,10 @@
 <h3 id="sec-8.2">8.2 构件的稳定性计算<a class="headerlink" href="#sec-8.2" title="Permanent link">&para;</a></h3>
 <h4 id="sec-8.2.1">8.2.1<a class="headerlink" href="#sec-8.2.1" title="Permanent link">&para;</a></h4>
 <p>除圆管截面外，弯矩作用在对称轴平面内的实腹式压弯构件，弯矩作用平面内稳定性应按<a href="#eq-8.2.1-1">式（8.2.1-1）</a>计算，弯矩作用平面外稳定性应按<a href="#eq-8.2.1-3">式（8.2.1-3）</a>计算；对于本标准<a href="#tbl-8.1.1">表8.1.1</a>第3、4项中的单轴对称压弯构件，当弯矩作用在非对称平面内且使翼缘受压时，除应按<a href="#eq-8.2.1-1">式（8.2.1-1）</a>计算外，尚应按<a href="#eq-8.2.1-4">式（8.2.1-4）</a>计算；当框架内力采用二阶弹性分析时，柱弯矩由无侧移弯矩和放大的侧移弯矩组成，此时可对两部分弯矩分别乘以无侧移柱和有侧移柱的等效弯矩系数。</p>
-<p><span id="eq-8.2.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi_{\mathrm{x}}A f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}}{\gamma_{\mathrm{x}}W_{\mathrm{lx}}\left(1-0.8N/N_{\mathrm{Ex}}^{\prime}\right)f}\leq1.0 \tag{8.2.1-1} \]</div>
-<p><span id="eq-8.2.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N_{\mathrm{Ex}}^{\prime}=\pi^{2}EA\Big/\Big(1.1\lambda^{2}_{\mathrm{x}}\Big) \tag{8.2.1-2} \]</div>
-<p><span id="eq-8.2.1-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi_{\mathrm{y}}A f}+\eta\frac{\beta_{\mathrm{tx}}M_{\mathrm{x}}}{\varphi_{\mathrm{b}}W_{\mathrm{lx}}f}\leq1.0 \tag{8.2.1-3} \]</div>
-<p><span id="eq-8.2.1-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \left|\frac{N}{A f}-\frac{\beta_{\mathrm{m x}}M_{\mathrm{x}}}{\gamma_{\mathrm{x}}W_{\mathrm{2x}}(1-1.25N/N_{\mathrm{E x}}^{\prime})f}\right|\leq1.0 \tag{8.2.1-4} \]</div>
+<div class="arithmatex" id="eq-8.2.1-1">\[ \frac{N}{\varphi_{\mathrm{x}}A f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}}{\gamma_{\mathrm{x}}W_{\mathrm{lx}}\left(1-0.8N/N_{\mathrm{Ex}}^{\prime}\right)f}\leq1.0 \tag{8.2.1-1} \]</div>
+<div class="arithmatex" id="eq-8.2.1-2">\[ \class{erratum}{N_{\mathrm{Ex}}^{\prime}}=\pi^{2}EA\Big/\Big(1.1\lambda^{2}_{\mathrm{x}}\Big) \tag{8.2.1-2} \]</div>
+<div class="arithmatex" id="eq-8.2.1-3">\[ \frac{N}{\varphi_{\mathrm{y}}A f}+\eta\frac{\beta_{\mathrm{tx}}M_{\mathrm{x}}}{\varphi_{\mathrm{b}}W_{\mathrm{lx}}f}\leq1.0 \tag{8.2.1-3} \]</div>
+<div class="arithmatex" id="eq-8.2.1-4">\[ \left|\frac{N}{A f}-\frac{\beta_{\mathrm{m x}}M_{\mathrm{x}}}{\gamma_{\mathrm{x}}W_{\mathrm{2x}}(1-1.25N/N_{\mathrm{E x}}^{\prime})f}\right|\leq1.0 \tag{8.2.1-4} \]</div>
 <p>式中：N——所计算构件范围内轴心压力设计值（N）；</p>
 <p><span class="arithmatex">\(N_{Ex}^{\prime}\)</span>  ——参数，按<a href="#eq-8.2.1-2">式（8.2.1-2）</a>计算（mm）；</p>
 <p><span class="arithmatex">\(\varphi_{x}\)</span>  ——弯矩作用平面内轴心受压构件稳定系数；</p>
@@ -4111,43 +4105,33 @@
 <p>等效弯矩系数  <span class="arithmatex">\(\beta_{mx}\)</span>  应按下列规定采用：</p>
 <p>1 无侧移框架柱和两端支承的构件：</p>
 <p>1）无横向荷载作用时， <span class="arithmatex">\(\beta_{mx}\)</span>  应按下式计算：</p>
-<p><span id="eq-8.2.1-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta_{mx}=0.6+0.4\frac{M_{2}}{M_{1}} \tag{8.2.1-5} \]</div>
+<div class="arithmatex" id="eq-8.2.1-5">\[ \beta_{mx}=0.6+0.4\frac{M_{2}}{M_{1}} \tag{8.2.1-5} \]</div>
 <p>式中： <span class="arithmatex">\(M_{1}\)</span> ， <span class="arithmatex">\(M_{2}\)</span> ——端弯矩（N·mm），构件无反弯点时取同号；构件有反弯点时取异号，</p>
-<p><span id="eq-8.2.1-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \left|M_{1}\right|\geq\left|M_{2}\right|; \tag{8.2.1-6} \]</div>
+<div class="arithmatex" id="eq-8.2.1-6">\[ \left|M_{1}\right|\geq\left|M_{2}\right|; \tag{8.2.1-6} \]</div>
 <p>2）无端弯矩但有横向荷载作用时， <span class="arithmatex">\(\beta_{mx}\)</span>  应按下列公式计算：</p>
 <p>跨中单个集中荷载：</p>
-<p><span id="eq-8.2.1-7" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta_{mx}=1-0.36N/N_{cr} \tag{8.2.1-7} \]</div>
+<div class="arithmatex" id="eq-8.2.1-7">\[ \beta_{mx}=1-0.36N/N_{cr} \tag{8.2.1-7} \]</div>
 <p>全跨均布荷载：</p>
-<p><span id="eq-8.2.1-8" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta_{mx}=1-0.18N/N_{cr} \tag{8.2.1-8} \]</div>
-<p><span id="eq-8.2.1-9" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N_{\mathrm{c r}}=\frac{\pi^{2}E I}{(\mu l)^{2}} \tag{8.2.1-9} \]</div>
+<div class="arithmatex" id="eq-8.2.1-8">\[ \beta_{mx}=1-0.18N/N_{cr} \tag{8.2.1-8} \]</div>
+<div class="arithmatex" id="eq-8.2.1-9">\[ N_{\mathrm{c r}}=\frac{\pi^{2}E I}{(\mu l)^{2}} \tag{8.2.1-9} \]</div>
 <p>式中： <span class="arithmatex">\(N_{cr}\)</span>  ——弹性临界力（N）；</p>
 <p><span class="arithmatex">\(\mu\)</span> ——构件的计算长度系数。</p>
 <p>3）端弯矩和横向荷载同时作用时，<a href="#eq-8.2.1-1">式（8.2.1-1）</a>的 <span class="arithmatex">\(\beta_{mx}M_{x}\)</span> 应按下式计算：</p>
-<p><span id="eq-8.2.1-10" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta_{\mathrm{mx}}M_{\mathrm{x}}=\beta_{\mathrm{mqx}}M_{\mathrm{qx}}+\beta_{\mathrm{m1x}}M_{\mathrm{1}} \tag{8.2.1-10} \]</div>
-<p>式中： <span class="arithmatex">\(M_{qx}\)</span>  ——横向荷载产生的弯矩最大值（N·mm）；</p>
+<div class="arithmatex" id="eq-8.2.1-10">\[ \beta_{\mathrm{mx}}M_{\mathrm{x}}=\beta_{\mathrm{mqx}}M_{\mathrm{qx}}+\beta_{\mathrm{m1x}}M_{\mathrm{1}} \tag{8.2.1-10} \]</div>
+<p>式中： <span class="arithmatex">\(M_{qx}\)</span>  ——<span class="erratum" title="勘误 · 按钢标勘误表校正">横向荷载产生的最大弯矩设计值</span>（N·mm）；</p>
 <p><span class="arithmatex">\(\beta_{m1x}\)</span> ——取按本条第一款第一项计算的等效弯矩系数。</p>
 <p>2 有侧移框架柱和悬臂构件，等效弯矩系数  <span class="arithmatex">\(\beta_{mx}\)</span>  应按下列规定采用：</p>
 <p>1）除本款第2项规定之外的框架柱， <span class="arithmatex">\(\beta_{mx}\)</span>  应按下式计算：</p>
-<p><span id="eq-8.2.1-11" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta_{\mathrm{mx}}=1-0.36N/N_{\mathrm{cr}} \tag{8.2.1-11} \]</div>
+<div class="arithmatex" id="eq-8.2.1-11">\[ \beta_{\mathrm{mx}}=1-0.36N/N_{\mathrm{cr}} \tag{8.2.1-11} \]</div>
 <p>2）有横向荷载的柱脚铰接的单层框架柱和多层框架的底层柱， <span class="arithmatex">\(\beta_{mx}=1.0\)</span> ；</p>
 <p>3）自由端作用有弯矩的悬臂柱， <span class="arithmatex">\(\beta_{mx}\)</span>  应按下式计算：</p>
-<p><span id="eq-8.2.1-12" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta_{mx}=1-0.36(1-m)N/N_{cr} \tag{8.2.1-12} \]</div>
+<div class="arithmatex" id="eq-8.2.1-12">\[ \beta_{mx}=1-0.36(1-m)N/N_{cr} \tag{8.2.1-12} \]</div>
 <p>式中：m——自由端弯矩与固定端弯矩之比，当弯矩图无反弯点时取正号，有反弯点时取负号。</p>
 <h4 id="sec-8.2.2">8.2.2<a class="headerlink" href="#sec-8.2.2" title="Permanent link">&para;</a></h4>
 <p>弯矩绕虚轴作用的格构式压弯构件整体稳定性计算应符合下列规定：</p>
 <p>1 弯矩作用平面内的整体稳定性应按下列公式计算：</p>
-<p><span id="eq-8.2.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi_{\mathrm{x}}A f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}}{W_{\mathrm{lx}}(1-\frac{N}{N_{\mathrm{Ex}}^{\prime}})f}\leq1.0 \tag{8.2.2-1} \]</div>
-<p><span id="eq-8.2.2-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ W_{1x}=I_{x}/y_{0} \tag{8.2.2-2} \]</div>
+<div class="arithmatex" id="eq-8.2.2-1">\[ \frac{N}{\varphi_{\mathrm{x}}A f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}}{W_{\mathrm{lx}}(1-\frac{N}{N_{\mathrm{Ex}}^{\prime}})f}\leq1.0 \tag{8.2.2-1} \]</div>
+<div class="arithmatex" id="eq-8.2.2-2">\[ W_{1x}=I_{x}/y_{0} \tag{8.2.2-2} \]</div>
 <p>式中： <span class="arithmatex">\(I_{x}\)</span>  ——对虚轴的毛截面的惯性矩（mm <span class="arithmatex">\(^{4}\)</span> ）；</p>
 <p><span class="arithmatex">\(y_{0}\)</span>  ——由虚轴到压力较大分肢的轴线距离或者到压力较大分肢腹板外边缘的距离，二者取较大者（mm）；</p>
 <p><span class="arithmatex">\(\varphi_{x}\)</span> 、 <span class="arithmatex">\(N_{Ex}^{\prime}\)</span> ——分别为弯矩作用平面内轴心受压构件稳定系数和参数，由换算长细比确定。</p>
@@ -4156,18 +4140,12 @@
 <p>弯矩绕实轴作用的格构式压弯构件，其弯矩作用平面内和平面外的稳定性计算均与实腹式构件相同。但在计算弯矩作用平面外的整体稳定性时，长细比应取换算长细比， <span class="arithmatex">\(\varphi_{b}\)</span>  应取1.0。</p>
 <h4 id="sec-8.2.4">8.2.4<a class="headerlink" href="#sec-8.2.4" title="Permanent link">&para;</a></h4>
 <p>当柱段中没有很大横向力或集中弯矩时，双向压弯圆管的整体稳定按下列公式计算：</p>
-<p><span id="eq-8.2.4-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi A f}+\frac{\beta M}{\gamma_{\mathrm{m}}W(1-0.8\frac{N}{N_{\mathrm{Ex}}^{\prime}})f}\leq1.0 \tag{8.2.4-1} \]</div>
-<p><span id="eq-8.2.4-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M=\max(\sqrt{M_{\mathrm{xA}}^{2}+M_{\mathrm{yA}}^{2}},\sqrt{M_{\mathrm{xB}}^{2}+M_{\mathrm{yB}}^{2}}) \tag{8.2.4-2} \]</div>
-<p><span id="eq-8.2.4-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta=\beta_{x}\beta_{y} \tag{8.2.4-3} \]</div>
-<p><span id="eq-8.2.4-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta_{\mathrm{x}}=1-0.35\sqrt{N/N_{\mathrm{E}}}+0.35\sqrt{N/N_{\mathrm{E}}}\left(M_{\mathrm{2x}}/M_{\mathrm{1x}}\right) \tag{8.2.4-4} \]</div>
-<p><span id="eq-8.2.4-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \beta_{\mathrm{y}}=1-0.35\sqrt{N/N_{\mathrm{E}}}+0.35\sqrt{N/N_{\mathrm{E}}}(M_{2\mathrm{y}}/M_{1\mathrm{y}}) \tag{8.2.4-5} \]</div>
-<p><span id="eq-8.2.4-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N_{\mathrm{E}}=\frac{\pi^{2}E A}{\lambda^{2}} \tag{8.2.4-6} \]</div>
+<div class="arithmatex" id="eq-8.2.4-1">\[ \frac{N}{\varphi A f}+\frac{\beta M}{\gamma_{\mathrm{m}}W(1-0.8\frac{N}{N_{\mathrm{Ex}}^{\prime}})f}\leq1.0 \tag{8.2.4-1} \]</div>
+<div class="arithmatex" id="eq-8.2.4-2">\[ M=\max(\sqrt{M_{\mathrm{xA}}^{2}+M_{\mathrm{yA}}^{2}},\sqrt{M_{\mathrm{xB}}^{2}+M_{\mathrm{yB}}^{2}}) \tag{8.2.4-2} \]</div>
+<div class="arithmatex" id="eq-8.2.4-3">\[ \beta=\beta_{x}\beta_{y} \tag{8.2.4-3} \]</div>
+<div class="arithmatex" id="eq-8.2.4-4">\[ \beta_{\mathrm{x}}=1-0.35\sqrt{N/N_{\mathrm{E}}}+0.35\sqrt{N/N_{\mathrm{E}}}\left(M_{\mathrm{2x}}/M_{\mathrm{1x}}\right) \tag{8.2.4-4} \]</div>
+<div class="arithmatex" id="eq-8.2.4-5">\[ \beta_{\mathrm{y}}=1-0.35\sqrt{N/N_{\mathrm{E}}}+0.35\sqrt{N/N_{\mathrm{E}}}(M_{2\mathrm{y}}/M_{1\mathrm{y}}) \tag{8.2.4-5} \]</div>
+<div class="arithmatex" id="eq-8.2.4-6">\[ N_{\mathrm{E}}=\frac{\pi^{2}E A}{\lambda^{2}} \tag{8.2.4-6} \]</div>
 <p>式中： <span class="arithmatex">\(\varphi\)</span> ——轴心受压构件的整体稳定系数，按构件最大长细比取值；</p>
 <p>M ——计算双向压弯圆管构件整体稳定时采用的弯矩值，按<a href="#eq-8.2.4-2">式（8.2.4-2）</a></p>
 <div class="arithmatex">\[ 计算 (N\cdot mm); \]</div>
@@ -4178,12 +4156,9 @@
 <p><span class="arithmatex">\(N_{E}\)</span>  ——根据构件最大长细比计算的欧拉力，按<a href="#eq-8.2.4-6">式（8.2.4-6）</a>计算。</p>
 <h4 id="sec-8.2.5">8.2.5<a class="headerlink" href="#sec-8.2.5" title="Permanent link">&para;</a></h4>
 <p>弯矩作用在两个主平面内的双轴对称实腹式工字形和箱形截面的压弯构件，其稳定性应按下列公式计算：</p>
-<p><span id="eq-8.2.5-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi_{\mathrm{x}}A f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}}{\gamma_{\mathrm{x}}W_{\mathrm{x}}\left(1-0.8\frac{N}{N_{\mathrm{Ex}}^{\prime}}\right)f}+\eta\frac{\beta_{\mathrm{ty}}M_{\mathrm{y}}}{\varphi_{\mathrm{by}}W_{\mathrm{y}}f}\leq1.0 \tag{8.2.5-1} \]</div>
-<p><span id="eq-8.2.5-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi_{\mathrm{y}}A f}+\eta\frac{\beta_{\mathrm{tx}}M_{\mathrm{x}}}{\varphi_{\mathrm{bx}}W_{\mathrm{x}}f}+\frac{\beta_{\mathrm{my}}M_{\mathrm{y}}}{\gamma_{\mathrm{y}}W_{\mathrm{y}}\left(1-0.8\frac{N}{N_{\mathrm{Ey}}^{\prime}}\right)f}\leq1.0 \tag{8.2.5-2} \]</div>
-<p><span id="eq-8.2.5-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N^{\prime}_{\mathrm{Ey}}=\pi^{2}EA\Big/\Big(1.1\lambda^{2}_{\mathrm{y}}\Big) \tag{8.2.5-3} \]</div>
+<div class="arithmatex" id="eq-8.2.5-1">\[ \frac{N}{\varphi_{\mathrm{x}}A f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}}{\gamma_{\mathrm{x}}W_{\mathrm{x}}\left(1-0.8\frac{N}{N_{\mathrm{Ex}}^{\prime}}\right)f}+\eta\frac{\beta_{\mathrm{ty}}M_{\mathrm{y}}}{\varphi_{\mathrm{by}}W_{\mathrm{y}}f}\leq1.0 \tag{8.2.5-1} \]</div>
+<div class="arithmatex" id="eq-8.2.5-2">\[ \frac{N}{\varphi_{\mathrm{y}}A f}+\eta\frac{\beta_{\mathrm{tx}}M_{\mathrm{x}}}{\varphi_{\mathrm{bx}}W_{\mathrm{x}}f}+\frac{\beta_{\mathrm{my}}M_{\mathrm{y}}}{\gamma_{\mathrm{y}}W_{\mathrm{y}}\left(1-0.8\frac{N}{N_{\mathrm{Ey}}^{\prime}}\right)f}\leq1.0 \tag{8.2.5-2} \]</div>
+<div class="arithmatex" id="eq-8.2.5-3">\[ N^{\prime}_{\mathrm{Ey}}=\pi^{2}EA\Big/\Big(1.1\lambda^{2}_{\mathrm{y}}\Big) \tag{8.2.5-3} \]</div>
 <p>式中： <span class="arithmatex">\(\varphi_{x}\)</span> 、 <span class="arithmatex">\(\varphi_{y}\)</span> ——对强轴 x-x 和弱轴 y-y 的轴心受压构件整体稳定系数；</p>
 <p><span class="arithmatex">\(\varphi_{bx}\)</span> 、 <span class="arithmatex">\(\varphi_{by}\)</span> ——均匀弯曲的受弯构件整体稳定性系数，应按附录 C 计算，其中工字形截面的非悬臂构件的  <span class="arithmatex">\(\varphi_{bx}\)</span>  可按本标准附录 C 第 C.0.5 条的规定确定， <span class="arithmatex">\(\varphi_{by}\)</span>  可取为</p>
 <p>1.0；对闭合截面，取 <span class="arithmatex">\(\varphi_{bx}=\varphi_{by}=1.0\)</span> </p>
@@ -4194,17 +4169,14 @@
 <h4 id="sec-8.2.6">8.2.6<a class="headerlink" href="#sec-8.2.6" title="Permanent link">&para;</a></h4>
 <p>弯矩作用在两个主平面内的双肢格构式压弯构件，其稳定性应按下列规定计算：</p>
 <p>1 按整体计算：</p>
-<p><span id="eq-8.2.6-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi_{\mathrm{x}}A f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}}{W_{\mathrm{lx}}\left(1-\frac{N}{N_{\mathrm{Ex}}^{\prime}}\right)f}+\frac{\beta_{\mathrm{ty}}M_{\mathrm{y}}}{W_{\mathrm{ly}}f}\leq1.0 \tag{8.2.6-1} \]</div>
+<div class="arithmatex" id="eq-8.2.6-1">\[ \frac{N}{\varphi_{\mathrm{x}}A f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}}{W_{\mathrm{lx}}\left(1-\frac{N}{N_{\mathrm{Ex}}^{\prime}}\right)f}+\frac{\beta_{\mathrm{ty}}M_{\mathrm{y}}}{W_{\mathrm{ly}}f}\leq1.0 \tag{8.2.6-1} \]</div>
 <p>式中： <span class="arithmatex">\(W_{1y}\)</span>  ——在  <span class="arithmatex">\(M_{y}\)</span>  作用下，对较大受压纤维的毛截面模量  <span class="arithmatex">\((\mathrm{mm}^{3})\)</span> 。</p>
 <p>2 按分肢计算：</p>
 <p>在 N 和  <span class="arithmatex">\(M_{x}\)</span>  作用下，将分肢作为桁架弦杆计算其轴心力， <span class="arithmatex">\(M_{y}\)</span>  按<a href="#eq-8.2.6-2">式（8.2.6-2）</a>和<a href="#eq-8.2.6-3">式（8.2.6-3）</a>分配给两分肢（<a href="#fig-8.2.6">图 8.2.6</a>），然后按本标准<a href="#sec-8.2.1">第 8.2.1 条</a>的规定计算分肢稳定性。</p>
 <p>分肢1:</p>
-<p><span id="eq-8.2.6-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{y}1}=\frac{I_{1}/y_{1}}{I_{1}/y_{1}+I_{2}/y_{2}}\cdot M_{\mathrm{y}} \tag{8.2.6-2} \]</div>
+<div class="arithmatex" id="eq-8.2.6-2">\[ M_{\mathrm{y}1}=\frac{I_{1}/y_{1}}{I_{1}/y_{1}+I_{2}/y_{2}}\cdot M_{\mathrm{y}} \tag{8.2.6-2} \]</div>
 <p>分肢2:</p>
-<p><span id="eq-8.2.6-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{y}2}=\frac{I_{2}/y_{2}}{I_{1}/y_{1}+I_{2}/y_{2}}\cdot M_{\mathrm{y}} \tag{8.2.6-3} \]</div>
+<div class="arithmatex" id="eq-8.2.6-3">\[ M_{\mathrm{y}2}=\frac{I_{2}/y_{2}}{I_{1}/y_{1}+I_{2}/y_{2}}\cdot M_{\mathrm{y}} \tag{8.2.6-3} \]</div>
 <p>式中： <span class="arithmatex">\(I_{1}\)</span> 、 <span class="arithmatex">\(I_{2}\)</span> ——分肢1、分肢2对y轴的惯性矩（mm <span class="arithmatex">\(^{4}\)</span> ）；</p>
 <p><span class="arithmatex">\(y_{1}\)</span> 、 <span class="arithmatex">\(y_{2}\)</span> —— <span class="arithmatex">\(M_{y}\)</span> 作用的主轴平面至分肢1、分肢2轴线的距离（mm）。</p>
 <div style="text-align: center;"><img src="imgs/8%20拉弯、压弯构件_page_6_img_0.jpg" alt="Image" width="20%" /></div>
@@ -4221,22 +4193,17 @@
 <p>等截面柱，在框架平面内的计算长度应等于该层柱的高度乘以计算长度系数  <span class="arithmatex">\(\mu\)</span>  。框架应分为无支撑框架和有支撑框架。当采用二阶弹性分析方法计算内力且在每层柱顶附加考虑假想水平力  <span class="arithmatex">\(H_{ni}\)</span>  时，框架柱的计算长度系数  <span class="arithmatex">\(\mu = 1.0\)</span>  。当采用一阶弹性分析方法计算内力时，框架柱的计算长度系数  <span class="arithmatex">\(\mu\)</span>  应按下列规定确定：</p>
 <p>1 无支撑框架：</p>
 <p>1）框架柱的计算长度系数  <span class="arithmatex">\(\mu\)</span>  按本标准附录 E <a href="../%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0/%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0.html#tbl-E.0.2">表 E.0.2</a> 有侧移框架柱的计算长度系数确定，也可按下列简化公式计算：</p>
-<p><span id="eq-8.3.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \mu=\sqrt{\frac{7.5K_{1}K_{2}+4(K_{1}+K_{2})+1.52}{7.5K_{1}K_{2}+K_{1}+K_{2}}} \tag{8.3.1-1} \]</div>
+<div class="arithmatex" id="eq-8.3.1-1">\[ \mu=\sqrt{\frac{7.5K_{1}K_{2}+4(K_{1}+K_{2})+1.52}{7.5K_{1}K_{2}+K_{1}+K_{2}}} \tag{8.3.1-1} \]</div>
 <p>式中： <span class="arithmatex">\(K_{1}\)</span> 、 <span class="arithmatex">\(K_{2}\)</span> ——分别为相交于柱上端、柱下端的横梁线刚度之和与柱线刚度之和的比值，</p>
 <p><span class="arithmatex">\(K_{1}\)</span> 、 <span class="arithmatex">\(K_{2}\)</span>  的修正应按本标准附录 E <a href="../%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0/%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0.html#tbl-E.0.2">表 E.0.2</a> 注确定。</p>
 <p>2）设有摇摆柱时，摇摆柱自身的计算长度系数取1.0，框架柱的计算长度系数应乘以放大系数 <span class="arithmatex">\(\eta\)</span> ， <span class="arithmatex">\(\eta\)</span> 应按下式计算：</p>
-<p><span id="eq-8.3.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \eta=\sqrt{1+\frac{\sum\left(N_{1}/h_{1}\right)}{\sum\left(N_{f}/h_{f}\right)}} \tag{8.3.1-2} \]</div>
+<div class="arithmatex" id="eq-8.3.1-2">\[ \eta=\sqrt{1+\frac{\sum\left(N_{1}/h_{1}\right)}{\sum\left(N_{f}/h_{f}\right)}} \tag{8.3.1-2} \]</div>
 <p>式中： <span class="arithmatex">\(\Sigma(N_{\mathrm{f}}/h_{\mathrm{f}})\)</span>  ——本层各框架柱轴心压力设计值与柱子高度比值之和；</p>
 <p><span class="arithmatex">\(\Sigma(N_{1}/h_{1})\)</span> ——本层各摇摆柱轴心压力设计值与柱子高度比值之和。</p>
 <p>3) 当有侧移框架同层各柱的N/I不相同时，柱计算长度系数宜按<a href="#eq-8.3.1-3">式（8.3.1-3）</a>计算；当框架附有摇摆柱时，框架柱的计算长度系数宜按<a href="#eq-8.3.1-5">式（8.3.1-5）</a>确定；当根据<a href="#eq-8.3.1-3">式（8.3.1-3）</a>或<a href="#eq-8.3.1-5">式（8.3.1-5）</a>计算而得的 <span class="arithmatex">\(\mu_{i}\)</span> 小于1.0时，应取 <span class="arithmatex">\(\mu_{i}=1\)</span> 。</p>
-<p><span id="eq-8.3.1-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \mu_{i}=\sqrt{\frac{N_{\mathrm{Ei}}}{N_{i}}\cdot\frac{1.2}{K}\Sigma\frac{N_{i}}{h_{i}}} \tag{8.3.1-3} \]</div>
-<p><span id="eq-8.3.1-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N_{\mathrm{E}i}=\pi^{2}E I_{i}\Big/h_{i}^{2} \tag{8.3.1-4} \]</div>
-<p><span id="eq-8.3.1-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \mu_{i}=\sqrt{\frac{N_{\mathrm{E}i}}{N_{i}}\cdot\frac{1.2\sum\left(N_{i}/h_{i}\right)+\sum\left(N_{1j}/h_{j}\right)}{K}} \tag{8.3.1-5} \]</div>
+<div class="arithmatex" id="eq-8.3.1-3">\[ \mu_{i}=\sqrt{\frac{N_{\mathrm{Ei}}}{N_{i}}\cdot\frac{1.2}{K}\Sigma\frac{N_{i}}{h_{i}}} \tag{8.3.1-3} \]</div>
+<div class="arithmatex" id="eq-8.3.1-4">\[ N_{\mathrm{E}i}=\pi^{2}E I_{i}\Big/h_{i}^{2} \tag{8.3.1-4} \]</div>
+<div class="arithmatex" id="eq-8.3.1-5">\[ \mu_{i}=\sqrt{\frac{N_{\mathrm{E}i}}{N_{i}}\cdot\frac{1.2\sum\left(N_{i}/h_{i}\right)+\sum\left(N_{1j}/h_{j}\right)}{K}} \tag{8.3.1-5} \]</div>
 <p>式中： <span class="arithmatex">\(N_{i}\)</span>  ——第 i 根柱轴心压力设计值（N）；</p>
 <p><span class="arithmatex">\(N_{Ei}\)</span>  ——第 i 根柱的欧拉临界力（N）；</p>
 <p><span class="arithmatex">\(h_{i}\)</span> ——第 i 根柱高度（mm）；</p>
@@ -4247,33 +4214,24 @@
 <p>5）当多层单跨框架的顶层采用轻型屋面，或多跨多层框架的顶层抽柱形成较大跨度时，顶层框架柱的计算长度系数应忽略屋面梁对柱子的转动约束。</p>
 <p>2 有支撑框架：</p>
 <p>当支撑结构（支撑桁架、剪力墙等）满足<a href="#eq-8.3.1-6">式（8.3.1-6）</a>要求时，为强支撑框架，框架柱的计算长度系数  <span class="arithmatex">\(\mu\)</span>  可按本标准附录 E <a href="../%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0/%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0.html#tbl-E.0.1">表 E.0.1</a> 无侧移框架柱的计算长度系数确定，也可按<a href="#eq-8.3.1-7">式（8.3.1-7）</a>计算。</p>
-<p><span id="eq-8.3.1-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ S_{\mathrm{b}}\geq4.4\left[\left(1+\frac{100}{f_{\mathrm{y}}}\right)\sum N_{\mathrm{b}i}-\sum N_{0i}\right] \tag{8.3.1-6} \]</div>
-<p><span id="eq-8.3.1-7" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \mu=\sqrt{\frac{\left(1+0.41K_{1}\right)\left(1+0.41K_{2}\right)}{\left(1+0.82K_{1}\right)\left(1+0.82K_{2}\right)}} \tag{8.3.1-7} \]</div>
+<div class="arithmatex" id="eq-8.3.1-6">\[ S_{\mathrm{b}}\geq4.4\left[\left(1+\frac{100}{f_{\mathrm{y}}}\right)\sum N_{\mathrm{b}i}-\sum N_{0i}\right] \tag{8.3.1-6} \]</div>
+<div class="arithmatex" id="eq-8.3.1-7">\[ \mu=\sqrt{\frac{\left(1+0.41K_{1}\right)\left(1+0.41K_{2}\right)}{\left(1+0.82K_{1}\right)\left(1+0.82K_{2}\right)}} \tag{8.3.1-7} \]</div>
 <p>式中： <span class="arithmatex">\(\sum N_{bi}, \sum N_{0i}\)</span>  ——分别是第 i 层层间所有框架柱用无侧移框架和有侧移框架柱计算长度系数算得的轴压杆稳定承载力之和（N）；</p>
 <p><span class="arithmatex">\(S_{b}\)</span>  ——支撑系统的层侧移刚度（产生单位倾斜角的水平力）(N);</p>
 <p><span class="arithmatex">\(K_{1}\)</span> 、 <span class="arithmatex">\(K_{2}\)</span> ——分别为相交于柱上端、柱下端的横梁线刚度之和与柱线刚度之和的比值。 $ K_{1}、K_{2}的修正见本标准附录E<a href="../%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0/%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0.html#tbl-E.0.1">表E.0.1</a>注。</p>
 <h4 id="sec-8.3.2">8.3.2<a class="headerlink" href="#sec-8.3.2" title="Permanent link">&para;</a></h4>
 <p>单层厂房框架下端刚性固定的带牛腿等截面柱在框架平面内的计算长度应按下列公式确定：</p>
-<p><span id="eq-8.3.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ H_{0}=\alpha_{\mathrm{N}}\left[\sqrt{\frac{4+7.5K_{\mathrm{b}}}{1+7.5K_{\mathrm{b}}}}-\alpha_{\mathrm{K}}\left(\frac{H_{1}}{H}\right)^{1+0.8k_{\mathrm{b}}}\right]H \tag{8.3.2-1} \]</div>
-<p><span id="eq-8.3.2-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ K_{\mathrm{b}}=\frac{\sum\left(I_{\mathrm{bi}}/l_{i}\right)}{I_{\mathrm{c}}/H} \tag{8.3.2-2} \]</div>
+<div class="arithmatex" id="eq-8.3.2-1">\[ H_{0}=\alpha_{\mathrm{N}}\left[\sqrt{\frac{4+7.5K_{\mathrm{b}}}{1+7.5K_{\mathrm{b}}}}-\alpha_{\mathrm{K}}\left(\frac{H_{1}}{H}\right)^{1+0.8\class{erratum}{K_{\mathrm{b}}}}\right]H \tag{8.3.2-1} \]</div>
+<div class="arithmatex" id="eq-8.3.2-2">\[ K_{\mathrm{b}}=\frac{\sum\left(I_{\mathrm{bi}}/l_{i}\right)}{I_{\mathrm{c}}/H} \tag{8.3.2-2} \]</div>
 <p>当 <span class="arithmatex">\(K_{b}\lt 0.2\)</span> 时：</p>
-<p><span id="eq-8.3.2-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \alpha_{\mathrm{K}}=1.5-2.5K_{\mathrm{b}} \tag{8.3.2-3} \]</div>
+<div class="arithmatex" id="eq-8.3.2-3">\[ \alpha_{\mathrm{K}}=1.5-2.5K_{\mathrm{b}} \tag{8.3.2-3} \]</div>
 <p>当 <span class="arithmatex">\(0.2 \leq K_{b} \lt  2.0\)</span> 时：</p>
-<p><span id="eq-8.3.2-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \alpha_{\mathrm{K}}=1.0 \tag{8.3.2-4} \]</div>
-<p><span id="eq-8.3.2-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \gamma=\frac{N_{1}}{N_{2}} \tag{8.3.2-5} \]</div>
+<div class="arithmatex" id="eq-8.3.2-4">\[ \alpha_{\mathrm{K}}=1.0 \tag{8.3.2-4} \]</div>
+<div class="arithmatex" id="eq-8.3.2-5">\[ \gamma=\frac{N_{1}}{N_{2}} \tag{8.3.2-5} \]</div>
 <p>当 <span class="arithmatex">\(\gamma\leq0.2\)</span> 时：</p>
-<p><span id="eq-8.3.2-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \alpha_{\mathrm{N}}=1.0 \tag{8.3.2-6} \]</div>
+<div class="arithmatex" id="eq-8.3.2-6">\[ \alpha_{\mathrm{N}}=1.0 \tag{8.3.2-6} \]</div>
 <p>当 <span class="arithmatex">\(\gamma\gt 0.2\)</span> 时：</p>
-<p><span id="eq-8.3.2-7" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \alpha_{\mathrm{N}}=1+\frac{H_{1}}{H_{2}}\frac{(\gamma-0.2)}{1.2} \tag{8.3.2-7} \]</div>
+<div class="arithmatex" id="eq-8.3.2-7">\[ \alpha_{\mathrm{N}}=1+\frac{H_{1}}{H_{2}}\frac{(\gamma-0.2)}{1.2} \tag{8.3.2-7} \]</div>
 <p>式中： <span class="arithmatex">\(H_{1}\)</span> 、H——分别为柱在牛腿表面以上的高度和柱总高度（<a href="#fig-8.3.2">图8.3.2</a>）(m)；</p>
 <p><span class="arithmatex">\(K_{b}\)</span>  ——与柱连接的横梁线刚度之和与柱线刚度之比；</p>
 <p><span class="arithmatex">\(\alpha_{K}\)</span>  ——和比值  <span class="arithmatex">\(K_{b}\)</span>  有关的系数；</p>
@@ -4286,17 +4244,15 @@
 
 <div style="text-align: center;"><span id="fig-8.3.2" class="reference-anchor"></span>图 8.3.2 单层厂房框架示意</div>
 
+<p><span class="erratum" title="勘误 · 原图保留，按此说明读图">图示勘误　牛腿以上为 <span class="arithmatex">\(H_1\)</span>，以下为 <span class="arithmatex">\(H_2\)</span>。<span class="arithmatex">\(N_1\)</span>、<span class="arithmatex">\(N_2\)</span> 分别表示上、下柱段轴力，箭头应指向相应柱段。</span></p>
 <h4 id="sec-8.3.3">8.3.3<a class="headerlink" href="#sec-8.3.3" title="Permanent link">&para;</a></h4>
 <p>单层厂房框架下端刚性固定的阶形柱，在框架平面内的计算长度应按下列规定确定：</p>
 <p>1 单阶柱：</p>
 <p>1) 下段柱的计算长度系数  <span class="arithmatex">\(\mu_{2}\)</span>  ：当柱上端与横梁铰接时，应按本标准附录 E <a href="../%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0/%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0.html#tbl-E.0.3">表 E.0.3</a> 的数值乘以<a href="#tbl-8.3.3">表 8.3.3</a> 的折减系数；当柱上端与桁架型横梁刚接时，应按本标准附录 E <a href="../%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0/%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0.html#tbl-E.0.4">表 E.0.4</a> 的数值乘以<a href="#tbl-8.3.3">表 8.3.3</a> 的折减系数。</p>
 <p>2) 当柱上端与实腹梁刚接时，下段柱的计算长度系数  <span class="arithmatex">\(\mu_{2}\)</span> ，应按下列公式计算的系数  <span class="arithmatex">\(\mu_{2}^{1}\)</span>  乘以<a href="#tbl-8.3.3">表 8.3.3</a> 的折减系数，系数  <span class="arithmatex">\(\mu_{2}^{1}\)</span>  不应大于按柱上端与横梁铰接计算时得到的  <span class="arithmatex">\(\mu_{2}\)</span>  值，且不小于按柱上端与桁架型横梁刚接计算时得到的  <span class="arithmatex">\(\mu_{2}\)</span>  值。</p>
-<p><span id="eq-8.3.3-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ K_{\mathrm{c}}=\frac{I_{1}/H_{1}}{I_{2}/H_{2}} \tag{8.3.3-1} \]</div>
-<p><span id="eq-8.3.3-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \mu_{2}^{1}=\frac{\eta_{1}^{2}}{2(\eta_{1}+1)}\cdot\sqrt[3]{\frac{\eta_{1}-K_{\mathrm{b}}}{K_{\mathrm{b}}}}+(\eta_{1}-0.5)K_{\mathrm{c}}+2 \tag{8.3.3-2} \]</div>
-<p><span id="eq-8.3.3-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \eta_{1}=\frac{H_{1}}{H_{2}}\sqrt{\frac{N_{1}}{N_{2}}\cdot\frac{I_{2}}{I_{1}}} \tag{8.3.3-3} \]</div>
+<div class="arithmatex" id="eq-8.3.3-1">\[ K_{\mathrm{c}}=\frac{I_{1}/H_{1}}{I_{2}/H_{2}} \tag{8.3.3-1} \]</div>
+<div class="arithmatex" id="eq-8.3.3-2">\[ \mu_{2}^{1}=\frac{\eta_{1}^{2}}{2(\eta_{1}+1)}\cdot\sqrt[3]{\frac{\eta_{1}-K_{\mathrm{b}}}{K_{\mathrm{b}}}}+(\eta_{1}-0.5)K_{\mathrm{c}}+2 \tag{8.3.3-2} \]</div>
+<div class="arithmatex" id="eq-8.3.3-3">\[ \eta_{1}=\frac{H_{1}}{H_{2}}\sqrt{\frac{N_{1}}{N_{2}}\cdot\frac{I_{2}}{I_{1}}} \tag{8.3.3-3} \]</div>
 <p>式中： <span class="arithmatex">\(I_{1}\)</span> 、 <span class="arithmatex">\(H_{1}\)</span> ——阶形柱上段柱的惯性矩（mm <span class="arithmatex">\(^{4}\)</span> ）和柱高（mm）；</p>
 <p><span class="arithmatex">\(I_{2}\)</span> 、 <span class="arithmatex">\(H_{2}\)</span> ——阶形柱下段柱的惯性矩（mm <span class="arithmatex">\(^{4}\)</span> ）和柱高（mm）；</p>
 <p><span class="arithmatex">\(K_{c}\)</span>  ——阶形柱上段柱线刚度与下段柱线刚度的比值；</p>
@@ -4306,15 +4262,12 @@
 <table border=1 style='margin: auto; width: max-content;'><tr><td colspan="4">厂房类型</td><td rowspan="2">折减系数</td></tr><tr><td style='text-align: center;'>单跨或多跨</td><td style='text-align: center;'>纵向温度区段内一个柱列的柱子数</td><td style='text-align: center;'>屋面情况</td><td style='text-align: center;'>厂房两侧是否有通长的屋盖纵向水平支撑</td></tr><tr><td rowspan="4">单跨</td><td style='text-align: center;'>等于或少于6个</td><td style='text-align: center;'>—</td><td style='text-align: center;'>—</td><td rowspan="2">0.9</td></tr><tr><td rowspan="3">多于6个</td><td rowspan="2">非大型混凝土屋面板的屋面</td><td style='text-align: center;'>无纵向水平支撑</td></tr><tr><td style='text-align: center;'>有纵向水平支撑</td><td rowspan="3">0.8</td></tr><tr><td style='text-align: center;'>大型混凝土屋面板的屋面</td><td style='text-align: center;'>—</td></tr><tr><td rowspan="3">多跨</td><td rowspan="3">—</td><td rowspan="2">非大型混凝土屋面板的屋面</td><td style='text-align: center;'>无纵向水平支撑</td></tr><tr><td style='text-align: center;'>有纵向水平支撑</td><td rowspan="2">0.7</td></tr><tr><td style='text-align: center;'>大型混凝土屋面板的屋面</td><td style='text-align: center;'>—</td></tr></table>
 
 <p>3）上段柱的计算长度系数 <span class="arithmatex">\(\mu_{1}\)</span>  应按下式计算：</p>
-<p><span id="eq-8.3.3-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \mu_{1}=\frac{\mu_{2}}{\eta_{1}} \tag{8.3.3-4} \]</div>
+<div class="arithmatex" id="eq-8.3.3-4">\[ \mu_{1}=\frac{\mu_{2}}{\eta_{1}} \tag{8.3.3-4} \]</div>
 <p>2 双阶柱：</p>
 <p>1) 下段柱的计算长度系数  <span class="arithmatex">\(\mu_{3}\)</span>  ：当柱上端与横梁铰接时，应取本标准附录 E <a href="../%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0/%E9%99%84%E5%BD%95%20E%20%E6%9F%B1%E7%9A%84%E8%AE%A1%E7%AE%97%E9%95%BF%E5%BA%A6%E7%B3%BB%E6%95%B0.html#tbl-E.0.5">表 E.0.5</a> 的数值乘以<a href="#tbl-8.3.3">表 8.3.3</a> 的折减系数；当柱上端与横梁刚接时，应取本标准附录 E 表 E-6 的数值乘以<a href="#tbl-8.3.3">表 8.3.3</a> 的折减系数。</p>
 <p>2）上段柱和中段柱的计算长度系数  <span class="arithmatex">\(\mu_{1}\)</span>  和  <span class="arithmatex">\(\mu_{2}\)</span> ，应按下列公式计算：</p>
-<p><span id="eq-8.3.3-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \mu_{1}=\frac{\mu_{3}}{\eta_{1}} \tag{8.3.3-5} \]</div>
-<p><span id="eq-8.3.3-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \mu_{2}=\frac{\mu_{3}}{\eta_{2}} \tag{8.3.3-6} \]</div>
+<div class="arithmatex" id="eq-8.3.3-5">\[ \mu_{1}=\frac{\mu_{3}}{\eta_{1}} \tag{8.3.3-5} \]</div>
+<div class="arithmatex" id="eq-8.3.3-6">\[ \mu_{2}=\frac{\mu_{3}}{\eta_{2}} \tag{8.3.3-6} \]</div>
 <p>式中： <span class="arithmatex">\(\eta_{1}\)</span> 、 <span class="arithmatex">\(\eta_{2}\)</span> ——参数，可根据本标准<a href="#eq-8.3.3-3">式（8.3.3-3）</a>计算；计算 <span class="arithmatex">\(\eta_{1}\)</span> 时， <span class="arithmatex">\(H_{1}\)</span> 、 <span class="arithmatex">\(N_{1}\)</span> 、 <span class="arithmatex">\(I_{1}\)</span> 分别为上柱的柱高（m）、轴力压力设计值（N）和惯性矩（ <span class="arithmatex">\(mm^{4}\)</span> ）， <span class="arithmatex">\(H_{2}\)</span> 、 <span class="arithmatex">\(N_{2}\)</span> 、 <span class="arithmatex">\(I_{2}\)</span> 分别为下柱的柱高（m）、轴力压力设计值（N）和惯性矩（ <span class="arithmatex">\(mm^{4}\)</span> ）；计算 <span class="arithmatex">\(\eta_{2}\)</span> 时， <span class="arithmatex">\(H_{1}\)</span> 、 <span class="arithmatex">\(N_{1}\)</span> 、 <span class="arithmatex">\(I_{1}\)</span> 分别为中柱的柱高（m）、轴力压力设计值（N）和惯性矩（ <span class="arithmatex">\(mm^{4}\)</span> ）， <span class="arithmatex">\(H_{2}\)</span> 、 <span class="arithmatex">\(N_{2}\)</span> 、 <span class="arithmatex">\(I_{2}\)</span> 分别为下柱的柱高（m）、轴力压力设计值（N）和惯性矩（ <span class="arithmatex">\(mm^{4}\)</span> ）。</p>
 <h4 id="sec-8.3.4">8.3.4<a class="headerlink" href="#sec-8.3.4" title="Permanent link">&para;</a></h4>
 <p>当计算框架的格构式柱和桁架式横梁的惯性矩时，应考虑柱或横梁截面高度变化和缀件（或腹杆）变形的影响。</p>
@@ -4327,32 +4280,23 @@
 <p>工字形和箱形截面压弯构件的腹板高厚比超过本标准<a href="../3%20%E5%9F%BA%E6%9C%AC%E8%AE%BE%E8%AE%A1%E8%A7%84%E5%AE%9A/3%20%E5%9F%BA%E6%9C%AC%E8%AE%BE%E8%AE%A1%E8%A7%84%E5%AE%9A.html#tbl-3.5.1">表 3.5.1</a> 规定的 S4 级截面要求时，其构件设计应符合下列规定：</p>
 <p>1 应以有效截面代替实际截面按本条第 2 款计算杆件的承载力。</p>
 <p>1) 工字形截面腹板受压区的有效宽度应取为：</p>
-<p><span id="eq-8.4.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ h_{\mathrm{e}}=\rho h_{\mathrm{c}} \tag{8.4.2-1} \]</div>
+<div class="arithmatex" id="eq-8.4.2-1">\[ h_{\mathrm{e}}=\rho h_{\mathrm{c}} \tag{8.4.2-1} \]</div>
 <p>当 <span class="arithmatex">\(\lambda_{n,p}\leq0.75\)</span> 时：</p>
-<p><span id="eq-8.4.2-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \rho=1.0 \tag{8.4.2-2} \]</div>
+<div class="arithmatex" id="eq-8.4.2-2">\[ \rho=1.0 \tag{8.4.2-2} \]</div>
 <p>当 <span class="arithmatex">\(\lambda_{n,p}\gt 0.75\)</span> 时：</p>
-<p><span id="eq-8.4.2-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \rho=\frac{1}{\lambda_{n,p}}\left(1-\frac{0.19}{\lambda_{n,p}}\right) \tag{8.4.2-3} \]</div>
-<p><span id="eq-8.4.2-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \lambda_{_{n,p}}=\frac{h_{w}/t_{w}}{28.1\sqrt{k_{\sigma}}}\cdot\frac{1}{\varepsilon_{k}} \tag{8.4.2-4} \]</div>
-<p><span id="eq-8.4.2-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ k_{\sigma}=\frac{16}{2-\alpha_{0}+\sqrt{\left(2-\alpha_{0}\right)^{2}+0.112\alpha_{0}^{~2}}} \tag{8.4.2-5} \]</div>
+<div class="arithmatex" id="eq-8.4.2-3">\[ \rho=\frac{1}{\lambda_{n,p}}\left(1-\frac{0.19}{\lambda_{n,p}}\right) \tag{8.4.2-3} \]</div>
+<div class="arithmatex" id="eq-8.4.2-4">\[ \lambda_{_{n,p}}=\frac{h_{w}/t_{w}}{28.1\sqrt{k_{\sigma}}}\cdot\frac{1}{\varepsilon_{k}} \tag{8.4.2-4} \]</div>
+<div class="arithmatex" id="eq-8.4.2-5">\[ k_{\sigma}=\frac{16}{2-\alpha_{0}+\sqrt{\left(2-\alpha_{0}\right)^{2}+0.112\alpha_{0}^{~2}}} \tag{8.4.2-5} \]</div>
 <p>式中： <span class="arithmatex">\(h_{c}\)</span> 、 <span class="arithmatex">\(h_{e}\)</span> ——分别为腹板受压区宽度和有效宽度，当腹板全部受压时， <span class="arithmatex">\(h_{c}=h_{w}\)</span> ；</p>
 <p><span class="arithmatex">\(\rho\)</span>  ——有效宽度系数，按<a href="#eq-8.4.2-2">式（8.4.2-2）</a>计算；</p>
 <p><span class="arithmatex">\(\alpha_{0}\)</span> ——参数，应按<a href="../3%20%E5%9F%BA%E6%9C%AC%E8%AE%BE%E8%AE%A1%E8%A7%84%E5%AE%9A/3%20%E5%9F%BA%E6%9C%AC%E8%AE%BE%E8%AE%A1%E8%A7%84%E5%AE%9A.html#eq-3.5.1">式（3.5.1）</a>计算。</p>
 <p>2）工字形截面腹板有效宽度 <span class="arithmatex">\(h_{e}\)</span>  应按下列公式计算：</p>
 <p>当截面全部受压，即  <span class="arithmatex">\(\alpha_{0} \leq 1\)</span>  时（<a href="#fig-8.4.2">图 8.4.2</a>（a））：</p>
-<p><span id="eq-8.4.2-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ h_{\mathrm{e1}}=2h_{\mathrm{e}}/\left(4+\alpha_{0}\right) \tag{8.4.2-6} \]</div>
-<p><span id="eq-8.4.2-7" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ h_{\mathrm{e2}}=h_{\mathrm{e}}-h_{\mathrm{e1}} \tag{8.4.2-7} \]</div>
+<div class="arithmatex" id="eq-8.4.2-6">\[ h_{\mathrm{e1}}=2h_{\mathrm{e}}/\left(4+\alpha_{0}\right) \tag{8.4.2-6} \]</div>
+<div class="arithmatex" id="eq-8.4.2-7">\[ h_{\mathrm{e2}}=h_{\mathrm{e}}-h_{\mathrm{e1}} \tag{8.4.2-7} \]</div>
 <p>当截面部分受拉，即  <span class="arithmatex">\(\alpha_{0}\gt 1\)</span>  时（<a href="#fig-8.4.2">图 8.4.2</a>（b））：</p>
-<p><span id="eq-8.4.2-8" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ h_{\mathrm{e1}}=0.4h_{\mathrm{e}} \tag{8.4.2-8} \]</div>
-<p><span id="eq-8.4.2-9" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ h_{\mathrm{e2}}=0.6h_{\mathrm{e}} \tag{8.4.2-9} \]</div>
+<div class="arithmatex" id="eq-8.4.2-8">\[ h_{\mathrm{e1}}=0.4h_{\mathrm{e}} \tag{8.4.2-8} \]</div>
+<div class="arithmatex" id="eq-8.4.2-9">\[ h_{\mathrm{e2}}=0.6h_{\mathrm{e}} \tag{8.4.2-9} \]</div>
 <div style="text-align: center;"><img src="imgs/8%20拉弯、压弯构件_page_12_img_0.jpg" alt="Image" width="18%" /></div>
 
 <div style="text-align: center;"><img src="imgs/8%20拉弯、压弯构件_page_12_img_1.jpg" alt="Image" width="19%" /></div>
@@ -4364,14 +4308,11 @@
 <p>3) 箱形截面压弯构件翼缘宽厚比超限时也应按<a href="#eq-8.4.2-1">式（8.4.2-1）</a>计算其有效宽度，计算时取 <span class="arithmatex">\(k_{\sigma}=4.0\)</span> 。有效宽度分布在两侧均等。</p>
 <p>2 应采用下列公式计算其承载力：</p>
 <p>强度计算：</p>
-<p><span id="eq-8.4.2-10" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{A_{\mathrm{ne}}}\pm\frac{M_{\mathrm{x}}+Ne}{\gamma_{\mathrm{x}}W_{\mathrm{nex}}}\leq f \tag{8.4.2-10} \]</div>
+<div class="arithmatex" id="eq-8.4.2-10">\[ \frac{N}{A_{\mathrm{ne}}}\pm\frac{M_{\mathrm{x}}+Ne}{\class{erratum}{W_{\mathrm{nex}}}}\leq f \tag{8.4.2-10} \]</div>
 <p>平面内稳定计算：</p>
-<p><span id="eq-8.4.2-11" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi_{\mathrm{x}}A_{\mathrm{e}}f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}+N e}{\gamma_{\mathrm{x}}W_{\mathrm{e1x}}\left(1-0.8N/N_{\mathrm{Ex}}^{\prime}\right)f}\leq1.0 \tag{8.4.2-11} \]</div>
+<div class="arithmatex" id="eq-8.4.2-11">\[ \frac{N}{\varphi_{\mathrm{x}}A_{\mathrm{e}}f}+\frac{\beta_{\mathrm{mx}}M_{\mathrm{x}}+N e}{\class{erratum}{W_{\mathrm{e1x}}}\left(1-0.8N/N_{\mathrm{Ex}}^{\prime}\right)f}\leq1.0 \tag{8.4.2-11} \]</div>
 <p>平面外稳定计算：</p>
-<p><span id="eq-8.4.2-12" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\varphi_{\mathrm{y}}A_{\mathrm{e}}f}+\eta\frac{\beta_{\mathrm{tx}}M_{\mathrm{x}}+N e}{\varphi_{\mathrm{b}}W_{\mathrm{e1x}}f}\leq1.0 \tag{8.4.2-12} \]</div>
+<div class="arithmatex" id="eq-8.4.2-12">\[ \frac{N}{\varphi_{\mathrm{y}}A_{\mathrm{e}}f}+\eta\frac{\beta_{\mathrm{tx}}M_{\mathrm{x}}+N e}{\varphi_{\mathrm{b}}W_{\mathrm{e1x}}f}\leq1.0 \tag{8.4.2-12} \]</div>
 <p>式中： <span class="arithmatex">\(A_{ne}\)</span> 、 <span class="arithmatex">\(A_{e}\)</span> ——分别为有效净截面面积和有效毛截面面积（mm <span class="arithmatex">\(^{2}\)</span> ）；</p>
 <p><span class="arithmatex">\(W_{nex}\)</span>  ——有效截面的净截面模量（mm <span class="arithmatex">\(^{3}\)</span> ）；</p>
 <p><span class="arithmatex">\(W_{e1x}\)</span>  ——有效截面对较大受压纤维的毛截面模量（mm <span class="arithmatex">\(^{3}\)</span> ）；</p>
@@ -4384,11 +4325,9 @@
 <h4 id="sec-8.5.2">8.5.2<a class="headerlink" href="#sec-8.5.2" title="Permanent link">&para;</a></h4>
 <p>只承受节点荷载的杆件截面为 H 形或箱形的桁架，当节点具有刚性连接的特征时，应按刚接桁架计算杆件次弯矩，拉杆和板件宽厚比满足本标准<a href="../3%20%E5%9F%BA%E6%9C%AC%E8%AE%BE%E8%AE%A1%E8%A7%84%E5%AE%9A/3%20%E5%9F%BA%E6%9C%AC%E8%AE%BE%E8%AE%A1%E8%A7%84%E5%AE%9A.html#tbl-3.5.1">表 3.5.1</a> 压弯构件 S2 级要求的压杆，截面强度宜按下列公式计算：</p>
 <p>当  <span class="arithmatex">\(\varepsilon=\frac{MA}{NW}\leq0.2\)</span>  时：</p>
-<p><span id="eq-8.5.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{A}\leq f \tag{8.5.2-1} \]</div>
+<div class="arithmatex" id="eq-8.5.2-1">\[ \frac{N}{A}\leq f \tag{8.5.2-1} \]</div>
 <p>当 <span class="arithmatex">\(\varepsilon\gt 0.2\)</span> 时：</p>
-<p><span id="eq-8.5.2-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{A}+\alpha\frac{M}{W_{\mathrm{p}}}\leq\beta f \tag{8.5.2-2} \]</div>
+<div class="arithmatex" id="eq-8.5.2-2">\[ \frac{N}{A}+\alpha\frac{M}{W_{\mathrm{p}}}\leq\beta f \tag{8.5.2-2} \]</div>
 <p>式中：W、 <span class="arithmatex">\(W_{p}\)</span> ——分别为弹性截面模量和塑性截面模量 <span class="arithmatex">\(\left(\mathrm{mm}^{3}\right)\)</span> ;</p>
 <p>M——为杆件在节点处的次弯矩（N·mm）；</p>
 <p><span class="arithmatex">\(\alpha\)</span> 、 <span class="arithmatex">\(\beta\)</span> ——系数，应按<a href="#tbl-8.5.2">表8.5.2</a>的规定采用。</p>

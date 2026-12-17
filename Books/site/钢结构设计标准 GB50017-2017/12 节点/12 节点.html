@@ -4710,12 +4710,9 @@
 <h3 id="sec-12.2">12.2 连接板节点<a class="headerlink" href="#sec-12.2" title="Permanent link">&para;</a></h3>
 <h4 id="sec-12.2.1">12.2.1<a class="headerlink" href="#sec-12.2.1" title="Permanent link">&para;</a></h4>
 <p>连接节点处板件在拉、剪作用下的强度应按下列公式计算：</p>
-<p><span id="eq-12.2.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{N}{\Sigma\left(\eta_{i}A_{i}\right)}\leq f \tag{12.2.1-1} \]</div>
-<p><span id="eq-12.2.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ A_{i}=t l_{i} \tag{12.2.1-2} \]</div>
-<p><span id="eq-12.2.1-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \eta_{i}=\frac{1}{\sqrt{1+2\cos^{2}\alpha_{i}}} \tag{12.2.1-3} \]</div>
+<div class="arithmatex" id="eq-12.2.1-1">\[ \frac{N}{\Sigma\left(\eta_{i}A_{i}\right)}\leq f \tag{12.2.1-1} \]</div>
+<div class="arithmatex" id="eq-12.2.1-2">\[ A_{i}=t l_{i} \tag{12.2.1-2} \]</div>
+<div class="arithmatex" id="eq-12.2.1-3">\[ \eta_{i}=\frac{1}{\sqrt{1+2\cos^{2}\alpha_{i}}} \tag{12.2.1-3} \]</div>
 <p>式中：N——作用于板件的拉力（N）；</p>
 <p><span class="arithmatex">\(A_{i}\)</span> ——第i段破坏面的截面积，当为螺栓连接时，应取净截面面积 <span class="arithmatex">\(\left(\mathrm{mm}^{2}\right)\)</span> ;</p>
 <p>t——板件厚度（mm）;</p>
@@ -4730,8 +4727,7 @@
 
 <h4 id="sec-12.2.2">12.2.2<a class="headerlink" href="#sec-12.2.2" title="Permanent link">&para;</a></h4>
 <p>桁架节点板(杆件轧制 T 形和双板焊接 T 形截面者除外)的强度除可按本标准<a href="#sec-12.2.1">第 12.2.1 条</a>相关公式计算外，也可用有效宽度法按下式计算：</p>
-<p><span id="eq-12.2.2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sigma=\frac{N}{b_{\mathrm{e}}t}\leq f \tag{12.2.2} \]</div>
+<div class="arithmatex" id="eq-12.2.2">\[ \sigma=\frac{N}{b_{\mathrm{e}}t}\leq f \tag{12.2.2} \]</div>
 <p>式中： <span class="arithmatex">\(b_{e}\)</span>  ——板件的有效宽度（<a href="#fig-12.2.2">图 12.2.2</a>）（mm）；当用螺栓（或铆钉）连接时，应减去孔径，孔径应取比螺栓（或铆钉）标称尺寸大 4mm。</p>
 <div style="text-align: center;"><img src="imgs/12%20节点_page_1_img_1.jpg" alt="Image" width="19%" /></div>
 
@@ -4767,11 +4763,10 @@
 
 <div style="text-align: center;"><span id="fig-12.2.5" class="reference-anchor"></span>图 12.2.5 未加劲 T 形连接节点的有效宽度</div>
 
+<p><span class="erratum" title="勘误 · 原图保留，按此说明读图">图示勘误　图（b）两侧的有效宽度均为 <span class="arithmatex">\(0.5b_e\)</span>，与<a href="#eq-12.2.5-3">式（12.2.5-3）</a>一致。</span></p>
 <p>1 工字形或 H 形截面杆件的有效宽度应按下列公式计算（<a href="#fig-12.2.5">图 12.2.5</a>（a））：</p>
-<p><span id="eq-12.2.5-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ b_{\mathrm{e}}=t_{\mathrm{w}}+2s+5kt_{\mathrm{f}} \tag{12.2.5-1} \]</div>
-<p><span id="eq-12.2.5-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ k=\frac{t_{\mathrm{f}}}{t_{\mathrm{p}}}\cdot\frac{f_{\mathrm{yc}}}{f_{\mathrm{yp}}}；当 k\gt 1.0 时取 1 \tag{12.2.5-2} \]</div>
+<div class="arithmatex" id="eq-12.2.5-1">\[ b_{\mathrm{e}}=t_{\mathrm{w}}+2s+5kt_{\mathrm{f}} \tag{12.2.5-1} \]</div>
+<div class="arithmatex" id="eq-12.2.5-2">\[ k=\frac{t_{\mathrm{f}}}{t_{\mathrm{p}}}\cdot\frac{f_{\mathrm{yc}}}{f_{\mathrm{yp}}}；当 k\gt 1.0 时取 1 \tag{12.2.5-2} \]</div>
 <p>式中： <span class="arithmatex">\(b_{e}\)</span>  ——T形接合的有效宽度（mm）；</p>
 <p><span class="arithmatex">\(f_{yc}\)</span>  ——被连接杆件翼缘的钢材屈服强度（N/mm²）；</p>
 <p><span class="arithmatex">\(f_{yp}\)</span> ——连接板的钢材屈服强度（N/mm <span class="arithmatex">\(^{2}\)</span> ）；</p>
@@ -4780,11 +4775,9 @@
 <p><span class="arithmatex">\(t_{p}\)</span>  ——连接板厚度（mm）；</p>
 <p>s——对于被连接杆件，轧制工字形或H形截面杆件取为圆角半径r；焊接工字形或H形截面杆件取为焊脚尺寸 <span class="arithmatex">\(h_{f}\)</span> （mm）。</p>
 <p>2 当被连接杆件截面为箱形或槽形，且其翼缘宽度与连接板件宽度相近时，有效宽度应按下式计算（<a href="#fig-12.2.5">图 12.2.5</a>（b））：</p>
-<p><span id="eq-12.2.5-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ b_{\mathrm{e}}=2t_{\mathrm{w}}+5kt_{\mathrm{f}} \tag{12.2.5-3} \]</div>
+<div class="arithmatex" id="eq-12.2.5-3">\[ b_{\mathrm{e}}=2t_{\mathrm{w}}+5kt_{\mathrm{f}} \tag{12.2.5-3} \]</div>
 <p>3 有效宽度 <span class="arithmatex">\(b_{e}\)</span>  尚应满足下式要求：</p>
-<p><span id="eq-12.2.5-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ b_{\mathrm{e}}\geq\frac{f_{\mathrm{yp}}b_{\mathrm{p}}}{f_{\mathrm{up}}} \tag{12.2.5-4} \]</div>
+<div class="arithmatex" id="eq-12.2.5-4">\[ b_{\mathrm{e}}\geq\frac{f_{\mathrm{yp}}b_{\mathrm{p}}}{f_{\mathrm{up}}} \tag{12.2.5-4} \]</div>
 <p>式中： <span class="arithmatex">\(f_{up}\)</span>  ——连接板的极限强度（N/mm <span class="arithmatex">\(^{2}\)</span> ）；</p>
 <p><span class="arithmatex">\(b_{p}\)</span>  ——连接板宽度（mm）。</p>
 <p>4 当节点板不满足<a href="#eq-12.2.5-4">式（12.2.5-4）</a>要求时，被连接杆件的翼缘应设置加劲。</p>
@@ -4811,28 +4804,22 @@
 <h4 id="sec-12.3.3">12.3.3<a class="headerlink" href="#sec-12.3.3" title="Permanent link">&para;</a></h4>
 <p>当梁柱采用刚性连接，对应于梁翼缘的柱腹板部位设置横向加劲肋时，节点域应符合下列规定：</p>
 <p>1 当横向加劲肋厚度不小于梁的翼缘板厚度时，节点域的受剪正则化宽厚比  <span class="arithmatex">\(\lambda_{n,s}\)</span>  不应大于 0.8；对单层和低层轻型建筑， <span class="arithmatex">\(\lambda_{n,s}\)</span>  不得大于 1.2。节点域的受剪正则化宽厚比  <span class="arithmatex">\(\lambda_{n,s}\)</span>  应按下式计算：</p>
-<p>当 <span class="arithmatex">\(h_{c}/h_{b}\geq1.0\)</span> 时：</p>
-<p><span id="eq-12.3.3-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \lambda_{\mathrm{n,s}}=\frac{h_{\mathrm{b}}/t_{\mathrm{w}}}{37\sqrt{5.34+4\left(h_{\mathrm{b}}/h_{\mathrm{c}}\right)^{2}}}\frac{1}{\varepsilon_{\mathrm{k}}} \tag{12.3.3-1} \]</div>
-<p>当 <span class="arithmatex">\(h_{c}/h_{b}\lt 1.0\)</span> 时：</p>
-<p><span id="eq-12.3.3-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \lambda_{\mathrm{n,s}}=\frac{h_{\mathrm{b}}/t_{\mathrm{w}}}{37\sqrt{4+5.34\left(h_{\mathrm{b}}/h_{\mathrm{c}}\right)^{2}}}\frac{1}{\varepsilon_{\mathrm{k}}} \tag{12.3.3-2} \]</div>
+<p>当 <span class="arithmatex">\(h_{c}/h_{b}\geq\class{erratum}{1.0}\)</span> 时：</p>
+<div class="arithmatex" id="eq-12.3.3-1">\[ \lambda_{\mathrm{n,s}}=\frac{h_{\mathrm{b}}/t_{\mathrm{w}}}{37\sqrt{5.34+4\left(h_{\mathrm{b}}/h_{\mathrm{c}}\right)^{2}}}\frac{1}{\varepsilon_{\mathrm{k}}} \tag{12.3.3-1} \]</div>
+<p>当 <span class="arithmatex">\(h_{c}/h_{b}\lt \class{erratum}{1.0}\)</span> 时：</p>
+<div class="arithmatex" id="eq-12.3.3-2">\[ \lambda_{\mathrm{n,s}}=\frac{h_{\mathrm{b}}/t_{\mathrm{w}}}{37\sqrt{4+5.34\left(h_{\mathrm{b}}/h_{\mathrm{c}}\right)^{2}}}\frac{1}{\varepsilon_{\mathrm{k}}} \tag{12.3.3-2} \]</div>
 <p>式中： <span class="arithmatex">\(h_{c}\)</span> 、 <span class="arithmatex">\(h_{b}\)</span> ——分别为节点域腹板的宽度和高度。</p>
 <p>2 节点域的承载力应满足下式要求：</p>
-<p><span id="eq-12.3.3-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{M_{\mathrm{b1}}+M_{\mathrm{b2}}}{V_{\mathrm{p}}}\leq f_{\mathrm{ps}} \tag{12.3.3-3} \]</div>
+<div class="arithmatex" id="eq-12.3.3-3">\[ \frac{M_{\mathrm{b1}}+M_{\mathrm{b2}}}{V_{\mathrm{p}}}\leq f_{\mathrm{ps}} \tag{12.3.3-3} \]</div>
 <p>H形截面柱：</p>
-<p><span id="eq-12.3.3-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ V_{\mathrm{p}}=h_{\mathrm{b1}}h_{\mathrm{c1}}t_{\mathrm{w}} \tag{12.3.3-4} \]</div>
+<div class="arithmatex" id="eq-12.3.3-4">\[ V_{\mathrm{p}}=h_{\mathrm{b1}}h_{\mathrm{c1}}t_{\mathrm{w}} \tag{12.3.3-4} \]</div>
 <p>箱形截面柱：</p>
-<p><span id="eq-12.3.3-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ V_{\mathrm{p}}=1.8h_{\mathrm{b1}}h_{\mathrm{c1}}t_{\mathrm{w}} \tag{12.3.3-5} \]</div>
+<div class="arithmatex" id="eq-12.3.3-5">\[ V_{\mathrm{p}}=1.8h_{\mathrm{b1}}h_{\mathrm{c1}}t_{\mathrm{w}} \tag{12.3.3-5} \]</div>
 <p>圆管截面柱：</p>
-<p><span id="eq-12.3.3-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ V_{\mathrm{p}}=\left(\pi/2\right)h_{\mathrm{b1}}d_{\mathrm{c}}t_{\mathrm{c}} \tag{12.3.3-6} \]</div>
+<div class="arithmatex" id="eq-12.3.3-6">\[ V_{\mathrm{p}}=\left(\pi/2\right)h_{\mathrm{b1}}d_{\mathrm{c}}t_{\mathrm{c}} \tag{12.3.3-6} \]</div>
 <p>式中： <span class="arithmatex">\(M_{b1}\)</span> 、 <span class="arithmatex">\(M_{b2}\)</span> ——分别为节点域两侧梁端弯矩设计值（N）；</p>
 <p><span class="arithmatex">\(V_{p}\)</span>  ——节点域的体积（mm <span class="arithmatex">\(^{3}\)</span> ）；</p>
-<p><span class="arithmatex">\(h_{c1}\)</span>  ——柱翼缘中心线之间的宽度和梁腹板高度（mm）；</p>
+<p><span class="arithmatex">\(h_{c1}\)</span>  ——<span class="erratum" title="勘误 · 按钢标勘误表校正">柱翼缘中心线之间的宽度</span>（mm）；</p>
 <p><span class="arithmatex">\(h_{b1}\)</span> ——梁翼缘中心线之间的高度（mm）;</p>
 <p><span class="arithmatex">\(t_{w}\)</span>  ——柱腹板节点域的厚度（mm）；</p>
 <p><span class="arithmatex">\(d_{c}\)</span>  ——钢管直径线上管壁中心线之间的距离（mm）；</p>
@@ -4850,15 +4837,11 @@
 <h4 id="sec-12.3.4">12.3.4<a class="headerlink" href="#sec-12.3.4" title="Permanent link">&para;</a></h4>
 <p>梁柱刚性节点中当工字形梁翼缘采用焊透的 T 形对接焊缝与 H 形柱的翼缘焊接，同时对应的柱腹板未设置水平加劲肋时，柱翼缘和腹板厚度应符合下列规定：</p>
 <p>1 在梁的受压翼缘处，柱腹板厚度 <span class="arithmatex">\(t_{w}\)</span> 应同时满足：</p>
-<p><span id="eq-12.3.4-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ t_{\mathrm{w}}\geq\frac{A_{\mathrm{fb}}f_{\mathrm{b}}}{b_{\mathrm{e}}f_{\mathrm{c}}} \tag{12.3.4-1} \]</div>
-<p><span id="eq-12.3.4-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ t_{\mathrm{w}}\geq\frac{h_{\mathrm{c}}}{30}\frac{1}{\varepsilon_{\mathrm{k,c}}} \tag{12.3.4-2} \]</div>
-<p><span id="eq-12.3.4-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ b_{\mathrm{e}}=t_{\mathrm{f}}+5h_{\mathrm{y}} \tag{12.3.4-3} \]</div>
+<div class="arithmatex" id="eq-12.3.4-1">\[ t_{\mathrm{w}}\geq\frac{A_{\mathrm{fb}}f_{\mathrm{b}}}{b_{\mathrm{e}}f_{\mathrm{c}}} \tag{12.3.4-1} \]</div>
+<div class="arithmatex" id="eq-12.3.4-2">\[ t_{\mathrm{w}}\geq\frac{h_{\mathrm{c}}}{30}\frac{1}{\varepsilon_{\mathrm{k,c}}} \tag{12.3.4-2} \]</div>
+<div class="arithmatex" id="eq-12.3.4-3">\[ b_{\mathrm{e}}=t_{\mathrm{f}}+5h_{\mathrm{y}} \tag{12.3.4-3} \]</div>
 <p>2 在梁的受拉翼缘处，柱翼缘板的厚度  <span class="arithmatex">\(t_{c}\)</span>  应满足下式要求：</p>
-<p><span id="eq-12.3.4-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ t_{\mathrm{c}}\geq0.4\sqrt{A_{\mathrm{ft}}f_{\mathrm{b}}/f_{\mathrm{c}}} \tag{12.3.4-4} \]</div>
+<div class="arithmatex" id="eq-12.3.4-4">\[ t_{\mathrm{c}}\geq0.4\sqrt{A_{\mathrm{ft}}f_{\mathrm{b}}/f_{\mathrm{c}}} \tag{12.3.4-4} \]</div>
 <p>式中： <span class="arithmatex">\(A_{fb}\)</span>  ——梁受压翼缘的截面积（mm <span class="arithmatex">\(^{2}\)</span> ）；</p>
 <p><span class="arithmatex">\(f_{b}\)</span> 、 <span class="arithmatex">\(f_{c}\)</span> ——分别为梁和柱钢材抗拉、抗压强度设计值（N/mm <span class="arithmatex">\(^{2}\)</span> ）；</p>
 <p><span class="arithmatex">\(b_{e}\)</span>  ——在垂直于柱翼缘的集中压力作用下，柱腹板计算高度边缘处压应力的假定分布长度（mm）；</p>
@@ -4891,8 +4874,7 @@
 <p>铸钢节点应满足结构受力、铸造工艺、连接构造与施工安装的要求，适用于几何形式复杂、杆件汇交密集、受力集中的部位。铸钢节点与相邻构件可采取焊接、螺纹或销轴等连接方式。</p>
 <h4 id="sec-12.4.2">12.4.2<a class="headerlink" href="#sec-12.4.2" title="Permanent link">&para;</a></h4>
 <p>铸钢节点应满足承载力极限状态的要求，节点应力应符合下式要求：</p>
-<p><span id="eq-12.4.2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sqrt{\frac{1}{2}\left[\left(\sigma_{1}-\sigma_{2}\right)^{2}+\left(\sigma_{2}-\sigma_{3}\right)^{2}+\left(\sigma_{3}-\sigma_{1}\right)^{2}\right]}\leq\beta_{\mathrm{f}}f \tag{12.4.2} \]</div>
+<div class="arithmatex" id="eq-12.4.2">\[ \sqrt{\frac{1}{2}\left[\left(\sigma_{1}-\sigma_{2}\right)^{2}+\left(\sigma_{2}-\sigma_{3}\right)^{2}+\left(\sigma_{3}-\sigma_{1}\right)^{2}\right]}\leq\beta_{\mathrm{f}}f \tag{12.4.2} \]</div>
 <p>式中： <span class="arithmatex">\(\sigma_{1}\)</span> 、 <span class="arithmatex">\(\sigma_{2}\)</span> 、 <span class="arithmatex">\(\sigma_{3}\)</span> ——计算点处在相邻构件荷载设计值作用下的第一、第二、第三主应力；</p>
 <p><span class="arithmatex">\(\beta_{f}\)</span> ——强度增大系数。当各主应力均为压应力时， <span class="arithmatex">\(\beta_{f}=1.2\)</span> ；当各主应力均为拉应力时， <span class="arithmatex">\(\beta_{f}=1.0\)</span> ，且最大主应力应满足 <span class="arithmatex">\(\sigma_{1}\leq1.1f\)</span> ；其他情况时， <span class="arithmatex">\(\beta_{f}=1.1\)</span> 。</p>
 <h4 id="sec-12.4.3">12.4.3<a class="headerlink" href="#sec-12.4.3" title="Permanent link">&para;</a></h4>
@@ -4927,8 +4909,7 @@
 <p>1—刨平顶紧；t—端板厚度</p>
 <h4 id="sec-12.6.2">12.6.2<a class="headerlink" href="#sec-12.6.2" title="Permanent link">&para;</a></h4>
 <p>弧形支座（图 12.6.2a）和辊轴支座（图 12.6.2b）的支座反力 R 应满足下式要求：</p>
-<p><span id="eq-12.6.2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ R\leq40ndlf^{2}/E \tag{12.6.2} \]</div>
+<div class="arithmatex" id="eq-12.6.2">\[ R\leq40ndlf^{2}/E \tag{12.6.2} \]</div>
 <p>式中：d——弧形表面接触点曲率半径 r 的 2 倍；</p>
 <p>n——辊轴数目，对弧形支座n=1；</p>
 <p>l——弧形表面或滚轴与平板的接触长度。</p>
@@ -4944,8 +4925,7 @@
 
 <h4 id="sec-12.6.3">12.6.3<a class="headerlink" href="#sec-12.6.3" title="Permanent link">&para;</a></h4>
 <p>铰轴支座节点（<a href="#fig-12.6.3">图 12.6.3</a>）中，当两相同半径的圆柱形弧面自由接触面的中心角  <span class="arithmatex">\(\theta \geqslant 90^{\circ}\)</span>  时，其圆柱形枢轴的承压应力应按下式计算：</p>
-<p><span id="eq-12.6.3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sigma=\frac{2R}{dl}\leq f \tag{12.6.3} \]</div>
+<div class="arithmatex" id="eq-12.6.3">\[ \sigma=\frac{2R}{dl}\leq f \tag{12.6.3} \]</div>
 <p>式中：d——枢轴直径；</p>
 <p>l——枢轴纵向接触面长度。</p>
 <div style="text-align: center;"><img src="imgs/12%20节点_page_9_img_2.jpg" alt="Image" width="19%" /></div>
@@ -4990,7 +4970,7 @@
 
 <div style="text-align: center;"><span id="fig-12.7.7" class="reference-anchor"></span>图 12.7.7 外包式柱脚</div>
 
-<p>1—钢柱；2—水平加劲肋；3—柱底板；4—栓钉（可选）；5—锚栓 6-外包混凝土；7-基础梁；Lr-外包混凝土顶部箍筋至柱底板的距离</p>
+<p>1—钢柱；2—水平加劲肋；3—柱底板；4—栓钉（可选）；5—锚栓 6-外包混凝土；7-基础梁；<span class="erratum" title="勘误 · 按钢标勘误表校正"><span class="arithmatex">\(L_r\)</span> — 外包混凝土顶部箍筋至柱底板的距离，图中尺寸线应止于这两个位置</span></p>
 <p>Ⅳ埋入式柱脚</p>
 <h4 id="sec-12.7.8">12.7.8<a class="headerlink" href="#sec-12.7.8" title="Permanent link">&para;</a></h4>
 <p>埋入式柱脚应符合下列规定：</p>
@@ -5007,11 +4987,9 @@
 <h4 id="sec-12.7.9">12.7.9<a class="headerlink" href="#sec-12.7.9" title="Permanent link">&para;</a></h4>
 <p>埋入式柱脚埋入钢筋混凝土的深度 d 应符合下列公式的要求与本标准<a href="#tbl-12.7.10">表 12.7.10</a> 的规定：</p>
 <p>H形、箱形截面柱：</p>
-<p><span id="eq-12.7.9-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{V}{b_{\mathrm{f}}d}+\frac{2M}{b_{\mathrm{f}}d^{2}}+\frac{1}{2}\sqrt{\left(\frac{2V}{b_{\mathrm{f}}d}+\frac{4M}{b_{\mathrm{f}}d^{2}}\right)^{2}+\frac{4V^{2}}{b_{\mathrm{f}}^{2}d^{2}}}\leq f_{\mathrm{c}} \tag{12.7.9-1} \]</div>
+<div class="arithmatex" id="eq-12.7.9-1">\[ \frac{V}{b_{\mathrm{f}}d}+\frac{2M}{b_{\mathrm{f}}d^{2}}+\frac{1}{2}\sqrt{\left(\frac{2V}{b_{\mathrm{f}}d}+\frac{4M}{b_{\mathrm{f}}d^{2}}\right)^{2}+\frac{4V^{2}}{b_{\mathrm{f}}^{2}d^{2}}}\leq f_{\mathrm{c}} \tag{12.7.9-1} \]</div>
 <p>圆管柱：</p>
-<p><span id="eq-12.7.9-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \frac{V}{Dd}+\frac{2M}{Dd^{2}}+\frac{1}{2}\sqrt{\left(\frac{2V}{Dd}+\frac{4M}{Dd^{2}}\right)^{2}+\frac{4V^{2}}{D^{2}d^{2}}}\leq0.8f_{c} \tag{12.7.9-2} \]</div>
+<div class="arithmatex" id="eq-12.7.9-2">\[ \frac{V}{Dd}+\frac{2M}{Dd^{2}}+\frac{1}{2}\sqrt{\left(\frac{2V}{Dd}+\frac{4M}{Dd^{2}}\right)^{2}+\frac{4V^{2}}{D^{2}d^{2}}}\leq0.8f_{c} \tag{12.7.9-2} \]</div>
 <p>式中：M、V——柱脚底部的弯矩（N·mm）和剪力设计值（N）；</p>
 <p>d——柱脚埋深（mm）;</p>
 <p><span class="arithmatex">\(b_{f}\)</span>  ——柱翼缘宽度（mm）；</p>
@@ -5020,10 +4998,8 @@
 <p>Ⅴ 插入式柱脚</p>
 <h4 id="sec-12.7.10">12.7.10<a class="headerlink" href="#sec-12.7.10" title="Permanent link">&para;</a></h4>
 <p>插入式柱脚插入混凝土基础杯口的深度应符合<a href="#tbl-12.7.10">表 12.7.10</a> 的规定，实腹截面柱柱脚应根据本标准<a href="#sec-12.7.9">第 12.7.9 条</a>的规定计算，双肢格构柱柱脚应根据下列公式计算：</p>
-<p><span id="eq-12.7.10-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ d\geq\frac{N}{f_{\mathrm{t}}S} \tag{12.7.10-1} \]</div>
-<p><span id="eq-12.7.10-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ S=\pi(D+100) \tag{12.7.10-2} \]</div>
+<div class="arithmatex" id="eq-12.7.10-1">\[ d\geq\frac{N}{f_{\mathrm{t}}S} \tag{12.7.10-1} \]</div>
+<div class="arithmatex" id="eq-12.7.10-2">\[ S=\pi(D+100) \tag{12.7.10-2} \]</div>
 <p>式中：N —— 柱肢轴向拉力设计值；</p>
 <p><span class="arithmatex">\(f_{t}\)</span> ——杯口内二次浇灌层细石混凝土抗拉强度设计值。</p>
 <p>S——柱肢外轮廓线的周长，对圆管柱可按<a href="#eq-12.7.10-2">式（12.7.10-2）</a>计算。</p>

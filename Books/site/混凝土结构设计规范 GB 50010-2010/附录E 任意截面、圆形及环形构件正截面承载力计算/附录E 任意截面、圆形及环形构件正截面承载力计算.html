@@ -3550,27 +3550,19 @@
 <p>任意截面钢筋混凝土和预应力混凝土构件，其正截面承载力可按下列方法计算：</p>
 <p>1 将截面划分为有限多个混凝土单元、纵向钢筋单元和预应力筋单元（<a href="#fig-E.0.1">图 E.0.1a</a>），并近似取单元内应变和应力为均匀分布，其合力点在单元重心处；</p>
 <p>2 各单元的应变按本规范第 6.2.1 条的截面应变保持平面的假定由下列公式确定（<a href="#fig-E.0.1">图 E.0.1b</a>）：</p>
-<p><span id="eq-E.0.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \varepsilon_{\mathrm{c}i}=\phi_{\mathrm{u}}\left[(x_{\mathrm{c}i}\sin\theta+y_{\mathrm{c}i}\cos\theta)-r\right] \tag{E.0.1-1} \]</div>
-<p><span id="eq-E.0.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \varepsilon_{sj}=-\phi_{u}\big[(x_{sj}\sin\theta+y_{sj}\cos\theta)-r\big] \tag{E.0.1-2} \]</div>
-<p><span id="eq-E.0.1-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \varepsilon_{\mathrm{p k}}=-\phi_{\mathrm{u}}\big[(x_{\mathrm{p k}}\sin\theta+y_{\mathrm{p k}}\cos\theta)-r\big]+\varepsilon_{\mathrm{p0k}} \tag{E.0.1-3} \]</div>
+<div class="arithmatex" id="eq-E.0.1-1">\[ \varepsilon_{\mathrm{c}i}=\phi_{\mathrm{u}}\left[(x_{\mathrm{c}i}\sin\theta+y_{\mathrm{c}i}\cos\theta)-r\right] \tag{E.0.1-1} \]</div>
+<div class="arithmatex" id="eq-E.0.1-2">\[ \varepsilon_{sj}=-\phi_{u}\big[(x_{sj}\sin\theta+y_{sj}\cos\theta)-r\big] \tag{E.0.1-2} \]</div>
+<div class="arithmatex" id="eq-E.0.1-3">\[ \varepsilon_{\mathrm{p k}}=-\phi_{\mathrm{u}}\big[(x_{\mathrm{p k}}\sin\theta+y_{\mathrm{p k}}\cos\theta)-r\big]+\varepsilon_{\mathrm{p0k}} \tag{E.0.1-3} \]</div>
 <p>3 截面达到承载能力极限状态时的极限曲率  <span class="arithmatex">\(\phi_{u}\)</span>  应按下列两种情况确定：</p>
 <p>1）当截面受压区外边缘的混凝土压应变  <span class="arithmatex">\(\varepsilon_{c}\)</span>  达到混凝土极限压应变  <span class="arithmatex">\(\varepsilon_{cu}\)</span>  且受拉区最外排钢筋的应变  <span class="arithmatex">\(\varepsilon_{s1}\)</span>  小于 0.01 时，应按下列公式计算：</p>
-<p><span id="eq-E.0.1-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \phi_{\mathrm{u}}=\frac{\varepsilon_{\mathrm{c u}}}{x_{\mathrm{n}}} \tag{E.0.1-4} \]</div>
+<div class="arithmatex" id="eq-E.0.1-4">\[ \phi_{\mathrm{u}}=\frac{\varepsilon_{\mathrm{c u}}}{x_{\mathrm{n}}} \tag{E.0.1-4} \]</div>
 <p>2）当截面受拉区最外排钢筋的应变  <span class="arithmatex">\(\varepsilon_{s1}\)</span>  达到 0.01 且受压区外边缘的混凝土压应变  <span class="arithmatex">\(\varepsilon_{c}\)</span>  小于混凝土极限压应变  <span class="arithmatex">\(\varepsilon_{cu}\)</span>  时，应按下列公式计算：</p>
-<p><span id="eq-E.0.1-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \phi_{\mathrm{u}}=\frac{0.01}{h_{01}-x_{\mathrm{n}}} \tag{E.0.1-5} \]</div>
+<div class="arithmatex" id="eq-E.0.1-5">\[ \phi_{\mathrm{u}}=\frac{0.01}{h_{01}-x_{\mathrm{n}}} \tag{E.0.1-5} \]</div>
 <p>4 混凝土单元的压应力和普通钢筋单元、预应力筋单元的应力应按本规范第6.2.1条的基本假定确定；</p>
 <p>5 构件正截面承载力应按下列公式计算（<a href="#fig-E.0.1">图 E.0.1</a>）：</p>
-<p><span id="eq-E.0.1-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N\leqslant\sum_{i=1}^{l}\sigma_{\mathrm{c}i}A_{\mathrm{c}i}-\sum_{j=1}^{m}\sigma_{\mathrm{s}j}A_{\mathrm{s}j}-\sum_{k=1}^{n}\sigma_{\mathrm{p}k}A_{\mathrm{p}k} \tag{E.0.1-6} \]</div>
-<p><span id="eq-E.0.1-7" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{x}}\leqslant\sum_{i=1}^{l}\sigma_{\mathrm{c}i}A_{\mathrm{c}i}x_{\mathrm{c}i}-\sum_{j=1}^{m}\sigma_{\mathrm{s}j}A_{\mathrm{s}j}x_{\mathrm{s}j}-\sum_{k=1}^{n}\sigma_{\mathrm{p}k}A_{\mathrm{p}k}x_{\mathrm{p}k} \tag{E.0.1-7} \]</div>
-<p><span id="eq-E.0.1-8" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ M_{\mathrm{y}}\leqslant\sum_{i=1}^{l}\sigma_{\mathrm{c}i}A_{\mathrm{c}i}y_{\mathrm{c}i}-\sum_{j=1}^{m}\sigma_{\mathrm{s}j}A_{\mathrm{s}j}y_{\mathrm{s}j}-\sum_{k=1}^{n}\sigma_{\mathrm{p}k}A_{\mathrm{p}k}y_{\mathrm{p}k} \tag{E.0.1-8} \]</div>
+<div class="arithmatex" id="eq-E.0.1-6">\[ N\leqslant\sum_{i=1}^{l}\sigma_{\mathrm{c}i}A_{\mathrm{c}i}-\sum_{j=1}^{m}\sigma_{\mathrm{s}j}A_{\mathrm{s}j}-\sum_{k=1}^{n}\sigma_{\mathrm{p}k}A_{\mathrm{p}k} \tag{E.0.1-6} \]</div>
+<div class="arithmatex" id="eq-E.0.1-7">\[ M_{\mathrm{x}}\leqslant\sum_{i=1}^{l}\sigma_{\mathrm{c}i}A_{\mathrm{c}i}x_{\mathrm{c}i}-\sum_{j=1}^{m}\sigma_{\mathrm{s}j}A_{\mathrm{s}j}x_{\mathrm{s}j}-\sum_{k=1}^{n}\sigma_{\mathrm{p}k}A_{\mathrm{p}k}x_{\mathrm{p}k} \tag{E.0.1-7} \]</div>
+<div class="arithmatex" id="eq-E.0.1-8">\[ M_{\mathrm{y}}\leqslant\sum_{i=1}^{l}\sigma_{\mathrm{c}i}A_{\mathrm{c}i}y_{\mathrm{c}i}-\sum_{j=1}^{m}\sigma_{\mathrm{s}j}A_{\mathrm{s}j}y_{\mathrm{s}j}-\sum_{k=1}^{n}\sigma_{\mathrm{p}k}A_{\mathrm{p}k}y_{\mathrm{p}k} \tag{E.0.1-8} \]</div>
 <p>式中：N——轴向力设计值，当为压力时取正值，当为拉力时取负值；</p>
 <p><span class="arithmatex">\(M_{x}\)</span> 、 <span class="arithmatex">\(M_{y}\)</span> ——偏心受力构件截面 x 轴、y 轴方向的弯矩设计值：当为偏心受压时，应考虑附加偏心距引起的附加弯矩；轴向压力作用在 x 轴的上侧时  <span class="arithmatex">\(M_{y}\)</span>  取正值，轴向压力作用在 y 轴的右侧时  <span class="arithmatex">\(M_{x}\)</span>  取正值；当为偏心受拉时，不考虑附加偏心的影响；</p>
 <p><span class="arithmatex">\(\varepsilon_{ci}\)</span> 、 <span class="arithmatex">\(\sigma_{ci}\)</span> ——分别为第i个混凝土单元的应变、应力，受压时取正值，受拉时取应力 <span class="arithmatex">\(\sigma_{ci}=0\)</span> ；序号i为1，2，…，l，此处，l为混凝土单元数；</p>
@@ -3607,22 +3599,15 @@
 <h4 id="sec-E.0.3">E.0.3<a class="headerlink" href="#sec-E.0.3" title="Permanent link">&para;</a></h4>
 <p>沿周边均匀配置纵向钢筋的环形截面偏心受压构件（<a href="#fig-E.0.3">图 E.0.3</a>），其正截面受压承载力宜符合下列规定：</p>
 <p>1 钢筋混凝土构件</p>
-<p><span id="eq-E.0.3-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N\leqslant\alpha\alpha_{1}f_{\mathrm{c}}A+(\alpha-\alpha_{\mathrm{t}})f_{\mathrm{y}}A_{\mathrm{s}} \tag{E.0.3-1} \]</div>
-<p><span id="eq-E.0.3-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N e_{i}\leqslant\alpha_{1}f_{\mathrm{c}}A\ (r_{1}+r_{2})\ \frac{\sin\pi\alpha}{2\pi}+f_{\mathrm{y}}A_{\mathrm{s}}r_{\mathrm{s}}\ \frac{(\sin\pi\alpha+\sin\pi\alpha_{\mathrm{t}})}{\pi} \tag{E.0.3-2} \]</div>
+<div class="arithmatex" id="eq-E.0.3-1">\[ N\leqslant\alpha\alpha_{1}f_{\mathrm{c}}A+(\alpha-\alpha_{\mathrm{t}})f_{\mathrm{y}}A_{\mathrm{s}} \tag{E.0.3-1} \]</div>
+<div class="arithmatex" id="eq-E.0.3-2">\[ N e_{i}\leqslant\alpha_{1}f_{\mathrm{c}}A\ (r_{1}+r_{2})\ \frac{\sin\pi\alpha}{2\pi}+f_{\mathrm{y}}A_{\mathrm{s}}r_{\mathrm{s}}\ \frac{(\sin\pi\alpha+\sin\pi\alpha_{\mathrm{t}})}{\pi} \tag{E.0.3-2} \]</div>
 <p>2 预应力混凝土构件</p>
-<p><span id="eq-E.0.3-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N\leqslant\alpha\alpha_{1}f_{\mathrm{c}}A-\sigma_{\mathrm{p}0}A_{\mathrm{p}}+\alpha f_{\mathrm{p y}}^{\prime}A_{\mathrm{p}}-\alpha_{\mathrm{t}}(f_{\mathrm{p y}}-\sigma_{\mathrm{p}0})A_{\mathrm{p}} \tag{E.0.3-3} \]</div>
-<p><span id="eq-E.0.3-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N e_{i}\leqslant\alpha_{1}f_{\mathrm{c}}A\left(r_{1}+r_{2}\right)\frac{\sin\pi\alpha}{2\pi}+f_{\mathrm{p y}}^{\prime}A_{\mathrm{p}}r_{\mathrm{p}}\frac{\sin\pi\alpha}{\pi} \tag{E.0.3-4} \]</div>
-<p><span id="eq-E.0.3-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ +(f_{\mathrm{py}}-\sigma_{\mathrm{p0}})A_{\mathrm{p}}r_{\mathrm{p}}\frac{\sin\pi\alpha_{\mathrm{t}}}{\pi} \tag{E.0.3-5} \]</div>
+<div class="arithmatex" id="eq-E.0.3-3">\[ N\leqslant\alpha\alpha_{1}f_{\mathrm{c}}A-\sigma_{\mathrm{p}0}A_{\mathrm{p}}+\alpha f_{\mathrm{p y}}^{\prime}A_{\mathrm{p}}-\alpha_{\mathrm{t}}(f_{\mathrm{p y}}-\sigma_{\mathrm{p}0})A_{\mathrm{p}} \tag{E.0.3-3} \]</div>
+<div class="arithmatex" id="eq-E.0.3-4">\[ N e_{i}\leqslant\alpha_{1}f_{\mathrm{c}}A\left(r_{1}+r_{2}\right)\frac{\sin\pi\alpha}{2\pi}+f_{\mathrm{p y}}^{\prime}A_{\mathrm{p}}r_{\mathrm{p}}\frac{\sin\pi\alpha}{\pi} \tag{E.0.3-4} \]</div>
+<div class="arithmatex" id="eq-E.0.3-5">\[ +(f_{\mathrm{py}}-\sigma_{\mathrm{p0}})A_{\mathrm{p}}r_{\mathrm{p}}\frac{\sin\pi\alpha_{\mathrm{t}}}{\pi} \tag{E.0.3-5} \]</div>
 <p>在上述各公式中的系数和偏心距，应按下列公式计算：</p>
-<p><span id="eq-E.0.3-6" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \alpha_{\mathrm{t}}=1-1.5\alpha \tag{E.0.3-6} \]</div>
-<p><span id="eq-E.0.3-7" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ e_{i}=e_{0}+e_{a} \tag{E.0.3-7} \]</div>
+<div class="arithmatex" id="eq-E.0.3-6">\[ \alpha_{\mathrm{t}}=1-1.5\alpha \tag{E.0.3-6} \]</div>
+<div class="arithmatex" id="eq-E.0.3-7">\[ e_{i}=e_{0}+e_{a} \tag{E.0.3-7} \]</div>
 <p>式中：A ——环形截面面积；</p>
 <p><span class="arithmatex">\(A_{s}\)</span>  ——全部纵向普通钢筋的截面面积；</p>
 <p><span class="arithmatex">\(A_{p}\)</span>  ——全部纵向预应力筋的截面面积；</p>
@@ -3642,14 +3627,10 @@
 <p>沿周边均匀配置纵向普通钢筋的圆形截面钢筋混凝土偏心受压构件（<a href="#fig-E.0.4">图 E.0.4</a>），其正截面受压承载力宜符合下列规定：</p>
 <div style="text-align: center;"><span id="fig-E.0.3" class="reference-anchor"></span>图 E.0.3 沿周边均匀配筋的环形截面</div>
 
-<p><span id="eq-E.0.4-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N\leqslant\alpha\alpha_{1}f_{\mathrm{c}}A\left(1-\frac{\sin2\pi\alpha}{2\pi\alpha}\right)+(\alpha-\alpha_{\mathrm{t}})f_{\mathrm{y}}A_{\mathrm{s}} \tag{E.0.4-1} \]</div>
-<p><span id="eq-E.0.4-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ N e_{i}\leqslant\frac{2}{3}\alpha_{1}f_{c}A r\frac{\sin^{3}\pi\alpha}{\pi}+f_{y}A_{s}r_{s}\frac{\sin\pi\alpha+\sin\pi\alpha_{t}}{\pi} \tag{E.0.4-2} \]</div>
-<p><span id="eq-E.0.4-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \alpha_{\mathrm{t}}=1.25-2\alpha \tag{E.0.4-3} \]</div>
-<p><span id="eq-E.0.4-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ e_{i}=e_{0}+e_{a} \tag{E.0.4-4} \]</div>
+<div class="arithmatex" id="eq-E.0.4-1">\[ N\leqslant\alpha\alpha_{1}f_{\mathrm{c}}A\left(1-\frac{\sin2\pi\alpha}{2\pi\alpha}\right)+(\alpha-\alpha_{\mathrm{t}})f_{\mathrm{y}}A_{\mathrm{s}} \tag{E.0.4-1} \]</div>
+<div class="arithmatex" id="eq-E.0.4-2">\[ N e_{i}\leqslant\frac{2}{3}\alpha_{1}f_{c}A r\frac{\sin^{3}\pi\alpha}{\pi}+f_{y}A_{s}r_{s}\frac{\sin\pi\alpha+\sin\pi\alpha_{t}}{\pi} \tag{E.0.4-2} \]</div>
+<div class="arithmatex" id="eq-E.0.4-3">\[ \alpha_{\mathrm{t}}=1.25-2\alpha \tag{E.0.4-3} \]</div>
+<div class="arithmatex" id="eq-E.0.4-4">\[ e_{i}=e_{0}+e_{a} \tag{E.0.4-4} \]</div>
 <p>式中：A——圆形截面面积；</p>
 <p><span class="arithmatex">\(A_{s}\)</span>  ——全部纵向普通钢筋的截面面积；</p>
 <p>r——圆形截面的半径；</p>

@@ -3883,10 +3883,8 @@
 <h3 id="sec-C.1">C.1 钢筋本构关系<a class="headerlink" href="#sec-C.1" title="Permanent link">&para;</a></h3>
 <h4 id="sec-C.1.1">C.1.1<a class="headerlink" href="#sec-C.1.1" title="Permanent link">&para;</a></h4>
 <p>普通钢筋的屈服强度及极限强度的平均值  <span class="arithmatex">\(f_{ym}\)</span>  、  <span class="arithmatex">\(f_{stm}\)</span>  可按下列公式计算：</p>
-<p><span id="eq-C.1.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ f_{\mathrm{ym}}=f_{\mathrm{yk}}/(1-1.645\delta_{\mathrm{s}}) \tag{C.1.1-1} \]</div>
-<p><span id="eq-C.1.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ f_{\mathrm{s t m}}=f_{\mathrm{s t k}}/(1-1.645\delta_{\mathrm{s}}) \tag{C.1.1-2} \]</div>
+<div class="arithmatex" id="eq-C.1.1-1">\[ f_{\mathrm{ym}}=f_{\mathrm{yk}}/(1-1.645\delta_{\mathrm{s}}) \tag{C.1.1-1} \]</div>
+<div class="arithmatex" id="eq-C.1.1-2">\[ f_{\mathrm{s t m}}=f_{\mathrm{s t k}}/(1-1.645\delta_{\mathrm{s}}) \tag{C.1.1-2} \]</div>
 <p>式中： <span class="arithmatex">\(f_{yk}\)</span> 、 <span class="arithmatex">\(f_{ym}\)</span>  ——钢筋屈服强度的标准值、平均值；</p>
 <p><span class="arithmatex">\(f_{stk}\)</span> 、 <span class="arithmatex">\(f_{stm}\)</span>  ——钢筋极限强度的标准值、平均值；</p>
 <p><span class="arithmatex">\(\delta_{s}\)</span> ——钢筋强度的变异系数，宜根据试验统计确定。</p>
@@ -3903,11 +3901,9 @@
 <div style="text-align: center;"><span id="fig-C.1.2" class="reference-anchor"></span>图 C.1.2 钢筋单调受拉应力-应变曲线</div>
 
 <p>1 有屈服点钢筋</p>
-<p><span id="eq-C.1.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sigma_{s}=\left\{\begin{aligned}&amp;E_{s}\epsilon_{s}&amp;&amp;\epsilon_{s}\leqslant\epsilon_{y}\\ &amp;f_{y,r}&amp;&amp;\epsilon_{y}\lt \epsilon_{s}\leqslant\epsilon_{u y}\\ &amp;f_{y,r}+k(\epsilon_{s}-\epsilon_{u y})&amp;&amp;\epsilon_{u y}\lt \epsilon_{s}\leqslant\epsilon_{u}\\ &amp;0&amp;&amp;\epsilon_{s}\gt \epsilon_{u}\end{aligned}\right. \tag{C.1.2-1} \]</div>
+<div class="arithmatex" id="eq-C.1.2-1">\[ \sigma_{s}=\left\{\begin{aligned}&amp;E_{s}\epsilon_{s}&amp;&amp;\epsilon_{s}\leqslant\epsilon_{y}\\ &amp;f_{y,r}&amp;&amp;\epsilon_{y}\lt \epsilon_{s}\leqslant\epsilon_{u y}\\ &amp;f_{y,r}+k(\epsilon_{s}-\epsilon_{u y})&amp;&amp;\epsilon_{u y}\lt \epsilon_{s}\leqslant\epsilon_{u}\\ &amp;0&amp;&amp;\epsilon_{s}\gt \epsilon_{u}\end{aligned}\right. \tag{C.1.2-1} \]</div>
 <p>2 无屈服点钢筋</p>
-<p><span id="eq-C.1.2-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sigma_{\mathrm{p}}=\left\{\begin{aligned}&amp;E_{\mathrm{s}}\boldsymbol{\varepsilon}_{\mathrm{s}}&amp;&amp;\boldsymbol{\varepsilon}_{\mathrm{s}}\leqslant\boldsymbol{\varepsilon}_{\mathrm{y}}\\ &amp;f_{\mathrm{y},\mathrm{r}}+k\left(\boldsymbol{\varepsilon}_{\mathrm{s}}-\boldsymbol{\varepsilon}_{\mathrm{y}}\right)&amp;&amp;\boldsymbol{\varepsilon}_{\mathrm{y}}\lt \boldsymbol{\varepsilon}_{\mathrm{s}}\leqslant\boldsymbol{\varepsilon}_{\mathrm{u}}\\ &amp;0&amp;&amp;\boldsymbol{\varepsilon}_{\mathrm{s}}\gt \boldsymbol{\varepsilon}_{\mathrm{u}}\end{aligned}\right. \tag{C.1.2-2} \]</div>
+<div class="arithmatex" id="eq-C.1.2-2">\[ \sigma_{\mathrm{p}}=\left\{\begin{aligned}&amp;E_{\mathrm{s}}\boldsymbol{\varepsilon}_{\mathrm{s}}&amp;&amp;\boldsymbol{\varepsilon}_{\mathrm{s}}\leqslant\boldsymbol{\varepsilon}_{\mathrm{y}}\\ &amp;f_{\mathrm{y},\mathrm{r}}+k\left(\boldsymbol{\varepsilon}_{\mathrm{s}}-\boldsymbol{\varepsilon}_{\mathrm{y}}\right)&amp;&amp;\boldsymbol{\varepsilon}_{\mathrm{y}}\lt \boldsymbol{\varepsilon}_{\mathrm{s}}\leqslant\boldsymbol{\varepsilon}_{\mathrm{u}}\\ &amp;0&amp;&amp;\boldsymbol{\varepsilon}_{\mathrm{s}}\gt \boldsymbol{\varepsilon}_{\mathrm{u}}\end{aligned}\right. \tag{C.1.2-2} \]</div>
 <p>式中： <span class="arithmatex">\(E_{s}\)</span>  ——钢筋的弹性模量；</p>
 <p><span class="arithmatex">\(\sigma_{s}\)</span>  ——钢筋应力；</p>
 <p><span class="arithmatex">\(\varepsilon_{s}\)</span>  ——钢筋应变；</p>
@@ -3919,23 +3915,19 @@
 <p>k——钢筋硬化段斜率， <span class="arithmatex">\(k = \left( f_{\mathrm{st,r}} - f_{\mathrm{y,r}} \right) / \left( \varepsilon_{\mathrm{u}} - \varepsilon_{\mathrm{uy}} \right)\)</span> </p>
 <h4 id="sec-C.1.3">C.1.3<a class="headerlink" href="#sec-C.1.3" title="Permanent link">&para;</a></h4>
 <p>钢筋反复加载的应力-应变本构关系曲线（<a href="#fig-C.1.3">图 C.1.3</a>）宜按下列公式确定，也可采用简化的折线形式表达。</p>
-<p><span id="eq-C.1.3-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sigma_{\mathrm{s}}=E_{\mathrm{s}}(\varepsilon_{\mathrm{s}}-\varepsilon_{\mathrm{a}})-\left(\frac{\varepsilon_{\mathrm{s}}-\varepsilon_{\mathrm{a}}}{\varepsilon_{\mathrm{b}}-\varepsilon_{\mathrm{a}}}\right)^{\mathrm{p}}\left[E_{\mathrm{s}}(\varepsilon_{\mathrm{b}}-\varepsilon_{\mathrm{a}})-\sigma_{\mathrm{b}}\right] \tag{C.1.3-1} \]</div>
+<div class="arithmatex" id="eq-C.1.3-1">\[ \sigma_{\mathrm{s}}=E_{\mathrm{s}}(\varepsilon_{\mathrm{s}}-\varepsilon_{\mathrm{a}})-\left(\frac{\varepsilon_{\mathrm{s}}-\varepsilon_{\mathrm{a}}}{\varepsilon_{\mathrm{b}}-\varepsilon_{\mathrm{a}}}\right)^{\mathrm{p}}\left[E_{\mathrm{s}}(\varepsilon_{\mathrm{b}}-\varepsilon_{\mathrm{a}})-\sigma_{\mathrm{b}}\right] \tag{C.1.3-1} \]</div>
 <div style="text-align: center;"><img src="https://pplines-online.bj.bcebos.com/deploy/official/paddleocr/pp-ocr-vl//6505bc93-8679-48a1-8b0a-c3e0c67d1bed/markdown_6/imgs/img_in_image_box_258_739_551_988.jpg?authorization=bce-auth-v1%2FALTAKzReLNvew3ySINYJ0fuAMN%2F2026-01-11T12%3A59%3A01Z%2F-1%2F%2Fc5702ebbc30e7c876b087ef7eb2ffba08c79f0038783ee87253422e082da17c9" alt="Image" width="37%" /></div>
 
 <div style="text-align: center;"><span id="fig-C.1.3" class="reference-anchor"></span>图 C.1.3 钢筋反复加载应力-应变曲线</div>
 
-<p><span id="eq-C.1.3-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ p=\frac{(E_{\mathrm{s}}-k)(\varepsilon_{\mathrm{b}}-\varepsilon_{\mathrm{a}})}{E_{\mathrm{s}}(\varepsilon_{\mathrm{b}}-\varepsilon_{\mathrm{a}})-\sigma_{\mathrm{b}}} \tag{C.1.3-2} \]</div>
+<div class="arithmatex" id="eq-C.1.3-2">\[ p=\frac{(E_{\mathrm{s}}-k)(\varepsilon_{\mathrm{b}}-\varepsilon_{\mathrm{a}})}{E_{\mathrm{s}}(\varepsilon_{\mathrm{b}}-\varepsilon_{\mathrm{a}})-\sigma_{\mathrm{b}}} \tag{C.1.3-2} \]</div>
 <p>式中：  <span class="arithmatex">\(\varepsilon_{a}\)</span>  ——再加载路径起点对应的应变；</p>
 <p><span class="arithmatex">\(\sigma_{b}\)</span> 、 <span class="arithmatex">\(\varepsilon_{b}\)</span> ——再加载路径终点对应的应力和应变，如再加载方向钢筋未曾屈服过，则 <span class="arithmatex">\(\sigma_{b}\)</span> 、 <span class="arithmatex">\(\varepsilon_{b}\)</span> 取钢筋初始屈服点的应力和应变。如再加载方向钢筋已经屈服过，则取该方向钢筋历史最大应力和应变。</p>
 <h3 id="sec-C.2">C.2 混凝土本构关系<a class="headerlink" href="#sec-C.2" title="Permanent link">&para;</a></h3>
 <h4 id="sec-C.2.1">C.2.1<a class="headerlink" href="#sec-C.2.1" title="Permanent link">&para;</a></h4>
 <p>混凝土的抗压强度及抗拉强度的平均值  <span class="arithmatex">\(f_{cm}\)</span>  、  <span class="arithmatex">\(f_{tm}\)</span>  可按下列公式计算：</p>
-<p><span id="eq-C.2.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ f_{\mathrm{c m}}=f_{\mathrm{c k}}/(1-1.645\delta_{\mathrm{c}}) \tag{C.2.1-1} \]</div>
-<p><span id="eq-C.2.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ f_{\mathrm{tm}}=f_{\mathrm{tk}}/(1-1.645\delta_{\mathrm{c}}) \tag{C.2.1-2} \]</div>
+<div class="arithmatex" id="eq-C.2.1-1">\[ f_{\mathrm{c m}}=f_{\mathrm{c k}}/(1-1.645\delta_{\mathrm{c}}) \tag{C.2.1-1} \]</div>
+<div class="arithmatex" id="eq-C.2.1-2">\[ f_{\mathrm{tm}}=f_{\mathrm{tk}}/(1-1.645\delta_{\mathrm{c}}) \tag{C.2.1-2} \]</div>
 <p>式中： <span class="arithmatex">\(f_{cm}\)</span> 、 <span class="arithmatex">\(f_{ck}\)</span> ——混凝土抗压强度的平均值、标准值；</p>
 <p><span class="arithmatex">\(f_{tm}\)</span> 、 <span class="arithmatex">\(f_{tk}\)</span> ——混凝土抗拉强度的平均值、标准值；</p>
 <p><span class="arithmatex">\(\delta_{c}\)</span> ——混凝土强度变异系数，宜根据试验统计确定。</p>
@@ -3947,14 +3939,10 @@
 <p>4 正常加载速度。</p>
 <h4 id="sec-C.2.3">C.2.3<a class="headerlink" href="#sec-C.2.3" title="Permanent link">&para;</a></h4>
 <p>混凝土单轴受拉的应力-应变曲线（<a href="#fig-C.2.3">图 C.2.3</a>）可按下列公式确定：</p>
-<p><span id="eq-C.2.3-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sigma=(1-d_{\mathrm{t}})E_{\mathrm{c}}\varepsilon \tag{C.2.3-1} \]</div>
-<p><span id="eq-C.2.3-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ d_{\mathrm{t}}=\left\{\begin{aligned}&amp;1-\rho_{\mathrm{t}}\left[1.2-0.2x^{5}\right]&amp;x\leqslant1\\ &amp;1-\frac{\rho_{\mathrm{t}}}{\alpha_{\mathrm{t}}\left(x-1\right)^{1.7}+x}&amp;x\gt 1\end{aligned}\right. \tag{C.2.3-2} \]</div>
-<p><span id="eq-C.2.3-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ x=\frac{\varepsilon}{\varepsilon_{\mathrm{t,r}}} \tag{C.2.3-3} \]</div>
-<p><span id="eq-C.2.3-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \rho_{\mathrm{t}}=\frac{f_{\mathrm{t},\mathrm{r}}}{E_{\mathrm{c}}\varepsilon_{\mathrm{t},\mathrm{r}}} \tag{C.2.3-4} \]</div>
+<div class="arithmatex" id="eq-C.2.3-1">\[ \sigma=(1-d_{\mathrm{t}})E_{\mathrm{c}}\varepsilon \tag{C.2.3-1} \]</div>
+<div class="arithmatex" id="eq-C.2.3-2">\[ d_{\mathrm{t}}=\left\{\begin{aligned}&amp;1-\rho_{\mathrm{t}}\left[1.2-0.2x^{5}\right]&amp;x\leqslant1\\ &amp;1-\frac{\rho_{\mathrm{t}}}{\alpha_{\mathrm{t}}\left(x-1\right)^{1.7}+x}&amp;x\gt 1\end{aligned}\right. \tag{C.2.3-2} \]</div>
+<div class="arithmatex" id="eq-C.2.3-3">\[ x=\frac{\varepsilon}{\varepsilon_{\mathrm{t,r}}} \tag{C.2.3-3} \]</div>
+<div class="arithmatex" id="eq-C.2.3-4">\[ \rho_{\mathrm{t}}=\frac{f_{\mathrm{t},\mathrm{r}}}{E_{\mathrm{c}}\varepsilon_{\mathrm{t},\mathrm{r}}} \tag{C.2.3-4} \]</div>
 <p>式中： <span class="arithmatex">\(\alpha_{t}\)</span>  ——混凝土单轴受拉应力-应变曲线下降段的参数值，按<a href="#tbl-C.2.3">表 C.2.3</a> 取用；</p>
 <p><span class="arithmatex">\(f_{t,r}\)</span>  ——混凝土的单轴抗拉强度代表值，其值可根据实际结构分析需要分别取  <span class="arithmatex">\(f_{t}\)</span> 、 <span class="arithmatex">\(f_{tk}\)</span>  或  <span class="arithmatex">\(f_{tm}\)</span> ;</p>
 <p><span class="arithmatex">\(\varepsilon_{t,r}\)</span>  ——与单轴抗拉强度代表值  <span class="arithmatex">\(f_{t,r}\)</span>  相应的混凝土峰值拉应变，按<a href="#tbl-C.2.3">表 C.2.3</a> 取用；</p>
@@ -3970,16 +3958,11 @@
 <p>注：混凝土受拉、受压的应力-应变曲线示意图绘于同一坐标系中，但取不同的比例。符号取“受拉为负、受压为正”。</p>
 <h4 id="sec-C.2.4">C.2.4<a class="headerlink" href="#sec-C.2.4" title="Permanent link">&para;</a></h4>
 <p>混凝土单轴受压的应力-应变曲线（<a href="#fig-C.2.3">图 C.2.3</a>）可按下列公式确定：</p>
-<p><span id="eq-C.2.4-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sigma=(1-d_{\mathrm{c}})E_{\mathrm{c}}\varepsilon \tag{C.2.4-1} \]</div>
-<p><span id="eq-C.2.4-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ d_{c}=\left\{\begin{aligned}1-\frac{\rho_{c}n}{n-1+x^{n}}\quad&amp;x\leqslant1\\ 1-\frac{\rho_{c}}{\alpha_{c}\left(x-1\right)^{2}+x}\quad&amp;x\gt 1\end{aligned}\right. \tag{C.2.4-2} \]</div>
-<p><span id="eq-C.2.4-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \rho_{\mathrm{c}}=\frac{f_{\mathrm{c},\mathrm{r}}}{E_{\mathrm{c}}\boldsymbol{\varepsilon}_{\mathrm{c},\mathrm{r}}} \tag{C.2.4-3} \]</div>
-<p><span id="eq-C.2.4-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ n=\frac{E_{\mathrm{c}}\varepsilon_{\mathrm{c},\mathrm{r}}}{E_{\mathrm{c}}\varepsilon_{\mathrm{c},\mathrm{r}}-f_{\mathrm{c},\mathrm{r}}} \tag{C.2.4-4} \]</div>
-<p><span id="eq-C.2.4-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ x=\frac{\varepsilon}{\varepsilon_{\mathrm{c,r}}} \tag{C.2.4-5} \]</div>
+<div class="arithmatex" id="eq-C.2.4-1">\[ \sigma=(1-d_{\mathrm{c}})E_{\mathrm{c}}\varepsilon \tag{C.2.4-1} \]</div>
+<div class="arithmatex" id="eq-C.2.4-2">\[ d_{c}=\left\{\begin{aligned}1-\frac{\rho_{c}n}{n-1+x^{n}}\quad&amp;x\leqslant1\\ 1-\frac{\rho_{c}}{\alpha_{c}\left(x-1\right)^{2}+x}\quad&amp;x\gt 1\end{aligned}\right. \tag{C.2.4-2} \]</div>
+<div class="arithmatex" id="eq-C.2.4-3">\[ \rho_{\mathrm{c}}=\frac{f_{\mathrm{c},\mathrm{r}}}{E_{\mathrm{c}}\boldsymbol{\varepsilon}_{\mathrm{c},\mathrm{r}}} \tag{C.2.4-3} \]</div>
+<div class="arithmatex" id="eq-C.2.4-4">\[ n=\frac{E_{\mathrm{c}}\varepsilon_{\mathrm{c},\mathrm{r}}}{E_{\mathrm{c}}\varepsilon_{\mathrm{c},\mathrm{r}}-f_{\mathrm{c},\mathrm{r}}} \tag{C.2.4-4} \]</div>
+<div class="arithmatex" id="eq-C.2.4-5">\[ x=\frac{\varepsilon}{\varepsilon_{\mathrm{c,r}}} \tag{C.2.4-5} \]</div>
 <p>式中： <span class="arithmatex">\(\alpha_{c}\)</span>  ——混凝土单轴受压应力-应变曲线下降段参数值，按<a href="#tbl-C.2.4">表 C.2.4</a> 取用；</p>
 <p><span class="arithmatex">\(f_{c,r}\)</span>  ——混凝土单轴抗压强度代表值，其值可根据实际结构分析的需要分别取  <span class="arithmatex">\(f_{c}\)</span>  、 <span class="arithmatex">\(f_{ck}\)</span>  或  <span class="arithmatex">\(f_{cm}\)</span>  ；</p>
 <p><span class="arithmatex">\(\varepsilon_{c,r}\)</span>  ——与单轴抗压强度  <span class="arithmatex">\(f_{c,r}\)</span>  相应的混凝土峰值压应变，按<a href="#tbl-C.2.4">表 C.2.4</a> 取用；</p>
@@ -3991,14 +3974,10 @@
 <p>注： <span class="arithmatex">\(\varepsilon_{cu}\)</span>  为应力应变曲线下降段应力等于  <span class="arithmatex">\(0.5 f_{c,r}\)</span>  时的混凝土压应变。</p>
 <h4 id="sec-C.2.5">C.2.5<a class="headerlink" href="#sec-C.2.5" title="Permanent link">&para;</a></h4>
 <p>在重复荷载作用下，受压混凝土卸载及再加载应力路径（<a href="#fig-C.2.5">图 C.2.5</a>）可按下列公式确定：</p>
-<p><span id="eq-C.2.5-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \sigma=E_{r}(\varepsilon-\varepsilon_{z}) \tag{C.2.5-1} \]</div>
-<p><span id="eq-C.2.5-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ E_{\mathrm{r}}=\frac{\sigma_{\mathrm{u n}}}{\varepsilon_{\mathrm{u n}}-\varepsilon_{\mathrm{z}}} \tag{C.2.5-2} \]</div>
-<p><span id="eq-C.2.5-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \varepsilon_{z}=\varepsilon_{\mathrm{u n}}-\left[\frac{(\varepsilon_{\mathrm{u n}}+\varepsilon_{\mathrm{c a}})\sigma_{\mathrm{u n}}}{\sigma_{\mathrm{u n}}+E_{\mathrm{c}}\varepsilon_{\mathrm{c a}}}\right] \tag{C.2.5-3} \]</div>
-<p><span id="eq-C.2.5-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \varepsilon_{\mathrm{c a}}=\operatorname*{m a x}\left(\frac{\varepsilon_{\mathrm{c}}}{\varepsilon_{\mathrm{c}}+\varepsilon_{\mathrm{u n}}},\frac{0.09\varepsilon_{\mathrm{u n}}}{\varepsilon_{\mathrm{c}}}\right)\sqrt{\varepsilon_{\mathrm{c}}\varepsilon_{\mathrm{u n}}} \tag{C.2.5-4} \]</div>
+<div class="arithmatex" id="eq-C.2.5-1">\[ \sigma=E_{r}(\varepsilon-\varepsilon_{z}) \tag{C.2.5-1} \]</div>
+<div class="arithmatex" id="eq-C.2.5-2">\[ E_{\mathrm{r}}=\frac{\sigma_{\mathrm{u n}}}{\varepsilon_{\mathrm{u n}}-\varepsilon_{\mathrm{z}}} \tag{C.2.5-2} \]</div>
+<div class="arithmatex" id="eq-C.2.5-3">\[ \varepsilon_{z}=\varepsilon_{\mathrm{u n}}-\left[\frac{(\varepsilon_{\mathrm{u n}}+\varepsilon_{\mathrm{c a}})\sigma_{\mathrm{u n}}}{\sigma_{\mathrm{u n}}+E_{\mathrm{c}}\varepsilon_{\mathrm{c a}}}\right] \tag{C.2.5-3} \]</div>
+<div class="arithmatex" id="eq-C.2.5-4">\[ \varepsilon_{\mathrm{c a}}=\operatorname*{m a x}\left(\frac{\varepsilon_{\mathrm{c}}}{\varepsilon_{\mathrm{c}}+\varepsilon_{\mathrm{u n}}},\frac{0.09\varepsilon_{\mathrm{u n}}}{\varepsilon_{\mathrm{c}}}\right)\sqrt{\varepsilon_{\mathrm{c}}\varepsilon_{\mathrm{u n}}} \tag{C.2.5-4} \]</div>
 <p>式中：σ——受压混凝土的压应力；</p>
 <p>ε——受压混凝土的压应变；</p>
 <p><span class="arithmatex">\(\varepsilon_{z}\)</span>  ——受压混凝土卸载至零应力点时的残余应变；</p>
@@ -4051,8 +4030,7 @@
 <p>其中  <span class="arithmatex">\(x=\frac{\varepsilon_{c,e}}{\varepsilon_{c}}\)</span> ;</p>
 <p><span class="arithmatex">\(\varepsilon_{t,e}\)</span> 、 <span class="arithmatex">\(\varepsilon_{c,e}\)</span>  ——能量等效应变，其中， <span class="arithmatex">\(\varepsilon_{c,e}\)</span>  按式（C.2.6-6）计算， <span class="arithmatex">\(\varepsilon_{t,e}\)</span>  可按式（C.2.6-11）计算。</p>
 <p>2）卸载方程</p>
-<p><span id="eq-C.2.6-12" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \left\{\begin{aligned}\sigma_{1}-\sigma_{un,1}\\ \sigma_{2}-\sigma_{un,2}\end{aligned}\right\}=\frac{E_{c}}{1-\nu^{2}}\left[\begin{matrix}(1-d_{t})&amp;(1-d_{t})\nu\\ (1-\eta_{d}d_{c})\nu&amp;(1-\eta_{d}d_{c})\end{matrix}\right]\left\{\begin{aligned}\varepsilon_{1}-\varepsilon_{un,1}\\ \varepsilon_{2}-\varepsilon_{un,2}\end{aligned}\right\} \tag{C.2.6-12} \]</div>
+<div class="arithmatex" id="eq-C.2.6-12">\[ \left\{\begin{aligned}\sigma_{1}-\sigma_{un,1}\\ \sigma_{2}-\sigma_{un,2}\end{aligned}\right\}=\frac{E_{c}}{1-\nu^{2}}\left[\begin{matrix}(1-d_{t})&amp;(1-d_{t})\nu\\ (1-\eta_{d}d_{c})\nu&amp;(1-\eta_{d}d_{c})\end{matrix}\right]\left\{\begin{aligned}\varepsilon_{1}-\varepsilon_{un,1}\\ \varepsilon_{2}-\varepsilon_{un,2}\end{aligned}\right\} \tag{C.2.6-12} \]</div>
 <p>式中： <span class="arithmatex">\(\eta_{d}\)</span>  ——塑性因子。</p>
 <h3 id="sec-C.3">C.3 钢筋-混凝土粘结滑移本构关系<a class="headerlink" href="#sec-C.3" title="Permanent link">&para;</a></h3>
 <h4 id="sec-C.3.1">C.3.1<a class="headerlink" href="#sec-C.3.1" title="Permanent link">&para;</a></h4>
@@ -4062,20 +4040,15 @@
 <div style="text-align: center;"><span id="fig-C.3.1" class="reference-anchor"></span>图 C.3.1 混凝土与钢筋间的粘结应力-滑移曲线</div>
 
 <p>线性段</p>
-<p><span id="eq-C.3.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \tau=k_{1}s\quad0\leqslant s\leqslant s_{cr} \tag{C.3.1-1} \]</div>
+<div class="arithmatex" id="eq-C.3.1-1">\[ \tau=k_{1}s\quad0\leqslant s\leqslant s_{cr} \tag{C.3.1-1} \]</div>
 <p>劈裂段</p>
-<p><span id="eq-C.3.1-2" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \tau=\tau_{cr}+k_{2}\left(s-s_{cr}\right)\quad s_{cr}\lt s\leqslant s_{u} \tag{C.3.1-2} \]</div>
+<div class="arithmatex" id="eq-C.3.1-2">\[ \tau=\tau_{cr}+k_{2}\left(s-s_{cr}\right)\quad s_{cr}\lt s\leqslant s_{u} \tag{C.3.1-2} \]</div>
 <p>下降段</p>
-<p><span id="eq-C.3.1-3" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \tau=\tau_{u}+k_{3}(s-s_{u})\quad s_{u}\lt s\leqslant s_{r} \tag{C.3.1-3} \]</div>
+<div class="arithmatex" id="eq-C.3.1-3">\[ \tau=\tau_{u}+k_{3}(s-s_{u})\quad s_{u}\lt s\leqslant s_{r} \tag{C.3.1-3} \]</div>
 <p>残余段</p>
-<p><span id="eq-C.3.1-4" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \tau=\tau_{r}\quad s\gt s_{r} \tag{C.3.1-4} \]</div>
+<div class="arithmatex" id="eq-C.3.1-4">\[ \tau=\tau_{r}\quad s\gt s_{r} \tag{C.3.1-4} \]</div>
 <p>卸载段</p>
-<p><span id="eq-C.3.1-5" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \tau=\tau_{\mathrm{u n}}+k_{1}(s-s_{\mathrm{u n}}) \tag{C.3.1-5} \]</div>
+<div class="arithmatex" id="eq-C.3.1-5">\[ \tau=\tau_{\mathrm{u n}}+k_{1}(s-s_{\mathrm{u n}}) \tag{C.3.1-5} \]</div>
 <p>式中： <span class="arithmatex">\(\tau\)</span> ——混凝土与热轧带肋钢筋之间的粘结应力（N/mm <span class="arithmatex">\(^{2}\)</span> ）；</p>
 <p>s——混凝土与热轧带肋钢筋之间的相对滑移（mm）；</p>
 <p><span class="arithmatex">\(k_{1}\)</span> ——线性段斜率， <span class="arithmatex">\(\tau_{cr}/s_{cr}\)</span> ;</p>
@@ -4096,8 +4069,7 @@
 <p>1 当采用弹塑性方法确定作用效应时，混凝土强度指标宜取平均值；</p>
 <p>2 当采用弹性方法或弹塑性方法分析结果进行构件承载力计算时，混凝土强度指标可根据需要，取其强度设计值（ <span class="arithmatex">\(f_{c}\)</span>  或  <span class="arithmatex">\(f_{t}\)</span> ）或标准值（ <span class="arithmatex">\(f_{ck}\)</span>  或  <span class="arithmatex">\(f_{tk}\)</span> ）。</p>
 <p>3 采用弹性分析或弹塑性分析求得混凝土的应力分布和主应力值后，混凝土多轴强度验算应符合下列要求：</p>
-<p><span id="eq-C.4.1-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \left|\sigma_{i}\right|\leqslant\left|f_{i}\right|\quad(i=1,2,3) \tag{C.4.1-1} \]</div>
+<div class="arithmatex" id="eq-C.4.1-1">\[ \left|\sigma_{i}\right|\leqslant\left|f_{i}\right|\quad(i=1,2,3) \tag{C.4.1-1} \]</div>
 <p>式中： <span class="arithmatex">\(\sigma_{i}\)</span> ——混凝土主应力值，受拉为负，受压为正，且 <span class="arithmatex">\(\sigma_{1}\geqslant\sigma_{2}\)</span> </p>
 <p><span class="arithmatex">\(\geqslant\sigma_{3};\)</span> </p>
 <p><span class="arithmatex">\(f_{i}\)</span> ——混凝土多轴强度代表值，受拉为负，受压为正，且</p>
@@ -4109,8 +4081,7 @@
 
 <div style="text-align: center;"><span id="fig-C.4.2" class="reference-anchor"></span>图 C.4.2 混凝土二轴应力的强度包络图</div>
 
-<p><span id="eq-C.4.2-1" class="eq-anchor"></span></p>
-<div class="arithmatex">\[ \left\{\begin{aligned}L_{1}:\quad&amp;f_{1}^{2}+f_{2}^{2}-2\nu f_{1}f_{2}=(f_{\mathrm{t},\mathrm{r}})^{2}\\ L_{2}:\quad\sqrt{f_{1}^{2}+f_{2}^{2}-f_{1}f_{2}}-\alpha_{\mathrm{s}}\left(f_{1}+f_{2}\right)=(1-\alpha_{\mathrm{s}})f_{\mathrm{c},\mathrm{r}}\\ L_{3}:\quad&amp;\frac{f_{2}}{f_{\mathrm{c},\mathrm{r}}}-\frac{f_{1}}{f_{\mathrm{t},\mathrm{r}}}=1\\ L_{4}:\quad&amp;\frac{f_{1}}{f_{\mathrm{c},\mathrm{r}}}-\frac{f_{2}}{f_{\mathrm{t},\mathrm{r}}}=1\end{aligned}\right. \tag{C.4.2-1} \]</div>
+<div class="arithmatex" id="eq-C.4.2-1">\[ \left\{\begin{aligned}L_{1}:\quad&amp;f_{1}^{2}+f_{2}^{2}-2\nu f_{1}f_{2}=(f_{\mathrm{t},\mathrm{r}})^{2}\\ L_{2}:\quad\sqrt{f_{1}^{2}+f_{2}^{2}-f_{1}f_{2}}-\alpha_{\mathrm{s}}\left(f_{1}+f_{2}\right)=(1-\alpha_{\mathrm{s}})f_{\mathrm{c},\mathrm{r}}\\ L_{3}:\quad&amp;\frac{f_{2}}{f_{\mathrm{c},\mathrm{r}}}-\frac{f_{1}}{f_{\mathrm{t},\mathrm{r}}}=1\\ L_{4}:\quad&amp;\frac{f_{1}}{f_{\mathrm{c},\mathrm{r}}}-\frac{f_{2}}{f_{\mathrm{t},\mathrm{r}}}=1\end{aligned}\right. \tag{C.4.2-1} \]</div>
 <p>式中： <span class="arithmatex">\(\alpha_{s}\)</span>  ——受剪屈服参数，由公式（C.2.6-7）确定。</p>
 <div style="text-align: center;"><span id="tbl-C.4.2-1" class="reference-anchor"></span>表 C.4.2-1 混凝土在二轴拉-压应力状态下的抗拉、抗压强度</div>
 
