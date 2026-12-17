@@ -9,6 +9,9 @@ theme:
   features:
     - navigation.tabs
     - toc.follow
+plugins:
+  - search:
+      separator: '(?:[\s\u200b\u3000、。，．？！；（）()【】\[\]：:]+|(?<![\dA-Za-z])[-－−–]|[-－−–](?![\dA-Za-z])|(?<=[\u4e00-\u9fff])(?=[A-Za-z0-9])|(?<=[A-Za-z0-9])(?=[\u4e00-\u9fff]))'
 hooks:
   - hooks.py
 markdown_extensions:

@@ -1,7 +1,11 @@
-# MkDocs 构建钩子。预先建立每册规范的编号索引，再生成带条款标题、公式和引用链接的页面。
+# MkDocs 构建钩子。使用流程：先预建各册公式和图表编号索引，再在页面渲染时生成标题锚点、公式与交叉引用并收集图表题注，随后把图表题注注入搜索索引，最后修补搜索 worker。输入为 docs 中的 Markdown 书稿，输出为带锚点链接的 HTML、含图表独立条目的 search_index.json 与修补后的搜索 worker。
 from collections import Counter, defaultdict
-from pathlib import PurePosixPath
+import html
+from pathlib import Path, PurePosixPath
 import re
+
+import material.plugins.search.plugin as material_search
+from mkdocs.plugins import event_priority
 
 
 NUMBER = r'(?:[A-Z]\.)?\d+(?:\.\d+)*(?:-\d+)?'
@@ -28,7 +32,24 @@ REFERENCES = re.compile(
     r'|(?P<media>(?P<kind>[图表])[ \t]*(?P<media_number>' + MEDIA_NUMBER + r'))'
     r'|第[ \t]*(?P<clause>[A-Z0-9.]+)[ \t]*条'
 )
+TEX_SYMBOLS = {
+    r'\alpha': 'α', r'\beta': 'β', r'\gamma': 'γ', r'\delta': 'δ',
+    r'\varepsilon': 'ε', r'\zeta': 'ζ', r'\eta': 'η', r'\lambda': 'λ',
+    r'\mu': 'μ', r'\rho': 'ρ', r'\sigma': 'σ', r'\tau': 'τ',
+    r'\varphi': 'φ', r'\Delta': 'Δ', r'\times': '×',
+    r'\lt': ' < ', r'\gt': ' > ', r'\geq': ' ≥ ', r'\geqslant': ' ≥ ',
+    r'\leq': ' ≤ ', r'\leqslant': ' ≤ ', r'\infty': '∞',
+    r'\prime': '′', r'\min': 'min', r'\circ': '°',
+}
+WORKER_PATCH_MARKER = '/* lunr-books-patch */'
+WORKER_PATCH = (
+    f'\n{WORKER_PATCH_MARKER}\n'
+    r'self.lunr.TokenSet.prototype.toString=function(){if(this._str)return this._str;for(var e=this.final?"1":"0",r=Object.keys(this.edges).sort(),n=r.length,i=0;i<n;i++){var s=r[i],o=this.edges[s];e+="\0"+s+"\0"+o.id}return e};'
+    r'self.lunr.QueryLexer.termSeparator=/\s+/;'
+    '\n'
+)
 book_targets = defaultdict(list)
+page_captions = {}
 
 
 def process_headers(markdown, chapter=None):
@@ -139,10 +160,42 @@ def normalize_number(number):
     return re.sub(r'\s+', '', number).translate(str.maketrans('．－−–', '.---'))
 
 
+def render_caption_math(formula):
+    """将题注中的行内公式转换为可安全放入搜索标题的 HTML 文本，formula 为去除了定界符的 TeX 片段。"""
+    formula = re.sub(r'\\(?:left|right)\b', '', formula)
+    formula = re.sub(r'\\[,:;]', ' ', formula)
+    formula = re.sub(r'\\(?:mathrm|text)\{([^{}]*)\}', r'\1', formula)
+    formula = re.sub(r'\\[A-Za-z]+', lambda m: TEX_SYMBOLS.get(m[0], m[0]), formula)
+    # 先转义比较符再生成 <sub>/<sup>，避免搜索分词器将 < 误判为 HTML 标签起点。
+    formula = html.escape(formula, quote=False)
+    formula = re.sub(r'\^\s*\{?\s*′\s*\}?', '′', formula)
+    formula = re.sub(r'_\{([^{}]+)\}', r'<sub>\1</sub>', formula)
+    formula = re.sub(r'_([A-Za-z0-9α-ωΑ-Ω])', r'<sub>\1</sub>', formula)
+    formula = re.sub(r'\^\{([^{}]+)\}', r'<sup>\1</sup>', formula)
+    formula = re.sub(r'\^([A-Za-z0-9+\-−])', r'<sup>\1</sup>', formula)
+    return formula.replace('{', '').replace('}', '')
+
+
+def format_caption_title(line):
+    """清洗图表题注用于独立搜索结果展示，line 为未插入锚点前的原始题注整行文本。"""
+    text = html.unescape(re.sub(r'<[^>]+>', '', line)).strip()
+    text = re.sub(r'^([图表])\s*', r'\1 ', text)
+    parts = re.split(r'(\\\(.+?\\\))', text)
+    rendered = ''.join(
+        render_caption_math(part[2:-2]) if part.startswith(r'\(') and part.endswith(r'\)') else html.escape(part, quote=False)
+        for part in parts
+    )
+    rendered = re.sub(r'\s+', ' ', rendered).strip()
+    rendered = re.sub(r' +(<(?:sub|sup)>)', r'\1', rendered)
+    rendered = re.sub(r'([（(]) +', r'\1', rendered)
+    return re.sub(r' +([）)、，。；：])', r'\1', rendered)
+
+
 def process_captions(markdown):
-    """为 markdown 中的独立图表题注添加锚点，并记录每个编号的出现次数。"""
+    """为 markdown 中的独立图表题注添加锚点，并记录编号出现次数与展示标题列表。"""
     lines = []
     targets = Counter()
+    entries = []
     for line in markdown.split('\n'):
         match = CAPTION.fullmatch(line)
         if not match:
@@ -159,12 +212,14 @@ def process_captions(markdown):
             number = normalize_number(match['number'])
             if kind == 'tbl':
                 number = number.rstrip('abcdefghijklmnopqrstuvwxyz')
-            if not targets[kind, number]:
-                start = match.start('kind')
-                line = line[:start] + f'<span id="{kind}-{number}" class="reference-anchor"></span>' + line[start:]
             targets[kind, number] += 1
+            count = targets[kind, number]
+            anchor_id = f'{kind}-{number}' if count == 1 else f'{kind}-{number}--{count}'
+            entries.append((anchor_id, format_caption_title(line)))
+            start = match.start('kind')
+            line = line[:start] + f'<span id="{anchor_id}" class="reference-anchor"></span>' + line[start:]
         lines.append(line)
-    return '\n'.join(lines), targets
+    return '\n'.join(lines), targets, entries
 
 
 def prepare_page(markdown, path):
@@ -174,18 +229,19 @@ def prepare_page(markdown, path):
         chapter = match[1] or match[2]
     markdown, section_ids = process_headers(markdown, chapter)
     markdown, equations, explicit_ids = process_equations(markdown)
-    markdown, captions = process_captions(markdown)
-    return markdown, section_ids, equations, explicit_ids, captions
+    markdown, captions, caption_entries = process_captions(markdown)
+    return markdown, section_ids, equations, explicit_ids, captions, caption_entries
 
 
 def on_files(files, config):
     """从 files 中建立各册引用索引。config 为 MkDocs 当前构建配置。"""
     book_targets.clear()
+    page_captions.clear()
     for file in files.documentation_pages():
         path = PurePosixPath(file.src_uri)
         if len(path.parts) < 3:
             continue
-        _, _, equations, explicit_ids, captions = prepare_page(FENCE.sub('', file.content_string), path)
+        _, _, equations, explicit_ids, captions, _ = prepare_page(FENCE.sub('', file.content_string), path)
         for number, count in equations.items():
             book_targets[path.parts[0], 'eq', number].append((file, count, number in explicit_ids))
         for (kind, number), count in captions.items():
@@ -240,7 +296,7 @@ def process_references(markdown, file, section_ids):
 
 
 def on_page_markdown(markdown, page, **kwargs):
-    """从源稿 markdown 生成 page 的交叉引用，kwargs 接收 MkDocs 其他构建参数。"""
+    """从源稿 markdown 生成 page 的交叉引用并缓存本页图表题注，kwargs 接收 MkDocs 其他构建参数。"""
     # 暂存围栏代码块，避免改动示例公式及引用。
     fenced = []
 
@@ -250,9 +306,32 @@ def on_page_markdown(markdown, page, **kwargs):
         return f'\x02fence-{len(fenced)-1}\x03'
 
     markdown = FENCE.sub(hide, markdown)
-    markdown, section_ids, _, _, _ = prepare_page(markdown, PurePosixPath(page.file.src_uri))
+    markdown, section_ids, _, _, _, caption_entries = prepare_page(markdown, PurePosixPath(page.file.src_uri))
+    page_captions[page.file.src_uri] = caption_entries
     markdown = process_references(markdown, page.file, section_ids)
     return re.sub(r'\x02fence-(\d+)\x03', lambda m: fenced[int(m[1])], markdown)
+
+
+@event_priority(-100)
+def on_page_context(context, page, config, nav):
+    """在搜索插件提取完页面章节后，为本页图表题注追加独立搜索索引条目。context 为模板上下文，page 为当前页对象，config 为站点配置，nav 为导航对象。"""
+    search_plugin = config.plugins.get('material/search') or config.plugins.get('search')
+    if not search_plugin or not search_plugin.config.enabled:
+        return
+    if (page.meta.get('search') or {}).get('exclude'):
+        return
+    captions = page_captions.get(page.file.src_uri)
+    if not captions:
+        return
+
+    for anchor_id, title in captions:
+        if material_search.jieba:
+            title = search_plugin.search_index._segment_chinese(title)
+        search_plugin.search_index.entries.append({
+            'location': f'{page.url}#{anchor_id}',
+            'title': title,
+            'text': '',
+        })
 
 
 def on_page_content(html, **kwargs):
@@ -262,3 +341,22 @@ def on_page_content(html, **kwargs):
     """
     # 等 Arithmatex 生成块级公式后再合并，保留原式号链接和公式分隔符。
     return re.sub(r'<p><span id="(eq-[^"]+)" class="eq-anchor"></span></p>\s*<div class="arithmatex">', r'<div class="arithmatex" id="\1">', html)
+
+
+@event_priority(-100)
+def on_post_build(config):
+    """站点构建完成后修补搜索 worker，修复中文查询分词越界、TokenSet 哈希冲突与连字符切分。config 为 MkDocs 当前构建配置。"""
+    workers_dir = Path(config.site_dir) / 'assets/javascripts/workers'
+    for worker_file in workers_dir.glob('search.*.min.js'):
+        code = worker_file.read_text(encoding='utf-8')
+        # 修复 mkdocs-material 中文查询分词函数 segment() 的两处末尾边界越界，避免漏掉查询尾词。
+        code, n1 = re.subn(r'for\(let (\w+)=(\w+)\+1;\1<(\w+)\.length;\1\+\+\)\3\.slice\(\2,\1\)in (\w+)&&\((\w+)\[\2\]=\1-\2\)', r'for(let \1=\2+1;\1<=\3.length;\1++)\3.slice(\2,\1)in \4&&(\5[\2]=\1-\2)', code, count=1)
+        code, n2 = re.subn(r'(\w+)\[(\w+)\]&&\2<(\w+)\.length-1&&', r'\1[\2]&&\2<\3.length&&', code, count=1)
+        if n1 != 1 or n2 != 1:
+            raise RuntimeError(f'未能匹配搜索 worker 中的 segment 逻辑: {worker_file}')
+        if WORKER_PATCH_MARKER not in code:
+            if '//# sourceMappingURL=' in code:
+                code = code.replace('//# sourceMappingURL=', f'{WORKER_PATCH}//# sourceMappingURL=', 1)
+            else:
+                code += WORKER_PATCH
+        worker_file.write_text(code, encoding='utf-8')
