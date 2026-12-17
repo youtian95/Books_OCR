@@ -97,6 +97,7 @@
    2. 将 Markdown 书稿放在 `Books/docs`，在 `Books/mkdocs.yml` 的 `nav` 中维护目录。数学公式的配置位于 `Books/mkdocs.yml` 和 `Books/docs/javascripts/config.js`。
    3. 在 `Books` 目录运行本地预览。
       ```bash
+      cd Books
       uv run --locked mkdocs serve
       ```
 
