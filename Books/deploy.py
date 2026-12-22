@@ -1,50 +1,56 @@
-# 部署电子书站点。输入为本地 MkDocs 配置和书稿，先构建 site，再通过 SSH 和 SCP 发布到服务器。
+# 发布电子标准站点。在 Books 运行 uv run --locked python deploy.py，读取配置和书稿，严格构建并将 site 镜像同步到线上 index 目录，不创建备份。
+import hashlib
 import os
 import subprocess
 import sys
+import tarfile
+import tempfile
+from pathlib import Path
 
-# --- 配置区域 ---
-# SSH 密钥路径 (请确认路径是否正确，注意反斜杠转义或使用正斜杠)
-SSH_KEY_PATH = "C:/Users/youti/.ssh/id_ed25519_1panel"
-# 远程服务器信息
-REMOTE_USER = "root"
-REMOTE_HOST = "youtian95.cn"
-# 远程网站根目录
-REMOTE_DIR = "/opt/1panel/www/sites/standards.youtian95.cn/index/"
-# ----------------
+REMOTE = 'root@youtian95.cn'
+ROOT = '/opt/1panel/www/sites/standards.youtian95.cn'
+OPTIONS = ['-i', 'C:/Users/youti/.ssh/id_ed25519_1panel', '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=15']
+SITE = Path('site')
 
-def run_command(command):
-    """执行命令并在失败时退出。command 为参数列表，或需要 Shell 解析的命令字符串。"""
-    print(f"执行: {command}")
-    # 仅让 Shell 解析 SSH 和 SCP 的字符串命令。
-    result = subprocess.run(command, shell=isinstance(command, str))
-    if result.returncode != 0:
-        print(f"错误: 命令执行失败 (代码 {result.returncode})")
-        sys.exit(1)
+
+def publish():
+    """上传完整站点，校验后镜像同步，最后检查差异并自动清理临时目录。"""
+    # 只有完整构建的站点才能作为镜像源。
+    if not (SITE / 'index.html').is_file():
+        raise RuntimeError('缺少站点首页，停止发布')
+    with tempfile.TemporaryFile() as archive:
+        # 打包整个目录，包含隐藏文件和空目录。
+        with tarfile.open(fileobj=archive, mode='w:gz') as package:
+            package.add(SITE, arcname='site')
+        archive.seek(0)
+        digest = hashlib.file_digest(archive, 'sha256').hexdigest()
+        archive.seek(0)
+
+        # 临时文件位于网站目录之外。仅在上传和解压成功后清理线上多余文件。
+        command = f"""
+set -eu
+cd {ROOT}
+test -d index && test ! -L index || exit 1
+work=$(mktemp -d .mirror-XXXXXXXX)
+trap 'rm -rf -- "$work"' EXIT
+cat > "$work/site.tar.gz"
+echo "{digest}  $work/site.tar.gz" | sha256sum -c -
+tar -xzf "$work/site.tar.gz" -C "$work"
+test -s "$work/site/index.html"
+chmod -R u=rwX,go=rX "$work/site"
+rsync -rci --delay-updates --delete-delay "$work/site/" index/
+diff -qr "$work/site" index
+"""
+        subprocess.run(['ssh', *OPTIONS, REMOTE, command], stdin=archive, check=True)
+
 
 def main():
-    """构建站点并上传静态文件。"""
-    # 1. 构建 MkDocs
-    print(">>> [1/3] 正在构建 MkDocs 静态文件...")
-    run_command([sys.executable, "-m", "mkdocs", "build"])
+    """先执行严格构建，再发布并校验线上镜像。"""
+    os.chdir(Path(__file__).resolve().parent)
+    subprocess.run([sys.executable, '-m', 'mkdocs', 'build', '--strict'], check=True)
+    publish()
+    print('镜像部署完成，线上目录与本地构建结果一致。')
 
-    # 2. 清空远程目录
-    print(">>> [2/3] 正在清空远程服务器目录...")
-    # 使用 ssh 远程执行 rm 命令
-    clean_cmd = f'ssh -i "{SSH_KEY_PATH}" {REMOTE_USER}@{REMOTE_HOST} "rm -rf {REMOTE_DIR}*"'
-    run_command(clean_cmd)
 
-    # 3. 上传新文件
-    print(">>> [3/3] 正在上传新文件...")
-    # 上传 site 文件夹下的所有内容
-    # 注意：Windows 下通配符 * 在 subprocess 中可能不会被 shell 展开，
-    # 所以这里我们上传 site/ 目录的内容到远程目录
-    upload_cmd = f'scp -r -i "{SSH_KEY_PATH}" site/* {REMOTE_USER}@{REMOTE_HOST}:{REMOTE_DIR}'
-    run_command(upload_cmd)
-
-    print("\n>>> 部署成功！")
-
-if __name__ == "__main__":
-    # 切换到脚本所在目录，确保 mkdocs build 能找到 mkdocs.yml
-    os.chdir(os.path.dirname(os.path.abspath(__file__)))
+if __name__ == '__main__':
     main()

@@ -113,15 +113,12 @@
       cd Books
       uv run --locked python deploy.py
       ```
-      或者手动部署：
-      1. 生成静态文件
-         ```bash
-         uv run --locked mkdocs build
-         ```
-      2. 上传`site`文件夹到服务器网站根目录，可以使用SCP命令上传
-         ```bash
-         # 先清空远程目录，再上传新文件
-         ssh -i "C:/Users/youti/.ssh/id_ed25519_1panel" root@youtian95.cn "rm -rf /opt/1panel/www/sites/standards.youtian95.cn/index/*"
-         scp -r -i "C:/Users/youti/.ssh/id_ed25519_1panel" ./site/* root@youtian95.cn:/opt/1panel/www/sites/standards.youtian95.cn/index/
-         ```
-         其中`-i`参数指定SSH密钥文件路径，id_ed25519_1panel密钥文件的本地路径在`1panel`中找到
+      脚本严格构建后，通过 SSH 上传完整站点并校验，再用 rsync 将线上 `index/` 同步为本地 `Books/site/` 的镜像。服务器需提供 tar、sha256sum、rsync 和 diff。
+
+      **镜像部署不创建备份。** 仅存在于线上 `index/` 的文件和目录会被删除。需长期保留的验证文件请放入 `Books/docs/`，随站点一起构建。
+
+### 搜索引擎与站点验证
+
+- 在 `Books/mkdocs.yml` 配置 `site_url` 和 `extra.bing_verification`。每次构建会生成站点地图、规范网址、robots.txt 和页面结构化数据。
+- 新增标准时按“标准全名 GB 编号/章节名/章节名.md”组织书稿并加入 nav。首页自动链接到各册的“目录”或“目次”，各册入口按导航顺序列出章节。
+- 在 [必应站长工具](https://www.bing.com/webmasters/) 完成首次验证，提交 [站点地图](https://standards.youtian95.cn/sitemap.xml)。后续构建自动更新同一地址。

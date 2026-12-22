@@ -1,4 +1,8 @@
 site_name: 土木在线标准
+site_url: https://standards.youtian95.cn/
+site_description: 在线查阅钢结构设计标准、建筑抗震设计规范和混凝土结构设计规范，按章节检索条文、公式和参数表格。
+extra:
+  bing_verification: "D7B538DF1B728E7D42D33A81D0075C49"
 repo_url: https://github.com/youtian95/Books_OCR
 repo_name: Github仓库
 use_directory_urls: false
@@ -14,6 +18,7 @@ plugins:
       separator: '(?:[\s\u200b\u3000、。，．？！；（）()【】\[\]：:]+|(?<![\dA-Za-z])[-－−–]|[-－−–](?![\dA-Za-z])|(?<=[\u4e00-\u9fff])(?=[A-Za-z0-9])|(?<=[A-Za-z0-9])(?=[\u4e00-\u9fff]))'
 hooks:
   - hooks.py
+  - seo.py
 markdown_extensions:
   - attr_list
   - toc:

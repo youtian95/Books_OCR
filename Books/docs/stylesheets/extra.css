@@ -134,3 +134,16 @@
 .md-typeset table[data-column-length] tbody + tbody tr:first-child > * {
     border-top: 2px solid var(--md-default-fg-color--light);
 }
+
+/* 分册导航在桌面上分栏，手机上按可用宽度自动换行。 */
+.md-typeset .book-path {
+    font-size: .7rem;
+    margin-bottom: .9rem;
+}
+
+.md-typeset .chapter-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: .45rem 1rem;
+    margin-block: 1rem 2rem;
+}

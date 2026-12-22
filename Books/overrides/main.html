@@ -1,4 +1,46 @@
+{# 构建时读取 seo.py 提供的数据，为 Material 页面添加搜索元数据和分册导航，保留访问统计。 #}
 {% extends "base.html" %}
+
+{% block htmltitle %}
+  {% if seo_title %}<title>{{ seo_title | e }}</title>{% else %}{{ super() }}{% endif %}
+{% endblock %}
+
+{% block extrahead %}
+  {{ super() }}
+  <meta name="msvalidate.01" content="{{ config.extra.bing_verification | e }}" />
+  {% if structured_data %}
+    <script type="application/ld+json">{{ structured_data | tojson }}</script>
+  {% endif %}
+{% endblock %}
+
+{% block content %}
+  {% if crumbs and crumbs | length > 1 %}
+    <nav aria-label="面包屑" class="book-path">
+      {% for text, href in crumbs %}
+        {% if loop.last %}<span aria-current="page">{{ text | e }}</span>{% else %}<a href="{{ href }}">{{ text | e }}</a> › {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+  {% if directory %}
+    <h1>{{ directory.name | e }}</h1>
+    <p>{{ page.meta.description | e }} 本站为电子整理版，设计使用请核对正式出版文本及现行规定。</p>
+    <nav aria-label="章节速查" class="chapter-links">
+      {% for text, chapter in directory.chapters %}
+        <a href="{{ chapter.url | url }}">{{ text | e }}</a>
+      {% endfor %}
+    </nav>
+    {{ page.content }}
+  {% else %}
+    {{ super() }}
+  {% endif %}
+  {% if home %}
+    <ul class="book-list">
+      {% for book in nav.books.values() %}
+        <li><a href="{{ book.entry.url | url }}">{{ book.name | e }}</a></li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endblock %}
 
 {% block analytics %}
   {{ super() }}
