@@ -1,4 +1,10 @@
 /* MkDocs 加载此样式表，为导航、正文、来源链接和页脚设置适应不同屏幕的布局。 */
+/* 正文和代码使用系统字体，数学公式仍由 MathJax 独立排版。 */
+:root {
+    --md-text-font: system-ui, "Microsoft YaHei", "PingFang SC", sans-serif;
+    --md-code-font: Consolas, "SFMono-Regular", monospace;
+}
+
 .book-tabs {
     display: flex;
     align-items: center;

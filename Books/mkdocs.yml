@@ -10,6 +10,8 @@ theme:
   name: material
   custom_dir: overrides
   language: zh
+  # 使用系统字体，避免访问 Google Fonts。
+  font: false
   features:
     - navigation.tabs
     - toc.follow
@@ -32,8 +34,8 @@ extra_css:
 extra_javascript:
   - javascripts/config.js
   - javascripts/formatting.js
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
-  # - https://polyfill.io/v3/polyfill.min.js?features=es6
+  # 保留官方目录结构，MathJax 根据主脚本地址加载本地字体和扩展。
+  - javascripts/mathjax-3.2.2/tex-mml-chtml.js
 
 nav:
   - 首页: 
