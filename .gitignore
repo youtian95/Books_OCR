@@ -2,3 +2,12 @@
 **/__pycache__/
 /Books/.venv/
 /output/
+/Data/
+/files_in/
+/Books/site/
+/.playwright-cli/
+
+# 规范书稿和插图仅保留在本地，继续跟踪首页和前端资源
+/Books/docs/*/
+!/Books/docs/javascripts/
+!/Books/docs/stylesheets/
