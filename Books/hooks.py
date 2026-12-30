@@ -1,5 +1,7 @@
-# MkDocs 构建钩子。使用流程：先预建各册公式和图表编号索引，再在页面渲染时生成标题锚点、公式与交叉引用并收集图表题注，随后把图表题注注入搜索索引，最后修补搜索 worker。输入为 docs 中的 Markdown 书稿，输出为带锚点链接的 HTML、含图表独立条目的 search_index.json 与修补后的搜索 worker。
+# MkDocs 构建时读取 Markdown 书稿，处理公式、图表、锚点和交叉引用，再补充题注索引并修补搜索脚本。输出 HTML、按需加载的版本化搜索脚本和 JSON 索引及其 Gzip 副本。
 from collections import Counter, defaultdict
+import gzip
+import hashlib
 import html
 from pathlib import Path, PurePosixPath
 import re
@@ -343,9 +345,35 @@ def on_page_content(html, **kwargs):
     return re.sub(r'<p><span id="(eq-[^"]+)" class="eq-anchor"></span></p>\s*<div class="arithmatex">', r'<div class="arithmatex" id="\1">', html)
 
 
+def prepare_search(site):
+    """读取构建目录 site 的搜索索引，生成预压缩文件，并让主题按需请求带内容版本的索引。"""
+    index = site / 'search/search_index.json'
+    data = index.read_bytes()
+    version = hashlib.sha256(data).hexdigest()[:16]
+    index.with_suffix('.json.gz').write_bytes(gzip.compress(data, compresslevel=6, mtime=0))
+
+    # 只保留 Material 原有的搜索框开启事件，移动端、快捷键和带 q 参数的链接共用该事件。
+    bundle, = (site / 'assets/javascripts').glob('bundle.*.min.js')
+    code = bundle.read_text(encoding='utf-8')
+    eager = 'L($(location.protocol!=="file:"),Je("search"))'
+    if code.count(eager) != 1 or code.count('"search/search_index.json"') != 1:
+        raise RuntimeError('主题搜索加载逻辑已变化，请检查按需加载与缓存版本')
+    code = code.replace(eager, 'Je("search")').replace('"search/search_index.json"', f'"search/search_index.json?v={version}"')
+    bundle.write_text(code, encoding='utf-8')
+
+    # 同步更新页面引用，避免浏览器复用仍指向旧索引的脚本。
+    src = f'/{bundle.name}"'.encode()
+    updated = f'/{bundle.name}?v={version}"'.encode()
+    for page in site.rglob('*.html'):
+        content = page.read_bytes()
+        if src in content:
+            page.write_bytes(content.replace(src, updated))
+
+
 @event_priority(-100)
 def on_post_build(config):
-    """站点构建完成后修补搜索 worker，修复中文查询分词越界、TokenSet 哈希冲突与连字符切分。config 为 MkDocs 当前构建配置。"""
+    """根据 MkDocs 配置 config 预压缩搜索索引、启用按需加载并修复搜索 worker 的中文分词问题。"""
+    prepare_search(Path(config.site_dir))
     workers_dir = Path(config.site_dir) / 'assets/javascripts/workers'
     for worker_file in workers_dir.glob('search.*.min.js'):
         code = worker_file.read_text(encoding='utf-8')
