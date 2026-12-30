@@ -16,6 +16,10 @@ def on_nav(nav, config, files):
         # 从文件夹提取标准名称和编号，保留原目录页地址。
         folder = path.parts[0]
         name = re.sub(r'GB\s*(?=\d)', 'GB ', folder)
+        name = re.sub(r'GB-T\s*', 'GB/T ', name)
+        # 两册修订标准沿用旧版路径，目录和面包屑使用公告中的新名称。
+        if folder in ('混凝土结构设计规范 GB 50010-2010', '建筑抗震设计规范 GB 50011-2010'):
+            name = name.replace('规范 GB ', '标准 GB/T ') + '（含 2024 年局部修订）'
         book = nav.books.setdefault(folder, dict(name=name, chapters=[], entry=None))
         if path.stem in ('目录', '目次'):
             book['entry'] = page

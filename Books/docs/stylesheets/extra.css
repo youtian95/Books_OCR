@@ -1,3 +1,53 @@
+/* 为构建后的规范导航和正文设置布局。导航列表独立滚动，两侧按钮固定在栏内。 */
+.book-tabs {
+    display: flex;
+    align-items: center;
+}
+
+.book-tabs .md-tabs__list {
+    flex: 1;
+    min-width: 0;
+}
+
+.book-tabs-arrow:not([hidden]) {
+    display: grid;
+    place-items: center;
+    flex: 0 0 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    color: inherit;
+    background: rgb(255 255 255 / 12%);
+    cursor: pointer;
+}
+
+/* 箭头继承主题文字颜色，不依赖图标字体。 */
+.book-tabs-arrow::before {
+    content: "";
+    width: .45rem;
+    height: .45rem;
+    border-top: 2px solid;
+    border-right: 2px solid;
+    transform: translateX(-15%) rotate(45deg);
+}
+
+.book-tabs-arrow:first-child::before {
+    transform: translateX(15%) rotate(-135deg);
+}
+
+.book-tabs-arrow:disabled {
+    opacity: .35;
+    cursor: default;
+}
+
+.book-tabs-arrow:enabled:hover,
+.book-tabs-arrow:focus-visible {
+    background: rgb(255 255 255 / 25%);
+}
+
+.md-tabs[hidden] .book-tabs-arrow {
+    visibility: hidden;
+}
+
 /* 设置条款内容框的留白，同时让图表以整栏宽度居中。 */
 .md-typeset .clause-content {
     --clause-gap: clamp(.2rem, .6vw, .35rem);
@@ -133,6 +183,70 @@
 
 .md-typeset table[data-column-length] tbody + tbody tr:first-child > * {
     border-top: 2px solid var(--md-default-fg-color--light);
+}
+
+/* 荷载图表按正文可用宽度分列，避免高清原图和长备注撑宽整表。 */
+.md-typeset .clause-content .md-typeset__table:has(> table[data-load-diagrams]) {
+    width: 100%;
+    container-type: inline-size;
+}
+
+.md-typeset table[data-load-diagrams] {
+    width: 100%;
+    table-layout: fixed;
+}
+
+.md-typeset table[data-load-diagrams] td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.md-typeset table[data-load-diagrams] td:first-child { width: 8%; }
+.md-typeset table[data-load-diagrams] td:nth-child(2) { width: 16%; }
+.md-typeset table[data-load-diagrams] td:nth-child(3) { width: 51%; }
+.md-typeset table[data-load-diagrams] tr:not(:first-child) td:last-child { text-align: left !important; }
+
+.md-typeset :is(table[data-load-diagrams], table[data-stability-diagrams]) td img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    cursor: zoom-in;
+}
+
+/* 稳定性验算表的五幅并列简图保留相同的最大宽度。 */
+.md-typeset table[data-stability-diagrams] td img {
+    width: 9rem;
+}
+
+/* 窄栏内每项按类别、图、备注依次阅读，避免把系数缩到难以辨认。 */
+@container (max-width: 600px) {
+    .md-typeset table[data-load-diagrams] :is(tbody, tr) {
+        display: block;
+    }
+    .md-typeset table[data-load-diagrams] tr:first-child {
+        display: none;
+    }
+    .md-typeset table[data-load-diagrams] tr:not(:first-child) {
+        display: grid;
+        grid-template-columns: 2.4rem 1fr;
+        margin-bottom: .6rem;
+    }
+    .md-typeset table[data-load-diagrams] tr td:nth-child(n) {
+        width: auto;
+        min-width: 0;
+    }
+    .md-typeset table[data-load-diagrams] td:nth-child(-n+2) {
+        background: var(--md-code-bg-color);
+        font-weight: bold;
+    }
+    .md-typeset table[data-load-diagrams] td:nth-child(n+3) {
+        grid-column: 1 / -1;
+    }
+    .md-typeset table[data-load-diagrams] td:last-child::before {
+        content: "备注　";
+        font-weight: bold;
+    }
 }
 
 /* 分册导航在桌面上分栏，手机上按可用宽度自动换行。 */
