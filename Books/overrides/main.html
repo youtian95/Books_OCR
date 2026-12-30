@@ -23,7 +23,7 @@
   {% endif %}
   {% if directory %}
     <h1>{{ directory.name | e }}</h1>
-    <p>{{ page.meta.description | e }} 本站为电子整理版，设计使用请核对正式出版文本及现行规定。</p>
+    <p>{{ page.meta.description | e }}</p>
     <nav aria-label="章节速查" class="chapter-links">
       {% for text, chapter in directory.chapters %}
         <a href="{{ chapter.url | url }}">{{ text | e }}</a>
@@ -32,6 +32,12 @@
     {{ page.content }}
   {% else %}
     {{ super() }}
+    {% if cover_source %}
+      <nav aria-label="标准来源与反馈" class="book-sources">
+        <a href="{{ cover_source[1] | e }}" target="_blank" rel="noopener noreferrer">{{ cover_source[0] }} ↗</a>
+        <a href="{{ 'copyright.html' | url }}">版权与纠错</a>
+      </nav>
+    {% endif %}
   {% endif %}
   {% if home %}
     <ul class="book-list">

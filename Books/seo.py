@@ -1,7 +1,29 @@
-# 由 MkDocs 自动调用。根据书稿目录、导航和小节生成页面搜索信息、分册入口、面包屑与爬虫指引。
+# MkDocs 构建时读取书稿目录、导航和小节，向模板提供来源链接、分册入口、面包屑与搜索信息，并输出爬虫指引。
 import re
 from pathlib import Path, PurePosixPath
 from urllib.parse import urljoin
+
+
+# 按标准编号及年份匹配来源，避免新版本沿用旧版链接。公告页中的附件由住建部维护。
+MINISTRY = 'https://www.mohurd.gov.cn/gongkai/zc/wjk/art/'
+LIBRARY = 'https://ebook.chinabuilding.com.cn/zbooklib/book/detail/show?SiteID=1&bookID='
+SOURCES = {
+    '55001-2021': ('住建部公告及附件', MINISTRY + '2021/art_17339_761192.html'),
+    '55002-2021': ('住建部公告及附件', MINISTRY + '2021/art_17339_761174.html'),
+    '55003-2021': ('住建部公告及附件', MINISTRY + '2021/art_17339_761185.html'),
+    '55006-2021': ('住建部公告及附件', MINISTRY + '2021/art_17339_761191.html'),
+    '55008-2021': ('住建部公告及附件', MINISTRY + '2021/art_17339_762454.html'),
+    '50068-2018': ('住建部公告及附件', MINISTRY + '2024/art_17339_239764.html'),
+    '50010-2010': ('住建部 2024 年局部修订公告及附件', MINISTRY + '2024/art_17339_778180.html'),
+    '50011-2010': ('住建部 2024 年局部修订公告及附件', MINISTRY + '2024/art_17339_778179.html'),
+    '50017-2017': ('国标电子书库书目', LIBRARY + '105417'),
+    '50007-2011': ('国标电子书库书目', LIBRARY + '61019'),
+    '51408-2021': ('国标电子书库书目', LIBRARY + '140744'),
+    '50009-2012': ('国标电子书库书目', LIBRARY + '61020'),
+    '50003-2011': ('国标电子书库书目', LIBRARY + '60854'),
+    '3-2010': ('国标电子书库书目', LIBRARY + '59384'),
+    '138-2016': ('国标电子书库书目', LIBRARY + '62630'),
+}
 
 
 def on_nav(nav, config, files):
@@ -67,6 +89,11 @@ def on_page_context(context, page, config, nav):
             description = f'《{label}》在线目录。按章查阅{"、".join(topics[2:7] or topics)}等内容及附录。'
             context['directory'] = book
         else:
+            # 仅在封面按标准编号和年份查找来源。
+            if path.stem == '封面':
+                number = re.search(r'\d+-\d{4}$', path.parts[0])
+                if number:
+                    context['cover_source'] = SOURCES.get(number[0])
             title = f'{path.stem}｜{label}｜{name}'
             topics = summary(page)
             description = f'《{label}》{path.stem}。' + (f'本页包括{topics}。' if topics else '可通过本册目录查阅相关章节和附录。')

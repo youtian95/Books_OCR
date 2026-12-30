@@ -1,4 +1,4 @@
-/* 为构建后的规范导航和正文设置布局。导航列表独立滚动，两侧按钮固定在栏内。 */
+/* MkDocs 加载此样式表，为导航、正文、来源链接和页脚设置适应不同屏幕的布局。 */
 .book-tabs {
     display: flex;
     align-items: center;
@@ -260,4 +260,26 @@
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
     gap: .45rem 1rem;
     margin-block: 1rem 2rem;
+}
+
+/* 来源与反馈链接按可用宽度换行，不占用章节正文。 */
+.book-sources, .site-notice, .site-notice nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .25rem 1rem;
+}
+
+.book-sources {
+    font-size: .72rem;
+}
+
+.site-notice {
+    width: 100%;
+    justify-content: space-between;
+    font-size: .65rem;
+}
+
+.book-sources a, .site-notice a {
+    padding-block: .25rem;
 }
